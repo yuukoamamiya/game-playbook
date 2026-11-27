@@ -1,5 +1,13 @@
 [
   {
+    "sourceSlug": "metroid-prime",
+    "versionTitle": "Metroid Prime",
+    "platform": "GameCube",
+    "score": 97,
+    "releaseYear": 2002,
+    "metacriticUrl": "https://www.metacritic.com/game/metroid-prime/"
+  },
+  {
     "sourceSlug": "metroid-prime-remastered",
     "versionTitle": "Metroid Prime Remastered",
     "platform": "Nintendo Switch",

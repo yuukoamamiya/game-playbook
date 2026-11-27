@@ -6,7 +6,7 @@
 
 - 早期曾使用 CSV 作为 AI 间交换层，后来因列错位问题迁移为 `data/metacritic-games.json`；CSV 不再是主数据，也不应恢复。
 - Metacritic 收录范围从“MC ≥90 且 Must-Play”调整为“带有 Must-Play 即收录”；MC 分数只用于显示和排序。
-- 已确认平台为 PC、Nintendo Switch、Nintendo Switch 2、Game Boy Advance、Nintendo DS、3DS；Metacritic 当前没有可用的 SFC/SNES 平台筛选页。
+- 已确认平台为 PC、Nintendo Switch、Nintendo Switch 2、Game Boy Advance、Nintendo DS、3DS、GameCube、Wii、Wii U；Metacritic 当前没有可用的 SFC/SNES 平台筛选页。PlayStation 5 按用户要求不纳入 Must-Play 扫描（用户不打算买索尼主机），`collect-metacritic-intersection.mjs` 重扫时保留 PS5 等未扫描平台的既有记录。
 - 首页曾出现跨平台重复卡片和筛选时宽度变化，现已按 slug 合并游戏，并加入稳定滚动条槽位和固定主内容宽度。
 
 ## 内容与媒体
@@ -95,6 +95,15 @@
 - Tetris Effect: Connected 记录中的 IGN 来源为 2018 年原版评测：改为无评分补充文章，修正英文源标题，中文标签和来源说明注明原版；不再把原版 8.5 分用于 Connected 记录。
 - 修复来源栏裸链接把中文右括号及紧接的分隔点包含进地址的问题：新增 MDX remark 插件，仅修正来源/原文段落中全角括号包围的裸链接，保留 URL 内合法括号、查询参数和显式 Markdown 链接。新增回归测试，并在构建后扫描游戏页面的实际链接。
 - TODO 中上述三项具体遗留已处理；这次核对不代表重新审核了全部外部文章。
+
+## Must-Play 重扫与 Wii/GameCube/Wii U 收录（2026-11-28）
+
+- 重扫 PC、Switch、Switch 2、GBA、DS、3DS 的 Must-Play 列表，新增 2 条：`trails-in-the-sky-2nd-chapter`（PC 92）、`resident-evil-2-deluxe-edition`（Switch 2 93）。
+- 按用户要求把 GameCube、Wii、Wii U 纳入 Must-Play 扫描范围（PlayStation 5 按用户意愿不扫描）。新增 24 条平台记录，其中 19 个新页面：Super Smash Bros. Brawl、Resident Evil 4 (2005)（GameCube + Wii）、Metroid Prime、Madden NFL 2004/2005、SoulCalibur II、Viewtiful Joe、NFL 2K3、Eternal Darkness、SSX 3、Super Smash Bros. Melee、Tony Hawk's Pro Skater 4、Resident Evil (Remake)、Rogue Squadron II、Super Smash Bros. for Wii U、Rayman Legends、The Wind Waker HD；另有 4 条并入已有页面（Twilight Princess / World of Goo 的 Wii 记录、Tony Hawk 3 的 GameCube 记录、Bayonetta 2 的 Wii U 记录）。
+- `collect-metacritic-intersection.mjs` 平台表加入 `gamecube`、`wii`、`wii-u`，并保留不在扫描范围内的平台（当前为 PS5）既有记录，避免重扫时误删。
+- 19 个新页面各补 IGN/GameSpot 入口（共 34 篇评测）、英文正文与完整中文译文；GameSpot 正文经 Wayback Machine 快照提取，中文标签标明实际对应版本（RE2 豪华版用 2019 原版评测、RE4 分开 Wii / GameCube、Rayman Legends 的 GameSpot 篇为 PS4 版）。
+- `metroid-prime` 与原「重制版」共用页合并：页面同时保留重制版 IGN 10/10 译文和 GameCube 原版 IGN/GameSpot 译文，加回 `<GameVersions>`；`resident-evil-4-2005` 用 `<GameVersions>` 展示 GameCube 96 / Wii 91。
+- 验证：`npm run verify` 通过（259 条记录、238 个页面、35 项测试），`git diff --check` 无问题。
 
 ## 部署
 

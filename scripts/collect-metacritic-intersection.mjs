@@ -12,7 +12,13 @@ const platforms = [
   {slug: 'game-boy-advance', label: 'Game Boy Advance'},
   {slug: 'nintendo-ds', label: 'Nintendo DS'},
   {slug: '3ds', label: '3DS'},
+  {slug: 'gamecube', label: 'GameCube'},
+  {slug: 'wii', label: 'Wii'},
+  {slug: 'wii-u', label: 'Wii U'},
 ];
+// PlayStation 5 is deliberately not scanned (user does not own a Sony console),
+// so records on platforms outside this list must survive a rescan untouched.
+const scannedPlatforms = new Set(platforms.map((platform) => platform.label));
 
 async function fetchPage(platform, page) {
   const url = `https://www.metacritic.com/browse/game/${platform.slug}/all/all-time/metascore/?page=${page}`;
@@ -76,6 +82,8 @@ const rows = [...unique.values()].map((game) => {
 });
 
 // Code-point order keeps the JSON byte-identical between Windows and Linux.
+const retained = existing.filter((row) => !scannedPlatforms.has(row.platform));
+rows.push(...retained);
 rows.sort((left, right) => (
   compareText(left.platform, right.platform)
   || right.metacritic_score - left.metacritic_score
@@ -84,3 +92,4 @@ rows.sort((left, right) => (
 await writeGames(rows);
 console.log(`Wrote ${rows.length} Must-Play games to the JSON data layer`);
 for (const platform of platforms) console.log(`${platform.label}: ${rows.filter((row) => row.platform === platform.label).length}`);
+console.log(`Retained ${retained.length} records from unscanned platforms: ${[...new Set(retained.map((row) => row.platform))].join(', ') || '(none)'}`);

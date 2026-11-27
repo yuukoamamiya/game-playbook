@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ign",
+    "site": "ign",
+    "label": "IGN（Wii 版）"
+  },
+  {
+    "id": "gamespot",
+    "site": "gamespot",
+    "label": "GameSpot（GameCube 版）"
+  }
+]

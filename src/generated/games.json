@@ -62,6 +62,33 @@
     "hasTranslation": true
   },
   {
+    "slug": "metroid-prime",
+    "title": "银河战士 Prime",
+    "platform": "GameCube",
+    "score": 97,
+    "releaseYear": 2002,
+    "metacriticUrl": "https://www.metacritic.com/game/metroid-prime/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.8,
+        "url": "https://www.ign.com/articles/2002/11/11/metroid-prime",
+        "versionTitle": "Metroid Prime"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.7,
+        "url": "https://www.gamespot.com/reviews/metroid-prime-review/1900-2897768/",
+        "versionTitle": "Metroid Prime"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
     "slug": "super-mario-galaxy",
     "title": "超级马力欧 银河",
     "platform": "Wii",
@@ -386,6 +413,25 @@
         "url": "https://www.jesperjuul.net/ludologist/2004/11/27/half-life-2-the-good-and-the-bad/",
         "filter_group": "scholar",
         "versionTitle": "Half-Life 2"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "resident-evil-4-2005",
+    "title": "生化危机4（2005）",
+    "platform": "GameCube",
+    "score": 96,
+    "releaseYear": 2005,
+    "metacriticUrl": "https://www.metacritic.com/game/resident-evil-4-2005/",
+    "sources": [
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.6,
+        "url": "https://www.gamespot.com/reviews/resident-evil-4-review/1900-6115968/",
+        "versionTitle": "Resident Evil 4 (2005)"
       }
     ],
     "hasTranslation": true
@@ -781,6 +827,16 @@
     "hasTranslation": true
   },
   {
+    "slug": "the-legend-of-zelda-twilight-princess",
+    "title": "塞尔达传说 黄昏公主",
+    "platform": "Wii",
+    "score": 95,
+    "releaseYear": 2006,
+    "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-twilight-princess/",
+    "sources": [],
+    "hasTranslation": true
+  },
+  {
     "slug": "tony-hawks-pro-skater-2",
     "title": "托尼·霍克职业滑板2",
     "platform": "Game Boy Advance",
@@ -994,6 +1050,33 @@
         "score": 10,
         "url": "https://www.rpgsite.net/review/18504-hades-ii-review",
         "versionTitle": "Hades II"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "madden-nfl-2004",
+    "title": "麦登橄榄球2004",
+    "platform": "GameCube",
+    "score": 94,
+    "releaseYear": 2003,
+    "metacriticUrl": "https://www.metacritic.com/game/madden-nfl-2004/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.4,
+        "url": "https://www.ign.com/articles/2003/08/11/madden-nfl-2004-3",
+        "versionTitle": "Madden NFL 2004"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.1,
+        "url": "https://www.gamespot.com/reviews/madden-nfl-2004-review/1900-6073206/",
+        "versionTitle": "Madden NFL 2004"
       }
     ],
     "hasTranslation": true
@@ -1378,6 +1461,16 @@
         "versionTitle": "The Legend of Zelda: Ocarina of Time 3D"
       }
     ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "world-of-goo",
+    "title": "粘粘世界",
+    "platform": "Wii",
+    "score": 94,
+    "releaseYear": 2008,
+    "metacriticUrl": "https://www.metacritic.com/game/world-of-goo/",
+    "sources": [],
     "hasTranslation": true
   },
   {
@@ -2042,6 +2135,60 @@
     "hasTranslation": true
   },
   {
+    "slug": "resident-evil-2-deluxe-edition",
+    "title": "生化危机2 豪华版",
+    "platform": "Nintendo Switch 2",
+    "score": 93,
+    "releaseYear": 2026,
+    "metacriticUrl": "https://www.metacritic.com/game/resident-evil-2-deluxe-edition/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/2019/01/22/resident-evil-2-review",
+        "versionTitle": "Resident Evil 2: Deluxe Edition"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/resident-evil-2-review-revisiting-raccoon-city/1900-6417071/",
+        "versionTitle": "Resident Evil 2: Deluxe Edition"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "soulcalibur-ii",
+    "title": "灵魂能力II",
+    "platform": "GameCube",
+    "score": 93,
+    "releaseYear": 2003,
+    "metacriticUrl": "https://www.metacritic.com/game/soulcalibur-ii/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.2,
+        "url": "https://www.ign.com/articles/soul-calibur-ii",
+        "versionTitle": "SoulCalibur II"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8.5,
+        "url": "https://www.gamespot.com/reviews/soul-calibur-ii-review/1900-6073260/",
+        "versionTitle": "SoulCalibur II"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
     "slug": "star-wars-knights-of-the-old-republic",
     "title": "星球大战：旧共和国武士",
     "platform": "PC",
@@ -2150,6 +2297,33 @@
         "score": null,
         "url": "https://www.gamespot.com/reviews/super-mario-3d-world-bowsers-fury-review/1900-6417639/",
         "versionTitle": "Super Mario 3D World"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "super-smash-bros-brawl",
+    "title": "任天堂明星大乱斗X",
+    "platform": "Wii",
+    "score": 93,
+    "releaseYear": 2008,
+    "metacriticUrl": "https://www.metacritic.com/game/super-smash-bros-brawl/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.5,
+        "url": "https://www.ign.com/articles/2008/03/04/super-smash-bros-brawl-review",
+        "versionTitle": "Super Smash Bros. Brawl"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.5,
+        "url": "https://www.gamespot.com/reviews/super-smash-bros-brawl-review/1900-6187411/",
+        "versionTitle": "Super Smash Bros. Brawl"
       }
     ],
     "hasTranslation": true
@@ -2282,6 +2456,25 @@
         "score": 9.4,
         "url": "https://www.gamespot.com/reviews/unreal-tournament-2004-review/1900-6091581/",
         "versionTitle": "Unreal Tournament 2004"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "viewtiful-joe",
+    "title": "红侠乔伊",
+    "platform": "GameCube",
+    "score": 93,
+    "releaseYear": 2003,
+    "metacriticUrl": "https://www.metacritic.com/game/viewtiful-joe/",
+    "sources": [
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.2,
+        "url": "https://www.gamespot.com/reviews/viewtiful-joe-review/1900-6076434/",
+        "versionTitle": "Viewtiful Joe"
       }
     ],
     "hasTranslation": true
@@ -2683,6 +2876,33 @@
     "hasTranslation": true
   },
   {
+    "slug": "eternal-darkness-sanitys-requiem",
+    "title": "永恒黑暗：理智的安魂曲",
+    "platform": "GameCube",
+    "score": 92,
+    "releaseYear": 2002,
+    "metacriticUrl": "https://www.metacritic.com/game/eternal-darkness-sanitys-requiem/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.6,
+        "url": "https://www.ign.com/articles/2002/06/21/eternal-darkness-sanitys-requiem",
+        "versionTitle": "Eternal Darkness: Sanity's Requiem"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.4,
+        "url": "https://www.gamespot.com/reviews/eternal-darkness-sanitys-requiem-review/1900-2872284/",
+        "versionTitle": "Eternal Darkness: Sanity's Requiem"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
     "slug": "final-fantasy-vi",
     "title": "最终幻想VI",
     "platform": "Game Boy Advance",
@@ -2995,6 +3215,25 @@
     "hasTranslation": true
   },
   {
+    "slug": "nfl-2k3",
+    "title": "NFL 2K3",
+    "platform": "GameCube",
+    "score": 92,
+    "releaseYear": 2002,
+    "metacriticUrl": "https://www.metacritic.com/game/nfl-2k3/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.1,
+        "url": "https://www.ign.com/articles/2002/08/09/nfl-2k3-review",
+        "versionTitle": "NFL 2K3"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
     "slug": "prince-of-persia-the-sands-of-time",
     "title": "波斯王子：时之沙",
     "platform": "GameCube",
@@ -3009,6 +3248,33 @@
         "score": null,
         "url": "https://www.ign.com/articles/2003/12/09/prince-of-persia-review-2",
         "versionTitle": "Prince of Persia: The Sands of Time"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "rayman-legends",
+    "title": "雷曼 传奇",
+    "platform": "Wii U",
+    "score": 92,
+    "releaseYear": 2013,
+    "metacriticUrl": "https://www.metacritic.com/game/rayman-legends/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.5,
+        "url": "https://www.ign.com/articles/2013/08/26/rayman-legends-review",
+        "versionTitle": "Rayman Legends"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/rayman-legends-review/1900-6413616/",
+        "versionTitle": "Rayman Legends"
       }
     ],
     "hasTranslation": true
@@ -3115,6 +3381,33 @@
         "url": "https://www.radicalphilosophy.com/article/playing-the-code",
         "filter_group": "scholar",
         "versionTitle": "Sid Meier's Alpha Centauri"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "ssx-3",
+    "title": "SSX 3",
+    "platform": "GameCube",
+    "score": 92,
+    "releaseYear": 2003,
+    "metacriticUrl": "https://www.metacritic.com/game/ssx-3/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.3,
+        "url": "https://www.ign.com/articles/2003/10/18/ssx-3-2",
+        "versionTitle": "SSX 3"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/ssx-3-review/1900-6077123/",
+        "versionTitle": "SSX 3"
       }
     ],
     "hasTranslation": true
@@ -3247,6 +3540,60 @@
         "score": 9.4,
         "url": "https://www.gamespot.com/reviews/super-mario-world-super-mario-advance-2-review/1900-2847297/",
         "versionTitle": "Super Mario World: Super Mario Advance 2"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "super-smash-bros-for-nintendo-3ds-wii-u",
+    "title": "任天堂明星大乱斗 for Nintendo 3DS / Wii U",
+    "platform": "Wii U",
+    "score": 92,
+    "releaseYear": 2014,
+    "metacriticUrl": "https://www.metacritic.com/game/super-smash-bros-for-nintendo-3ds-wii-u/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.8,
+        "url": "https://www.ign.com/articles/2014/11/19/super-smash-bros-for-wii-u-review",
+        "versionTitle": "Super Smash Bros. for Nintendo 3DS / Wii U"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/super-smash-bros-for-wii-u-review/1900-6415976/",
+        "versionTitle": "Super Smash Bros. for Nintendo 3DS / Wii U"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "super-smash-bros-melee",
+    "title": "任天堂明星大乱斗DX",
+    "platform": "GameCube",
+    "score": 92,
+    "releaseYear": 2001,
+    "metacriticUrl": "https://www.metacritic.com/game/super-smash-bros-melee/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.6,
+        "url": "https://www.ign.com/articles/2001/12/03/super-smash-bros-melee",
+        "versionTitle": "Super Smash Bros. Melee"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8.9,
+        "url": "https://www.gamespot.com/reviews/super-smash-bros-melee-review/1900-2829090/",
+        "versionTitle": "Super Smash Bros. Melee"
       }
     ],
     "hasTranslation": true
@@ -3426,6 +3773,25 @@
         "score": 8.6,
         "url": "https://www.gamespot.com/reviews/tom-clancys-splinter-cell-chaos-theory-review/1900-6121159/",
         "versionTitle": "Tom Clancy's Splinter Cell: Chaos Theory"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "trails-in-the-sky-2nd-chapter",
+    "title": "英雄传说 空之轨迹SC",
+    "platform": "PC",
+    "score": 92,
+    "releaseYear": 2026,
+    "metacriticUrl": "https://www.metacritic.com/game/trails-in-the-sky-2nd-chapter/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/trails-in-the-sky-2nd-chapter-review",
+        "versionTitle": "Trails in the Sky 2nd Chapter"
       }
     ],
     "hasTranslation": true
@@ -3744,6 +4110,16 @@
         "versionTitle": "Battlefield 2"
       }
     ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "bayonetta-2",
+    "title": "猎天使魔女2",
+    "platform": "Wii U",
+    "score": 91,
+    "releaseYear": 2014,
+    "metacriticUrl": "https://www.metacritic.com/game/bayonetta-2/",
+    "sources": [],
     "hasTranslation": true
   },
   {
@@ -4915,6 +5291,44 @@
     "hasTranslation": true
   },
   {
+    "slug": "resident-evil-4-2005",
+    "title": "生化危机4（2005）",
+    "platform": "Wii",
+    "score": 91,
+    "releaseYear": 2007,
+    "metacriticUrl": "https://www.metacritic.com/game/resident-evil-4-2005/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/2007/06/19/resident-evil-4-wii-edition-review",
+        "versionTitle": "Resident Evil 4 (2005)"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "resident-evil-remake",
+    "title": "生化危机（2002）",
+    "platform": "GameCube",
+    "score": 91,
+    "releaseYear": 2002,
+    "metacriticUrl": "https://www.metacritic.com/game/resident-evil-remake/",
+    "sources": [
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8.9,
+        "url": "https://www.gamespot.com/reviews/resident-evil-review/1900-2863158/",
+        "versionTitle": "Resident Evil (Remake)"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
     "slug": "satisfactory",
     "title": "幸福工厂",
     "platform": "PC",
@@ -5290,6 +5704,43 @@
         "score": null,
         "url": "https://www.gamespot.com/reviews/tony-hawks-pro-skater-2-review/1900-2630641/",
         "versionTitle": "Tony Hawk's Pro Skater 2"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "tony-hawks-pro-skater-3",
+    "title": "托尼·霍克职业滑板3",
+    "platform": "GameCube",
+    "score": 91,
+    "releaseYear": 2001,
+    "metacriticUrl": "https://www.metacritic.com/game/tony-hawks-pro-skater-3/",
+    "sources": [],
+    "hasTranslation": true
+  },
+  {
+    "slug": "tony-hawks-pro-skater-4",
+    "title": "托尼·霍克职业滑板4",
+    "platform": "GameCube",
+    "score": 91,
+    "releaseYear": 2002,
+    "metacriticUrl": "https://www.metacritic.com/game/tony-hawks-pro-skater-4/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/2002/10/25/tony-hawks-pro-skater-4-review",
+        "versionTitle": "Tony Hawk's Pro Skater 4"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.2,
+        "url": "https://www.gamespot.com/reviews/tony-hawks-pro-skater-4-review/1900-2895591/",
+        "versionTitle": "Tony Hawk's Pro Skater 4"
       }
     ],
     "hasTranslation": true
@@ -6489,6 +6940,33 @@
     "hasTranslation": true
   },
   {
+    "slug": "madden-nfl-2005",
+    "title": "麦登橄榄球2005",
+    "platform": "GameCube",
+    "score": 90,
+    "releaseYear": 2004,
+    "metacriticUrl": "https://www.metacritic.com/game/madden-nfl-2005/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.5,
+        "url": "https://www.ign.com/articles/2004/09/29/madden-nfl-2005-3",
+        "versionTitle": "Madden NFL 2005"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/madden-nfl-2005-review/1900-6104310/",
+        "versionTitle": "Madden NFL 2005"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
     "slug": "mario-and-luigi-bowsers-inside-story",
     "title": "马力欧与路易吉RPG3!!!",
     "platform": "Nintendo DS",
@@ -7361,6 +7839,33 @@
     "hasTranslation": true
   },
   {
+    "slug": "star-wars-rogue-leader-rogue-squadron-ii",
+    "title": "星球大战 侠盗中队II：Rogue Leader",
+    "platform": "GameCube",
+    "score": 90,
+    "releaseYear": 2001,
+    "metacriticUrl": "https://www.metacritic.com/game/star-wars-rogue-leader-rogue-squadron-ii/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.1,
+        "url": "https://www.ign.com/articles/2001/11/16/star-wars-rogue-squadron-ii-rogue-leader",
+        "versionTitle": "Star Wars Rogue Leader: Rogue Squadron II"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.4,
+        "url": "https://www.gamespot.com/reviews/star-wars-rogue-leader-rogue-squadron-ii-review/1900-2823605/",
+        "versionTitle": "Star Wars Rogue Leader: Rogue Squadron II"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
     "slug": "super-mario-3d-land",
     "title": "超级马力欧 3D乐园",
     "platform": "3DS",
@@ -7496,6 +8001,33 @@
         "score": 9,
         "url": "https://www.ign.com/articles/2007/09/25/the-legend-of-zelda-phantom-hourglass-review",
         "versionTitle": "The Legend of Zelda: Phantom Hourglass"
+      }
+    ],
+    "hasTranslation": true
+  },
+  {
+    "slug": "the-legend-of-zelda-the-wind-waker-hd",
+    "title": "塞尔达传说 风之杖HD",
+    "platform": "Wii U",
+    "score": 90,
+    "releaseYear": 2013,
+    "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-the-wind-waker-hd/",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.8,
+        "url": "https://www.ign.com/articles/2013/09/17/the-legend-of-zelda-the-wind-waker-hd-review",
+        "versionTitle": "The Legend of Zelda: The Wind Waker HD"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-the-wind-waker-hd-review/1900-6414506/",
+        "versionTitle": "The Legend of Zelda: The Wind Waker HD"
       }
     ],
     "hasTranslation": true

@@ -2176,6 +2176,34 @@
     ]
   },
   {
+    "slug": "resident-evil-2-deluxe-edition",
+    "title": "Resident Evil 2: Deluxe Edition",
+    "platform": "Nintendo Switch 2",
+    "metacritic_score": 93,
+    "must_play": true,
+    "release_year": 2026,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/resident-evil-2-deluxe-edition/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：Nintendo Switch 2；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/2019/01/22/resident-evil-2-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/resident-evil-2-review-revisiting-raccoon-city/1900-6417071/"
+      }
+    ]
+  },
+  {
     "slug": "donkey-kong-bananza",
     "title": "Donkey Kong Bananza",
     "platform": "Nintendo Switch 2",
@@ -4354,6 +4382,27 @@
         "language": "en",
         "score": 8.6,
         "url": "https://www.gamespot.com/reviews/tom-clancys-splinter-cell-chaos-theory-review/1900-6121159/"
+      }
+    ]
+  },
+  {
+    "slug": "trails-in-the-sky-2nd-chapter",
+    "title": "Trails in the Sky 2nd Chapter",
+    "platform": "PC",
+    "metacritic_score": 92,
+    "must_play": true,
+    "release_year": 2026,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/trails-in-the-sky-2nd-chapter/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：PC；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/trails-in-the-sky-2nd-chapter-review"
       }
     ]
   },
@@ -7276,6 +7325,75 @@
     ]
   },
   {
+    "slug": "rayman-legends",
+    "title": "Rayman Legends",
+    "platform": "Wii U",
+    "metacritic_score": 92,
+    "must_play": true,
+    "release_year": 2013,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/rayman-legends/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：Wii U；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.5,
+        "url": "https://www.ign.com/articles/2013/08/26/rayman-legends-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/rayman-legends-review/1900-6413616/"
+      }
+    ]
+  },
+  {
+    "slug": "super-smash-bros-for-nintendo-3ds-wii-u",
+    "title": "Super Smash Bros. for Nintendo 3DS / Wii U",
+    "platform": "Wii U",
+    "metacritic_score": 92,
+    "must_play": true,
+    "release_year": 2014,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/super-smash-bros-for-nintendo-3ds-wii-u/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：Wii U；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.8,
+        "url": "https://www.ign.com/articles/2014/11/19/super-smash-bros-for-wii-u-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/super-smash-bros-for-wii-u-review/1900-6415976/"
+      }
+    ]
+  },
+  {
+    "slug": "bayonetta-2",
+    "title": "Bayonetta 2",
+    "platform": "Wii U",
+    "metacritic_score": 91,
+    "must_play": true,
+    "release_year": 2014,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/bayonetta-2/",
+    "content_status": "metacritic-must-play",
+    "notes": "Metacritic Must-Play；平台：Wii U；来源页第1页",
+    "sources": []
+  },
+  {
     "slug": "mother-2",
     "title": "MOTHER 2",
     "platform": "Wii U",
@@ -7829,6 +7947,55 @@
     ]
   },
   {
+    "slug": "metroid-prime",
+    "title": "Metroid Prime",
+    "platform": "GameCube",
+    "metacritic_score": 97,
+    "must_play": true,
+    "release_year": 2002,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/metroid-prime/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.8,
+        "url": "https://www.ign.com/articles/2002/11/11/metroid-prime"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.7,
+        "url": "https://www.gamespot.com/reviews/metroid-prime-review/1900-2897768/"
+      }
+    ]
+  },
+  {
+    "slug": "resident-evil-4-2005",
+    "title": "Resident Evil 4 (2005)",
+    "platform": "GameCube",
+    "metacritic_score": 96,
+    "must_play": true,
+    "release_year": 2005,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/resident-evil-4-2005/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.6,
+        "url": "https://www.gamespot.com/reviews/resident-evil-4-review/1900-6115968/"
+      }
+    ]
+  },
+  {
     "slug": "the-legend-of-zelda-twilight-princess",
     "title": "The Legend of Zelda: Twilight Princess",
     "platform": "GameCube",
@@ -7927,6 +8094,160 @@
     ]
   },
   {
+    "slug": "madden-nfl-2004",
+    "title": "Madden NFL 2004",
+    "platform": "GameCube",
+    "metacritic_score": 94,
+    "must_play": true,
+    "release_year": 2003,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/madden-nfl-2004/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.4,
+        "url": "https://www.ign.com/articles/2003/08/11/madden-nfl-2004-3"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.1,
+        "url": "https://www.gamespot.com/reviews/madden-nfl-2004-review/1900-6073206/"
+      }
+    ]
+  },
+  {
+    "slug": "soulcalibur-ii",
+    "title": "SoulCalibur II",
+    "platform": "GameCube",
+    "metacritic_score": 93,
+    "must_play": true,
+    "release_year": 2003,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/soulcalibur-ii/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.2,
+        "url": "https://www.ign.com/articles/soul-calibur-ii"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8.5,
+        "url": "https://www.gamespot.com/reviews/soul-calibur-ii-review/1900-6073260/"
+      }
+    ]
+  },
+  {
+    "slug": "viewtiful-joe",
+    "title": "Viewtiful Joe",
+    "platform": "GameCube",
+    "metacritic_score": 93,
+    "must_play": true,
+    "release_year": 2003,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/viewtiful-joe/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.2,
+        "url": "https://www.gamespot.com/reviews/viewtiful-joe-review/1900-6076434/"
+      }
+    ]
+  },
+  {
+    "slug": "eternal-darkness-sanitys-requiem",
+    "title": "Eternal Darkness: Sanity's Requiem",
+    "platform": "GameCube",
+    "metacritic_score": 92,
+    "must_play": true,
+    "release_year": 2002,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/eternal-darkness-sanitys-requiem/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.6,
+        "url": "https://www.ign.com/articles/2002/06/21/eternal-darkness-sanitys-requiem"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.4,
+        "url": "https://www.gamespot.com/reviews/eternal-darkness-sanitys-requiem-review/1900-2872284/"
+      }
+    ]
+  },
+  {
+    "slug": "nfl-2k3",
+    "title": "NFL 2K3",
+    "platform": "GameCube",
+    "metacritic_score": 92,
+    "must_play": true,
+    "release_year": 2002,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/nfl-2k3/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.1,
+        "url": "https://www.ign.com/articles/2002/08/09/nfl-2k3-review"
+      }
+    ]
+  },
+  {
+    "slug": "ssx-3",
+    "title": "SSX 3",
+    "platform": "GameCube",
+    "metacritic_score": 92,
+    "must_play": true,
+    "release_year": 2003,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/ssx-3/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.3,
+        "url": "https://www.ign.com/articles/2003/10/18/ssx-3-2"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/ssx-3-review/1900-6077123/"
+      }
+    ]
+  },
+  {
     "slug": "super-mario-sunshine",
     "title": "Super Mario Sunshine",
     "platform": "GameCube",
@@ -8004,6 +8325,124 @@
     ]
   },
   {
+    "slug": "super-smash-bros-melee",
+    "title": "Super Smash Bros. Melee",
+    "platform": "GameCube",
+    "metacritic_score": 92,
+    "must_play": true,
+    "release_year": 2001,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/super-smash-bros-melee/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.6,
+        "url": "https://www.ign.com/articles/2001/12/03/super-smash-bros-melee"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8.9,
+        "url": "https://www.gamespot.com/reviews/super-smash-bros-melee-review/1900-2829090/"
+      }
+    ]
+  },
+  {
+    "slug": "resident-evil-remake",
+    "title": "Resident Evil (Remake)",
+    "platform": "GameCube",
+    "metacritic_score": 91,
+    "must_play": true,
+    "release_year": 2002,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/resident-evil-remake/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8.9,
+        "url": "https://www.gamespot.com/reviews/resident-evil-review/1900-2863158/"
+      }
+    ]
+  },
+  {
+    "slug": "tony-hawks-pro-skater-3",
+    "title": "Tony Hawk's Pro Skater 3",
+    "platform": "GameCube",
+    "metacritic_score": 91,
+    "must_play": true,
+    "release_year": 2001,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/tony-hawks-pro-skater-3/",
+    "content_status": "metacritic-must-play",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": []
+  },
+  {
+    "slug": "tony-hawks-pro-skater-4",
+    "title": "Tony Hawk's Pro Skater 4",
+    "platform": "GameCube",
+    "metacritic_score": 91,
+    "must_play": true,
+    "release_year": 2002,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/tony-hawks-pro-skater-4/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/2002/10/25/tony-hawks-pro-skater-4-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.2,
+        "url": "https://www.gamespot.com/reviews/tony-hawks-pro-skater-4-review/1900-2895591/"
+      }
+    ]
+  },
+  {
+    "slug": "madden-nfl-2005",
+    "title": "Madden NFL 2005",
+    "platform": "GameCube",
+    "metacritic_score": 90,
+    "must_play": true,
+    "release_year": 2004,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/madden-nfl-2005/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.5,
+        "url": "https://www.ign.com/articles/2004/09/29/madden-nfl-2005-3"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/madden-nfl-2005-review/1900-6104310/"
+      }
+    ]
+  },
+  {
     "slug": "pikmin-2",
     "title": "Pikmin 2",
     "platform": "GameCube",
@@ -8028,6 +8467,34 @@
         "language": "en",
         "score": null,
         "url": "https://www.gamespot.com/reviews/pikmin-2-review/1900-6106208/"
+      }
+    ]
+  },
+  {
+    "slug": "star-wars-rogue-leader-rogue-squadron-ii",
+    "title": "Star Wars Rogue Leader: Rogue Squadron II",
+    "platform": "GameCube",
+    "metacritic_score": 90,
+    "must_play": true,
+    "release_year": 2001,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/star-wars-rogue-leader-rogue-squadron-ii/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：GameCube；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.1,
+        "url": "https://www.ign.com/articles/2001/11/16/star-wars-rogue-squadron-ii-rogue-leader"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.4,
+        "url": "https://www.gamespot.com/reviews/star-wars-rogue-leader-rogue-squadron-ii-review/1900-2823605/"
       }
     ]
   },
@@ -8084,6 +8551,60 @@
         "language": "en",
         "score": null,
         "url": "https://www.gamespot.com/reviews/super-mario-galaxy-review/1900-6182474/"
+      }
+    ]
+  },
+  {
+    "slug": "the-legend-of-zelda-twilight-princess",
+    "title": "The Legend of Zelda: Twilight Princess",
+    "platform": "Wii",
+    "metacritic_score": 95,
+    "must_play": true,
+    "release_year": 2006,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/the-legend-of-zelda-twilight-princess/",
+    "content_status": "metacritic-must-play",
+    "notes": "Metacritic Must-Play；平台：Wii；来源页第1页",
+    "sources": []
+  },
+  {
+    "slug": "world-of-goo",
+    "title": "World of Goo",
+    "platform": "Wii",
+    "metacritic_score": 94,
+    "must_play": true,
+    "release_year": 2008,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/world-of-goo/",
+    "content_status": "metacritic-must-play",
+    "notes": "Metacritic Must-Play；平台：Wii；来源页第1页",
+    "sources": []
+  },
+  {
+    "slug": "super-smash-bros-brawl",
+    "title": "Super Smash Bros. Brawl",
+    "platform": "Wii",
+    "metacritic_score": 93,
+    "must_play": true,
+    "release_year": 2008,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/super-smash-bros-brawl/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：Wii；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.5,
+        "url": "https://www.ign.com/articles/2008/03/04/super-smash-bros-brawl-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9.5,
+        "url": "https://www.gamespot.com/reviews/super-smash-bros-brawl-review/1900-6187411/"
       }
     ]
   },
@@ -8196,6 +8717,27 @@
         "language": "en",
         "score": null,
         "url": "https://www.eurogamer.net/metroid-prime-trilogy-review"
+      }
+    ]
+  },
+  {
+    "slug": "resident-evil-4-2005",
+    "title": "Resident Evil 4 (2005)",
+    "platform": "Wii",
+    "metacritic_score": 91,
+    "must_play": true,
+    "release_year": 2007,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/resident-evil-4-2005/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：Wii；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/2007/06/19/resident-evil-4-wii-edition-review"
       }
     ]
   },
@@ -8315,6 +8857,34 @@
         "language": "en",
         "score": null,
         "url": "https://www.gamespot.com/reviews/super-mario-3d-world-bowsers-fury-review/1900-6417639/"
+      }
+    ]
+  },
+  {
+    "slug": "the-legend-of-zelda-the-wind-waker-hd",
+    "title": "The Legend of Zelda: The Wind Waker HD",
+    "platform": "Wii U",
+    "metacritic_score": 90,
+    "must_play": true,
+    "release_year": 2013,
+    "genre": "",
+    "metacritic_url": "https://www.metacritic.com/game/the-legend-of-zelda-the-wind-waker-hd/",
+    "content_status": "links-collected",
+    "notes": "Metacritic Must-Play；平台：Wii U；来源页第1页",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9.8,
+        "url": "https://www.ign.com/articles/2013/09/17/the-legend-of-zelda-the-wind-waker-hd-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-the-wind-waker-hd-review/1900-6414506/"
       }
     ]
   },
