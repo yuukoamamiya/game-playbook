@@ -4,7 +4,9 @@
   "titleEn": "The Legend of Zelda: Twilight Princess",
   "description": "《塞尔达传说 黄昏公主》（The Legend of Zelda: Twilight Princess）是 2006 年 GameCube / Wii 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《塞尔达传说 黄昏公主》是 2006 年 GameCube / Wii 上的写实风格塞尔达，以更黑暗的世界观、狼形态和林克与米多娜的关系著称。它被视为《时之笛》公式的一次集大成，适合偏好传统迷宫结构的玩家。",
-  "image": "/img/reviews-webp/the-legend-of-zelda-twilight-princess.webp",
+  "image": "/img/og/the-legend-of-zelda-twilight-princess.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-twilight-princess",
   "platforms": [
     "GameCube",

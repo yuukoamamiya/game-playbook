@@ -10,6 +10,7 @@
     "build:ci": "npm run sync-review-images && docusaurus build && npm run search-index && npm run llms-txt && npm run check-seo",
     "prebuild": "npm run sync-review-images",
     "sync-review-images": "node scripts/sync-review-images.mjs",
+    "og-images": "node scripts/generate-og-images.mjs",
     "search-index": "pagefind --site build --glob \"docs/**/*.html\" --root-selector article --exclude-selectors \".hash-link,.table-of-contents\" --force-language zh",
     "llms-txt": "node scripts/build-llms-txt.mjs",
     "check-seo": "node scripts/check-seo-output.mjs",

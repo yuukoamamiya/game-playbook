@@ -4,7 +4,9 @@
   "titleEn": "Madden NFL 2004",
   "description": "《麦登橄榄球2004》（Madden NFL 2004）是 2003 年 GameCube 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《麦登橄榄球2004》是 EA 2003 年推出的美式足球模拟游戏，以更完整的球队经营、场上战术和转播表现著称。它适合想了解 Madden 系列在 PS2 / GameCube 时代如何确立年货标准的人。",
-  "image": "/img/reviews-webp/madden-nfl-2004.webp",
+  "image": "/img/og/madden-nfl-2004.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004",
   "platforms": [
     "GameCube"

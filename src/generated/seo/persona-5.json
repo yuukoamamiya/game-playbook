@@ -4,7 +4,9 @@
   "titleEn": "Persona 5 Royal",
   "description": "《女神异闻录5》（Persona 5 Royal）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《女神异闻录5》是 Atlus 的回合制 JRPG，以东京高中生生活、迷宫探索和社交羁绊为核心；本页覆盖的是内容更完整的《皇家版》。它适合喜欢长线角色养成、风格化 UI 和都市怪谈题材的玩家。",
-  "image": "/img/reviews-webp/persona-5.webp",
+  "image": "/img/og/persona-5.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5",
   "platforms": [
     "Nintendo Switch"

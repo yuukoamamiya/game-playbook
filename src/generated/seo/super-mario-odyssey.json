@@ -4,7 +4,9 @@
   "titleEn": "Super Mario Odyssey",
   "description": "《超级马力欧 奥德赛》（Super Mario Odyssey）是 2017 年 Nintendo Switch 平台的游戏，Metacritic 97 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧 奥德赛》是 2017 年 Switch 上的沙盒式 3D 平台跳跃游戏，用“附身”机制让玩家操纵敌人和物件解谜。它把探索、收集和动作手感结合得很完整，是 Switch 时代最容易入门的一作马力欧。",
-  "image": "/img/reviews-webp/super-mario-odyssey.webp",
+  "image": "/img/og/super-mario-odyssey.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey",
   "platforms": [
     "Nintendo Switch"

@@ -229,8 +229,12 @@ for (const game of games) {
 }
 
 for (const game of pages) {
-  const imagePath = resolve(imageDir, `${game.slug}.webp`);
-  const image = (await fileExists(imagePath)) ? `/img/reviews-webp/${game.slug}.webp` : null;
+  const heroPath = resolve(imageDir, `${game.slug}.webp`);
+  const ogPath = resolve(root, 'static/img/og', `${game.slug}.webp`);
+  const hasOg = await fileExists(ogPath);
+  const image = hasOg
+    ? `/img/og/${game.slug}.webp`
+    : (await fileExists(heroPath)) ? `/img/reviews-webp/${game.slug}.webp` : null;
   const intro = typeof intros[game.slug] === 'string' ? intros[game.slug].trim() : '';
   // mergeGames() keeps the first record's versionTitle, and games.json is
   // sorted by score, so this is the highest-scoring version's English title.
@@ -259,6 +263,7 @@ for (const game of pages) {
       description,
       intro,
       image,
+      ...(hasOg ? {imageWidth: 1200, imageHeight: 630} : {}),
       url,
       platforms: game.platforms,
       releaseYear: game.releaseYear,

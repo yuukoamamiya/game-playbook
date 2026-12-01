@@ -4,7 +4,9 @@
   "titleEn": "Portal 2",
   "description": "《传送门2》（Portal 2）是 2011 年 PC 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《传送门2》是 Valve 2011 年推出的第一人称物理解谜游戏，在初代基础上加入完整剧情、配音角色和双人合作战役。它把空间解谜和黑色幽默结合得很紧，是少数续作全面超越前作的例子。",
-  "image": "/img/reviews-webp/portal-2.webp",
+  "image": "/img/og/portal-2.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2",
   "platforms": [
     "PC"

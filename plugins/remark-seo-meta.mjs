@@ -86,6 +86,8 @@ export default function remarkSeoMeta() {
       attribute('siteTitle', siteTitle),
       attribute('description', seo.description),
       ...(image ? [attribute('image', image)] : []),
+      ...(seo.imageWidth ? [attribute('imageWidth', seo.imageWidth)] : []),
+      ...(seo.imageHeight ? [attribute('imageHeight', seo.imageHeight)] : []),
       attribute('jsonLd', jsonLd),
     ]));
 

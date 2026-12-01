@@ -4,7 +4,9 @@
   "titleEn": "BioShock",
   "description": "《生化奇兵》（BioShock）是 2007 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 5 家媒体的中文评测与专题译文。",
   "intro": "《生化奇兵》是 Irrational Games 2007 年推出的第一人称射击与沉浸式模拟游戏，故事发生在海底城市销魂城。它把射击、能力搭配和意识形态批判放进同一个空间，是讨论游戏叙事与系统如何互相支撑的常用案例。",
-  "image": "/img/reviews-webp/bioshock.webp",
+  "image": "/img/og/bioshock.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock",
   "platforms": [
     "PC"

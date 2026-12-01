@@ -29,6 +29,7 @@ npm run verify
 - `content/reviews/en/` — 英文原文，只用来翻译核对，不会发布
 - `docs/games/` — 中文游戏页面，一个游戏一页，页内按媒体切换译文
 - `static/img/reviews-webp/` — 页面头图
+- `static/img/og/` — 评分最高 50 个页面的 1200×630 OG 裁剪图，其余页面回退到头图；用 `npm run og-images` 生成
 - `scripts/` — 校验、生成和采集脚本，`scripts/lib/` 是采集公共库，`scripts/archive/` 里是已经用过的一次性脚本
 - `src/lib/mergeGames.ts` — 平台记录合并（最高分/最早年/最高分 URL），首页、侧边栏、SEO 生成和回归测试共用这一份
 - `src/generated/` — 构建时生成的 `games.json`、`catalog.json`，以及按页拆分的 `versions/`、`reviews/`、`seo/`、`related/`；版本表、SEO 元数据和相关游戏都从这里读取，避免文档页全量引入大 JSON

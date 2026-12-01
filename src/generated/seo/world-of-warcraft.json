@@ -4,7 +4,9 @@
   "titleEn": "World of Warcraft",
   "description": "《魔兽世界》（World of Warcraft）是 2004 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Game Studies 等 4 家媒体的中文评测与专题译文。",
   "intro": "《魔兽世界》是暴雪 2004 年推出的 MMORPG，把艾泽拉斯、阵营对立和团队副本做成了持续运营多年的在线世界。它影响了此后几乎所有 MMO 的设计，也是理解网游社交与长期运营的经典样本。",
-  "image": "/img/reviews-webp/world-of-warcraft.webp",
+  "image": "/img/og/world-of-warcraft.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft",
   "platforms": [
     "PC"

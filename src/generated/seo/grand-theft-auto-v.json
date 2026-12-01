@@ -4,7 +4,9 @@
   "titleEn": "Grand Theft Auto V",
   "description": "《侠盗猎车手V》（Grand Theft Auto V）是 2015 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《侠盗猎车手V》是 Rockstar 2013 年首发的开放世界犯罪游戏，用三名主角交叉叙事和庞大的洛圣都地图把系列推向新规模。它后来登陆 PC 与多代主机，是理解现代开放世界商业大作的一个基准点。",
-  "image": "/img/reviews-webp/grand-theft-auto-v.webp",
+  "image": "/img/og/grand-theft-auto-v.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v",
   "platforms": [
     "PC"

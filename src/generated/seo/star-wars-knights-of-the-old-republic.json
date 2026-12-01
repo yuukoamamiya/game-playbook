@@ -4,7 +4,9 @@
   "titleEn": "Star Wars: Knights of the Old Republic",
   "description": "《星球大战：旧共和国武士》（Star Wars: Knights of the Old Republic）是 2003 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《星球大战：旧共和国武士》是 BioWare 2003 年推出的星战角色扮演游戏，把对话选择、队友关系和光暗面倾向放进同一套系统。它常被视为最好的星战游戏之一，适合想找一部能慢慢读故事的人。",
-  "image": "/img/reviews-webp/star-wars-knights-of-the-old-republic.webp",
+  "image": "/img/og/star-wars-knights-of-the-old-republic.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic",
   "platforms": [
     "PC"

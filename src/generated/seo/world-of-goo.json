@@ -4,7 +4,9 @@
   "titleEn": "World of Goo",
   "description": "《粘粘世界》（World of Goo）是 2008 年 Wii / PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《粘粘世界》是 2D Boy 2008 年推出的物理益智游戏，玩家用可粘合的粘粘球搭桥、造塔、解机关。它把简单的物理规则和怪诞幽默结合得很完整，适合想找一款短小但有设计感的独立游戏的人。",
-  "image": "/img/reviews-webp/world-of-goo.webp",
+  "image": "/img/og/world-of-goo.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo",
   "platforms": [
     "Wii",

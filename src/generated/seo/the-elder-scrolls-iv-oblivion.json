@@ -4,7 +4,9 @@
   "titleEn": "The Elder Scrolls IV: Oblivion",
   "description": "《上古卷轴4：湮没》（The Elder Scrolls IV: Oblivion）是 2006 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、RPG Site 等 5 家媒体的中文评测与专题译文。",
   "intro": "《上古卷轴4：湮没》是 Bethesda 2006 年推出的开放世界 RPG，把赛洛迪尔省、公会线和湮没之门放进第一人称沙盒。它承上启下地连接了《晨风》和《天际》，适合想理解 Bethesda 式开放世界演进的人。",
-  "image": "/img/reviews-webp/the-elder-scrolls-iv-oblivion.webp",
+  "image": "/img/og/the-elder-scrolls-iv-oblivion.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-iv-oblivion",
   "platforms": [
     "PC"

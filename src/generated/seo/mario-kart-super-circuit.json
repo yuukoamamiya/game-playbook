@@ -4,7 +4,9 @@
   "titleEn": "Mario Kart: Super Circuit",
   "description": "《马力欧卡丁车 超级赛道》（Mario Kart: Super Circuit）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《马力欧卡丁车 超级赛道》是 2001 年 GBA 上的系列第三作，沿用 SNES 初代的表现方式，并把赛道和手感做得更完整。它适合想在掌机上补经典卡丁车、或研究 GBA 硬件限制下如何做竞速游戏的人。",
-  "image": "/img/reviews-webp/mario-kart-super-circuit.webp",
+  "image": "/img/og/mario-kart-super-circuit.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit",
   "platforms": [
     "Game Boy Advance"

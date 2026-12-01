@@ -4,7 +4,9 @@
   "titleEn": "Grand Theft Auto III",
   "description": "《侠盗猎车手 III》（Grand Theft Auto III）是 2002 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《侠盗猎车手 III》是 2001 年把系列带入 3D 开放世界的关键一作，用自由城、任务链和电台音乐确立了此后 GTA 的基本形态。它适合想追溯现代开放世界犯罪游戏起点的人。",
-  "image": "/img/reviews-webp/grand-theft-auto-iii.webp",
+  "image": "/img/og/grand-theft-auto-iii.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii",
   "platforms": [
     "PC"

@@ -4,7 +4,9 @@
   "titleEn": "The Legend of Zelda: Breath of the Wild",
   "description": "《塞尔达传说：旷野之息》（The Legend of Zelda: Breath of the Wild）是 2017 年 Nintendo Switch / Nintendo Switch 2 平台的游戏，Metacritic 97 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《塞尔达传说：旷野之息》是 2017 年 Switch / Wii U 的开放世界动作冒险，以物理与化学系统、无引导探索和高自由度解谜著称。它重新定义了现代开放世界的“好奇心驱动”设计，也是理解后续《王国之泪》的起点。",
-  "image": "/img/reviews-webp/the-legend-of-zelda-breath-of-the-wild.webp",
+  "image": "/img/og/the-legend-of-zelda-breath-of-the-wild.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild",
   "platforms": [
     "Nintendo Switch",

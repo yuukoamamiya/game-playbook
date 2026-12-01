@@ -4,7 +4,9 @@
   "titleEn": "Super Smash Bros. Brawl",
   "description": "《任天堂明星大乱斗X》（Super Smash Bros. Brawl）是 2008 年 Wii 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《任天堂明星大乱斗X》是 2008 年 Wii 上的平台格斗游戏，靠庞大的角色阵容、亚空间使者和大量收藏要素撑起内容量。它适合想了解大乱斗从聚会游戏走向大型跨界作品的那一步。",
-  "image": "/img/reviews-webp/super-smash-bros-brawl.webp",
+  "image": "/img/og/super-smash-bros-brawl.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-brawl",
   "platforms": [
     "Wii"

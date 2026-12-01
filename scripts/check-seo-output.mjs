@@ -71,7 +71,9 @@ for (const slug of gameDirectories) {
 
   const ogImage = metaContent(html, 'property', 'og:image');
   if (!ogImage) errors.push(`${slug}: missing og:image`);
-  else if (!ogImage.includes('/img/reviews-webp/')) errors.push(`${slug}: og:image is not the page hero`);
+  else if (!ogImage.includes('/img/og/') && !ogImage.includes('/img/reviews-webp/')) {
+    errors.push(`${slug}: og:image is not a generated social image`);
+  }
 
   const canonical = [...html.matchAll(/<link\b[^>]*>/gi)]
     .map((match) => attributes(match[0]))

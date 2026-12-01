@@ -4,7 +4,9 @@
   "titleEn": "Grim Fandango",
   "description": "《冥界狂想曲》（Grim Fandango）是 1998 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《冥界狂想曲》是 LucasArts 1998 年推出的图形冒险游戏，以亡灵节为灵感，讲来世旅行中介曼尼·卡拉维拉的故事。它把黑色幽默、墨西哥民俗和解谜结合得极有辨识度，是冒险游戏黄金年代的必补之作。",
-  "image": "/img/reviews-webp/grim-fandango.webp",
+  "image": "/img/og/grim-fandango.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango",
   "platforms": [
     "PC"

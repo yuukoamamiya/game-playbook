@@ -4,7 +4,9 @@
   "titleEn": "Grand Theft Auto VI",
   "description": "《侠盗猎车手VI》（Grand Theft Auto VI）是 2026 年 PlayStation 5 平台的游戏，Metacritic 99 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《侠盗猎车手VI》是 Rockstar 时隔多年的系列正统新作，把开放世界犯罪题材带到 PlayStation 5 等新平台。收录的评测重点讨论它在密度、互动细节和叙事规模上的推进，适合想了解这一代 GTA 究竟把沙盒做到了什么程度的读者。",
-  "image": "/img/reviews-webp/grand-theft-auto-vi.webp",
+  "image": "/img/og/grand-theft-auto-vi.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi",
   "platforms": [
     "PlayStation 5"

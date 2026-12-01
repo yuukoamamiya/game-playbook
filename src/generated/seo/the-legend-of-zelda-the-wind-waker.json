@@ -4,7 +4,9 @@
   "titleEn": "The Legend of Zelda: The Wind Waker",
   "description": "《塞尔达传说 风之杖》（The Legend of Zelda: The Wind Waker）是 2003 年 GameCube 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《塞尔达传说 风之杖》是 2003 年 GameCube 上的卡通渲染塞尔达，以航海探索、岛屿链和鲜明的美术风格著称。它当年因画风争议不小，如今常被视为系列最具冒险气质的一作。",
-  "image": "/img/reviews-webp/the-legend-of-zelda-the-wind-waker.webp",
+  "image": "/img/og/the-legend-of-zelda-the-wind-waker.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker",
   "platforms": [
     "GameCube"

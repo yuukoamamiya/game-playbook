@@ -4,7 +4,9 @@
   "titleEn": "Sid Meier's Civilization IV",
   "description": "《席德·梅尔的文明IV》（Sid Meier's Civilization IV）是 2005 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《文明IV》是 Firaxis 2005 年推出的 4X 回合制策略游戏，加入宗教、内政和更细的外交系统。它常被视为系列在复杂度与可读性之间平衡得最好的一作，适合想入坑《文明》的人。",
-  "image": "/img/reviews-webp/sid-meiers-civilization-iv.webp",
+  "image": "/img/og/sid-meiers-civilization-iv.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iv",
   "platforms": [
     "PC"

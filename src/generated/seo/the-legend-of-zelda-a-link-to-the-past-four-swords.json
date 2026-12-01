@@ -4,7 +4,9 @@
   "titleEn": "The Legend of Zelda: A Link to the Past / Four Swords",
   "description": "《塞尔达传说 众神的三角力量与四支剑》（The Legend of Zelda: A Link to the Past / Four Swords）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《塞尔达传说 众神的三角力量与四支剑》是 2002 年 GBA 卡带，一半是《众神的三角力量》的移植，一半是支持多人联机的《四支剑》。它适合想了解塞尔达多人玩法早期形态、或想在掌机上补 2D 塞尔达的人。",
-  "image": "/img/reviews-webp/the-legend-of-zelda-a-link-to-the-past-four-swords.webp",
+  "image": "/img/og/the-legend-of-zelda-a-link-to-the-past-four-swords.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords",
   "platforms": [
     "Game Boy Advance"

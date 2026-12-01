@@ -4,7 +4,9 @@
   "titleEn": "Mass Effect 2",
   "description": "《质量效应2》（Mass Effect 2）是 2010 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
   "intro": "《质量效应2》是 BioWare 2010 年推出的科幻角色扮演射击游戏，以队友招募、选择后果和“自杀任务”式终局著称。它在系列里常被视为角色塑造和任务结构的高峰，适合想补太空歌剧 RPG 的玩家。",
-  "image": "/img/reviews-webp/mass-effect-2.webp",
+  "image": "/img/og/mass-effect-2.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2",
   "platforms": [
     "PC"

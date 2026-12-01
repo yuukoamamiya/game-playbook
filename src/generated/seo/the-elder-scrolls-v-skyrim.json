@@ -4,7 +4,9 @@
   "titleEn": "The Elder Scrolls V: Skyrim",
   "description": "《上古卷轴5：天际》（The Elder Scrolls V: Skyrim）是 2011 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
   "intro": "《上古卷轴5：天际》是 Bethesda 2011 年推出的开放世界 RPG，以自由度、龙吼、派系线和几乎无穷的 mod 生态著称。它把“想去哪就去哪”的沙盒体验做成了大众现象，是理解现代开放世界的重要参照。",
-  "image": "/img/reviews-webp/the-elder-scrolls-v-skyrim.webp",
+  "image": "/img/og/the-elder-scrolls-v-skyrim.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim",
   "platforms": [
     "PC"

@@ -4,7 +4,9 @@
   "titleEn": "Baldur's Gate 3",
   "description": "《博德之门3》（Baldur's Gate 3）是 2023 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《博德之门3》是拉瑞安工作室 2023 年推出的《龙与地下城》规则 CRPG，以高自由度选择、回合制战斗和完整配音的角色群著称。它把桌面跑团的临场感搬进电子游戏，适合想找深度角色扮演体验的玩家。",
-  "image": "/img/reviews-webp/baldurs-gate-3.webp",
+  "image": "/img/og/baldurs-gate-3.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3",
   "platforms": [
     "PC"

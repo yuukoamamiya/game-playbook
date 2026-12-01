@@ -4,7 +4,9 @@
   "titleEn": "Elden Ring",
   "description": "《艾尔登法环》（Elden Ring）是 2022 年 PC / Nintendo Switch 2 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Unwinnable 等 4 家媒体的中文评测与专题译文。",
   "intro": "《艾尔登法环》是 FromSoftware 2022 年推出的开放世界动作 RPG，把《黑暗之魂》式战斗放进交界地，并请乔治·R·R·马丁参与神话设定。它用高难度、强探索和大量隐藏内容撑起百小时体验，是理解现代魂系设计的关键作品。",
-  "image": "/img/reviews-webp/elden-ring.webp",
+  "image": "/img/og/elden-ring.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring",
   "platforms": [
     "PC",

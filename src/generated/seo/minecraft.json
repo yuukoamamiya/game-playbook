@@ -4,7 +4,9 @@
   "titleEn": "Minecraft",
   "description": "《我的世界》（Minecraft）是 2011 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 7 家媒体的中文评测与专题译文。",
   "intro": "《我的世界》是 Mojang 2011 年推出的沙盒生存游戏，用方块、合成和程序生成世界把“自己定目标”变成核心玩法。它既是生存游戏，也是创作工具，适合想理解开放沙盒如何长期留住玩家的人。",
-  "image": "/img/reviews-webp/minecraft.webp",
+  "image": "/img/og/minecraft.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/minecraft",
   "platforms": [
     "PC"

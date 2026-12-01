@@ -6,6 +6,8 @@ type SeoMetaProps = {
   siteTitle: string;
   description: string;
   image?: string;
+  imageWidth?: number | string;
+  imageHeight?: number | string;
   /** JSON-LD encoded with encodeURIComponent so it survives MDX attribute escaping. */
   jsonLd?: string;
 };
@@ -29,6 +31,8 @@ export default function SeoMeta({
   siteTitle,
   description,
   image,
+  imageWidth,
+  imageHeight,
   jsonLd,
 }: SeoMetaProps): React.ReactElement {
   const schema = decodeJsonLd(jsonLd);
@@ -41,6 +45,12 @@ export default function SeoMeta({
       <meta property="og:description" content={description} />
       {image && <meta property="og:image" content={image} />}
       {image && <meta property="og:image:alt" content={title} />}
+      {image && imageWidth && imageHeight && (
+        <meta property="og:image:width" content={String(imageWidth)} />
+      )}
+      {image && imageWidth && imageHeight && (
+        <meta property="og:image:height" content={String(imageHeight)} />
+      )}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />

@@ -4,7 +4,9 @@
   "titleEn": "Super Mario Galaxy",
   "description": "《超级马力欧 银河》（Super Mario Galaxy）是 2007 年 Wii 平台的游戏，Metacritic 97 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《超级马力欧 银河》是 2007 年 Wii 上的 3D 平台跳跃代表作，以星球重力、球形关卡和管弦乐配乐闻名。它把马力欧的跳跃手感放进宇宙尺度，适合想从系列原点理解 3D 马力欧的人。",
-  "image": "/img/reviews-webp/super-mario-galaxy.webp",
+  "image": "/img/og/super-mario-galaxy.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy",
   "platforms": [
     "Wii"

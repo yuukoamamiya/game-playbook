@@ -4,7 +4,9 @@
   "titleEn": "The Orange Box",
   "description": "《橙盒》（The Orange Box）是 2007 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《橙盒》是 Valve 2007 年推出的合集，包含《半条命2》两章、初代《传送门》和《军团要塞2》。一张碟里同时放进叙事射击、物理解谜和多人对战，适合想一次补齐 Valve 那个时期代表作的人。",
-  "image": "/img/reviews-webp/the-orange-box.webp",
+  "image": "/img/og/the-orange-box.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-orange-box",
   "platforms": [
     "PC"

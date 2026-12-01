@@ -4,7 +4,9 @@
   "titleEn": "The Legend of Zelda: Tears of the Kingdom",
   "description": "《塞尔达传说 王国之泪》（The Legend of Zelda: Tears of the Kingdom）是 2023 年 Nintendo Switch / Nintendo Switch 2 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《塞尔达传说 王国之泪》是 2023 年 Switch 上《旷野之息》的直接续作，用究极手、余料建造等系统把解谜和载具制造交给玩家。它在同一张海拉鲁地图上叠出天空与地底两层新空间，适合已经玩过前作、想看看自由度还能怎么加码的人。",
-  "image": "/img/reviews-webp/the-legend-of-zelda-tears-of-the-kingdom.webp",
+  "image": "/img/og/the-legend-of-zelda-tears-of-the-kingdom.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-tears-of-the-kingdom",
   "platforms": [
     "Nintendo Switch",

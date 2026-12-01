@@ -4,7 +4,9 @@
   "titleEn": "SoulCalibur II",
   "description": "《灵魂能力II》（SoulCalibur II）是 2003 年 GameCube 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《灵魂能力II》是 Namco 2003 年推出的 3D 格斗游戏，以武器对决、自由移动和各平台独占客串角色著称。它在硬核格斗和易上手之间平衡得很好，是 GameCube 时代最常被提起的格斗游戏之一。",
-  "image": "/img/reviews-webp/soulcalibur-ii.webp",
+  "image": "/img/og/soulcalibur-ii.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/soulcalibur-ii",
   "platforms": [
     "GameCube"

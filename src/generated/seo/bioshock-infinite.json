@@ -4,7 +4,9 @@
   "titleEn": "BioShock Infinite",
   "description": "《生化奇兵：无限》（BioShock Infinite）是 2013 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《生化奇兵：无限》是 Irrational Games 2013 年推出的第一人称射击游戏，把舞台从海底搬到空中城市哥伦比亚，围绕布克与伊丽莎白的关系展开。它延续了系列把系统、世界观和叙事绑在一起的做法。",
-  "image": "/img/reviews-webp/bioshock-infinite.webp",
+  "image": "/img/og/bioshock-infinite.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite",
   "platforms": [
     "PC"

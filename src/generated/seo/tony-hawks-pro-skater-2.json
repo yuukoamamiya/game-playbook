@@ -4,7 +4,9 @@
   "titleEn": "Tony Hawk's Pro Skater 2",
   "description": "《托尼·霍克职业滑板2》（Tony Hawk's Pro Skater 2）是 2000 年 Game Boy Advance / PC 平台的游戏，Metacritic 95 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《托尼·霍克职业滑板2》是 Neversoft 2000 年推出的滑板游戏，用连招、手动平衡和授权音乐定义了这类游戏的黄金标准。它常被视为体育游戏里手感与文化的双重标杆。",
-  "image": "/img/reviews-webp/tony-hawks-pro-skater-2.webp",
+  "image": "/img/og/tony-hawks-pro-skater-2.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2",
   "platforms": [
     "Game Boy Advance",

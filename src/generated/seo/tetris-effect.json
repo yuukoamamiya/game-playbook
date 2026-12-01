@@ -4,7 +4,9 @@
   "titleEn": "Tetris Effect: Connected",
   "description": "《俄罗斯方块效应》（Tetris Effect: Connected）是 2021 年 Nintendo Switch 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《俄罗斯方块效应》是水口哲也团队 Enhance 推出的《俄罗斯方块》变体，把落块、音乐、粒子和震动反馈融成一种视听体验。它适合想找一款能长时间放松游玩的益智游戏，或对“游戏与音乐如何同步”感兴趣的人。",
-  "image": "/img/reviews-webp/tetris-effect.webp",
+  "image": "/img/og/tetris-effect.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect",
   "platforms": [
     "Nintendo Switch"

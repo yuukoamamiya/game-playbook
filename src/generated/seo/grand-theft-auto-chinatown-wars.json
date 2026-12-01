@@ -4,7 +4,9 @@
   "titleEn": "Grand Theft Auto: Chinatown Wars",
   "description": "《侠盗猎车手 血战唐人街》（Grand Theft Auto: Chinatown Wars）是 2009 年 Nintendo DS 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、4Gamer.net 的中文评测与专题译文。",
   "intro": "《侠盗猎车手 血战唐人街》是 2009 年 Nintendo DS 上的俯视角 GTA，用触屏小游戏、毒品交易和自由城故事做出掌机版的新形态。它常被视为被低估的一作，适合想看不靠 3D 大地图也能做 GTA 的读者。",
-  "image": "/img/reviews-webp/grand-theft-auto-chinatown-wars.webp",
+  "image": "/img/og/grand-theft-auto-chinatown-wars.webp",
+  "imageWidth": 1200,
+  "imageHeight": 630,
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-chinatown-wars",
   "platforms": [
     "Nintendo DS"

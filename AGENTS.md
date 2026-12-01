@@ -41,6 +41,7 @@ content/reviews/en/              私有英文来源，不会随 docs 发布
 docs/games/                      公开的中文游戏页面，每个 slug 一页
 docs/about.md                    收录标准、数据来源与译文说明
 static/img/reviews-webp/         游戏页面使用的头图
+static/img/og/                   评分最高的 50 个页面的 1200×630 OG 裁剪图（其余页面回退到头图）
 static/robots.txt                AI 检索爬虫策略与 sitemap 声明
 scripts/                         数据校验、生成和仍在使用的采集脚本
 scripts/lib/                     采集公共库：csv、fetch（含代理/超时重试）、images、concurrency、site
@@ -121,6 +122,7 @@ docs/agent-history.md            历史决策记录，不作为当前待办清�
 - 原创中文导语放在 `data/game-intros.json`，按 `slug` 索引，缺失时页面不额外插入导语。导语是编辑性文字，可以交代作品年代、类型或设计背景；平台、评分、年份等结构化事实仍以主数据为准，不要在这里维护一份可解析的事实表。
 - Docusaurus 主题输出单独维护在 `src/theme/`：`LastUpdated` 负责中文「最后更新于」，`DocBreadcrumbs/StructuredData` 负责给面包屑补上站点根和文档库层级，`MDXComponents` 负责把「游戏头图」标记为 LCP eager。
 - `static/robots.txt` 显式列出允许的 AI 检索爬虫；`scripts/build-llms-txt.mjs` 在构建后从 `catalog.json` 生成 `build/llms.txt`。
+- `og:image` 优先使用 `static/img/og/<slug>.webp`（评分最高的 50 个页面，1200×630），没有裁剪图时回退到 `static/img/reviews-webp/<slug>.webp`。新增高分游戏后跑 `npm run og-images`，不要为 238 页批量生成重复图。
 - 修改 SEO 相关代码后跑 `npm run build`，`scripts/check-seo-output.mjs` 会逐页检查 description、og:image、canonical、h1 和 JSON-LD。
 - 生产构建在 `docusaurus.config.ts` 里设置了 `DOCUSAURUS_NO_PERSISTENT_CACHE=1`：remark 插件在编译时读取 `src/generated/`，而 Rspack 持久缓存只按 MDX 文件内容判断，主数据更新后它会继续复用旧页面。除非给缓存补上可靠的 buildDependencies 并验证过，不要移除这个开关。
 
@@ -189,6 +191,7 @@ GameSpot 正文插图放在 `content/reviews/en/<slug>/images/`，统一压成 W
 - `generate-games-data.mjs`（`npm run generate-data`）：生成 `src/generated/` 下的前台数据（含 `catalog.json` 与按 slug 拆分的 `versions/`、`reviews/`、`seo/`、`related/`）。
 - `build-llms-txt.mjs`（`npm run llms-txt`）：从 `catalog.json` 生成 `build/llms.txt`，只在构建后运行。
 - `check-seo-output.mjs`（`npm run check-seo`）：构建后逐页检查 description、og:image、canonical、h1 和 JSON-LD，失败时退出码非零。
+- `generate-og-images.mjs`（`npm run og-images`）：为评分最高的 50 个页面生成 1200×630 的 WebP OG 裁剪图，写入 `static/img/og/`；`--all` 覆盖全部，`--force` 重新生成。依赖 PATH 中的 `ffmpeg`。
 - `check-scripts-syntax.mjs`（`npm run check:scripts`）：检查所有 `.mjs` 脚本语法（跳过 `archive/`）。
 - `content-manifest.mjs`、`data-store.mjs`、`media-sources.mjs`：被上述脚本复用的工具模块；改数据结构时看它们。`numberValue` 在 `data-store.mjs`，`>= 0` 有效（0 分保留）。
 - `add-confirmed-links.mjs` + `data/confirmed-links.json`：人工确认入口的批量写入；`collect-aftermath/rps/rpgamer/theorist-links.mjs` 已改为 thin wrapper。
