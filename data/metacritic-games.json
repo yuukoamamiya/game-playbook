@@ -316,10 +316,17 @@
     "sources": [
       {
         "site": "gamespot",
-        "kind": "feature",
+        "kind": "review",
         "language": "en",
         "score": null,
         "url": "https://www.gamespot.com/reviews/tony-hawks-pro-skater-2-review/1900-2630641/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2001/11/12/tony-hawks-pro-skater-2"
       }
     ]
   },
@@ -3343,6 +3350,13 @@
         "language": "en",
         "score": 9.6,
         "url": "https://www.gamespot.com/reviews/grand-theft-auto-san-andreas-review/1900-6111345/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2004/10/25/grand-theft-auto-san-andreas-6"
       }
     ]
   },
@@ -3462,6 +3476,13 @@
         "language": "en",
         "score": 9,
         "url": "https://www.gamespot.com/reviews/homeworld-review/1900-2537718/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/1999/10/01/homeworld"
       }
     ]
   },
@@ -4220,6 +4241,13 @@
         "language": "en",
         "score": 8.5,
         "url": "https://www.gamespot.com/reviews/system-shock-2-review/1900-2533150/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2000/07/15/system-shock-2"
       }
     ]
   },
@@ -4382,6 +4410,13 @@
         "language": "en",
         "score": 8.6,
         "url": "https://www.gamespot.com/reviews/tom-clancys-splinter-cell-chaos-theory-review/1900-6121159/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2005/03/24/tom-clancys-splinter-cell-chaos-theory-4"
       }
     ]
   },
@@ -4403,6 +4438,13 @@
         "language": "en",
         "score": 9,
         "url": "https://www.ign.com/articles/trails-in-the-sky-2nd-chapter-review"
+      },
+      {
+        "site": "rpgsite",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.rpgsite.net/review/21308-trails-in-the-sky-2nd-chapter-review"
       }
     ]
   },
@@ -4579,6 +4621,13 @@
         "language": "en",
         "score": 9.2,
         "url": "https://www.gamespot.com/reviews/baldurs-gate-review/1900-2538129/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2004/10/19/baldurs-gate"
       }
     ]
   },
@@ -5335,6 +5384,13 @@
         "language": "en",
         "score": 9.2,
         "url": "https://www.gamespot.com/reviews/neverwinter-nights-review/1900-2872002/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2002/06/21/neverwinter-nights"
       }
     ]
   },
@@ -5426,6 +5482,13 @@
         "language": "en",
         "score": 9,
         "url": "https://www.gamespot.com/reviews/planescape-torment-review/1900-2535119/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/1999/12/18/planescape-torment"
       }
     ]
   },
@@ -5671,6 +5734,13 @@
         "language": "en",
         "score": 9.3,
         "url": "https://www.gamespot.com/reviews/the-operative-no-one-lives-forever-review/1900-2652466/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2000/11/11/no-one-lives-forever-3"
       }
     ]
   },
@@ -5692,6 +5762,13 @@
         "language": "en",
         "score": 8.4,
         "url": "https://www.gamespot.com/reviews/tiger-woods-pga-tour-2005-review/1900-6108231/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2004/09/22/tiger-woods-pga-tour-2005-2"
       }
     ]
   },
@@ -5744,10 +5821,17 @@
     "sources": [
       {
         "site": "gamespot",
-        "kind": "feature",
+        "kind": "review",
         "language": "en",
         "score": null,
         "url": "https://www.gamespot.com/reviews/tony-hawks-pro-skater-2-review/1900-2630641/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2000/09/20/tony-hawks-pro-skater-2-7"
       }
     ]
   },
@@ -6014,6 +6098,13 @@
         "language": "en",
         "score": 9.3,
         "url": "https://www.gamespot.com/reviews/black-and-white-review/1900-2702884/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.eurogamer.net/r-baw"
       }
     ]
   },
@@ -6934,6 +7025,13 @@
         "language": "en",
         "score": 8.9,
         "url": "https://www.gamespot.com/reviews/silent-hunter-iii-review/1900-6121268/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2005/03/18/silent-hunter-iii"
       }
     ]
   },
@@ -7039,6 +7137,13 @@
         "language": "en",
         "score": 9.3,
         "url": "https://www.gamespot.com/reviews/the-chronicles-of-riddick-escape-from-butcher-bay/1900-6099643/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2004/05/29/the-chronicles-of-riddick-escape-from-butcher-bay"
       }
     ]
   },
@@ -7237,6 +7342,13 @@
         "language": "en",
         "score": 9,
         "url": "https://www.ign.com/articles/valheim-early-access-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "feature",
+        "language": "en",
+        "score": null,
+        "url": "https://www.gamespot.com/articles/valheim-succeeds-by-not-starving-you/1100-6488320"
       }
     ]
   },
@@ -7810,6 +7922,13 @@
         "language": "en",
         "score": null,
         "url": "https://www.gamespot.com/reviews/vampire-crawlers-review-pixel-perfect-pandemonium/1900-6418483/"
+      },
+      {
+        "site": "pcgamer",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.pcgamer.com/games/roguelike/vampire-crawlers-review"
       }
     ]
   },
@@ -8167,6 +8286,13 @@
         "language": "en",
         "score": 9.2,
         "url": "https://www.gamespot.com/reviews/viewtiful-joe-review/1900-6076434/"
+      },
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.ign.com/articles/2003/10/03/viewtiful-joe-4"
       }
     ]
   },
@@ -8216,6 +8342,13 @@
         "language": "en",
         "score": 9.1,
         "url": "https://www.ign.com/articles/2002/08/09/nfl-2k3-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.gamespot.com/reviews/nfl-2k3-review/1900-2877102/"
       }
     ]
   },
@@ -8293,6 +8426,13 @@
         "language": "en",
         "score": null,
         "url": "https://www.ign.com/articles/2003/12/09/prince-of-persia-review-2"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.gamespot.com/reviews/prince-of-persia-the-sands-of-time-review/1900-6081687"
       }
     ]
   },
@@ -8370,6 +8510,13 @@
         "language": "en",
         "score": 8.9,
         "url": "https://www.gamespot.com/reviews/resident-evil-review/1900-2863158/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.eurogamer.net/r-residentevil-gc"
       }
     ]
   },

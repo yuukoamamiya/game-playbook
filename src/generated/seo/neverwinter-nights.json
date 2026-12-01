@@ -2,7 +2,7 @@
   "slug": "neverwinter-nights",
   "title": "无冬之夜（Neverwinter Nights）评测与 Metacritic 评分",
   "titleEn": "Neverwinter Nights",
-  "description": "《无冬之夜》（Neverwinter Nights）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot 的中文评测与专题译文。",
+  "description": "《无冬之夜》（Neverwinter Nights）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《无冬之夜》是 BioWare 的《龙与地下城》RPG，以模块化战役、多人联机和强大的 Aurora 工具集著称。它把桌面跑团的持续性带进电子游戏，适合想找可长期游玩或创作的 CRPG 的人。",
   "image": "/img/reviews-webp/neverwinter-nights.webp",
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights",
@@ -20,6 +20,14 @@
       "language": "en",
       "score": 9.2,
       "url": "https://www.gamespot.com/reviews/neverwinter-nights-review/1900-2872002/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2002/06/21/neverwinter-nights"
     }
   ],
   "schema": {
@@ -30,7 +38,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights",
         "name": "无冬之夜（Neverwinter Nights）评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《无冬之夜》（Neverwinter Nights）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot 的中文评测与专题译文。",
+        "description": "《无冬之夜》（Neverwinter Nights）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -46,7 +54,8 @@
           "@id": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights#videogame"
         },
         "citation": [
-          "https://www.gamespot.com/reviews/neverwinter-nights-review/1900-2872002/"
+          "https://www.gamespot.com/reviews/neverwinter-nights-review/1900-2872002/",
+          "https://www.ign.com/articles/2002/06/21/neverwinter-nights"
         ]
       },
       {

@@ -2,7 +2,7 @@
   "slug": "black-and-white",
   "title": "黑与白（Black & White）评测与 Metacritic 评分",
   "titleEn": "Black & White",
-  "description": "《黑与白》（Black & White）是 2001 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot 的中文评测与专题译文。",
+  "description": "《黑与白》（Black & White）是 2001 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《黑与白》是 Lionhead 的“神模拟”游戏，玩家用鼠标手势施法、管理村落，并训练一只会学习的巨兽。它把善恶选择和宠物养成放进同一套系统，适合想补 Peter Molyneux 式实验作品的人。",
   "image": "/img/reviews-webp/black-and-white.webp",
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/black-and-white",
@@ -20,6 +20,14 @@
       "language": "en",
       "score": 9.3,
       "url": "https://www.gamespot.com/reviews/black-and-white-review/1900-2702884/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/r-baw"
     }
   ],
   "schema": {
@@ -30,7 +38,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/black-and-white#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/black-and-white",
         "name": "黑与白（Black & White）评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《黑与白》（Black & White）是 2001 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot 的中文评测与专题译文。",
+        "description": "《黑与白》（Black & White）是 2001 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -46,7 +54,8 @@
           "@id": "https://game-playbook.amamiyayuuko.com/docs/games/black-and-white#videogame"
         },
         "citation": [
-          "https://www.gamespot.com/reviews/black-and-white-review/1900-2702884/"
+          "https://www.gamespot.com/reviews/black-and-white-review/1900-2702884/",
+          "https://www.eurogamer.net/r-baw"
         ]
       },
       {

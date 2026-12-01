@@ -2,7 +2,7 @@
   "slug": "tiger-woods-pga-tour-2005",
   "title": "泰格·伍兹 PGA 巡回赛 2005 评测与 Metacritic 评分",
   "titleEn": "Tiger Woods PGA Tour 2005",
-  "description": "《泰格·伍兹 PGA 巡回赛 2005》（Tiger Woods PGA Tour 2005）是 2004 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot 的中文评测与专题译文。",
+  "description": "《泰格·伍兹 PGA 巡回赛 2005》（Tiger Woods PGA Tour 2005）是 2004 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《泰格·伍兹 PGA 巡回赛 2005》是 EA 的高尔夫模拟游戏，以球员创建、球场数量和更完整的生涯模式著称。它适合想补 2000 年代体育模拟、或找一款节奏舒缓的竞技游戏的人。",
   "image": "/img/reviews-webp/tiger-woods-pga-tour-2005.webp",
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005",
@@ -20,6 +20,14 @@
       "language": "en",
       "score": 8.4,
       "url": "https://www.gamespot.com/reviews/tiger-woods-pga-tour-2005-review/1900-6108231/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2004/09/22/tiger-woods-pga-tour-2005-2"
     }
   ],
   "schema": {
@@ -30,7 +38,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005",
         "name": "泰格·伍兹 PGA 巡回赛 2005 评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《泰格·伍兹 PGA 巡回赛 2005》（Tiger Woods PGA Tour 2005）是 2004 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot 的中文评测与专题译文。",
+        "description": "《泰格·伍兹 PGA 巡回赛 2005》（Tiger Woods PGA Tour 2005）是 2004 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -46,7 +54,8 @@
           "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005#videogame"
         },
         "citation": [
-          "https://www.gamespot.com/reviews/tiger-woods-pga-tour-2005-review/1900-6108231/"
+          "https://www.gamespot.com/reviews/tiger-woods-pga-tour-2005-review/1900-6108231/",
+          "https://www.ign.com/articles/2004/09/22/tiger-woods-pga-tour-2005-2"
         ]
       },
       {

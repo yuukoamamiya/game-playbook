@@ -2,7 +2,7 @@
   "slug": "tom-clancys-splinter-cell-chaos-theory",
   "title": "汤姆·克兰西的细胞分裂：混沌理论评测与 Metacritic 评分",
   "titleEn": "Tom Clancy's Splinter Cell: Chaos Theory",
-  "description": "《汤姆·克兰西的细胞分裂：混沌理论》（Tom Clancy's Splinter Cell: Chaos Theory）是 2005 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot 的中文评测与专题译文。",
+  "description": "《汤姆·克兰西的细胞分裂：混沌理论》（Tom Clancy's Splinter Cell: Chaos Theory）是 2005 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《细胞分裂：混沌理论》是 Ubisoft 的潜行动作游戏，以光影、声音和情报收集为核心，山姆·费舍尔的装备与动作也更完整。它常被视为系列玩法最成熟的一作，适合喜欢慢节奏潜入的人。",
   "image": "/img/reviews-webp/tom-clancys-splinter-cell-chaos-theory.webp",
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell-chaos-theory",
@@ -20,6 +20,14 @@
       "language": "en",
       "score": 8.6,
       "url": "https://www.gamespot.com/reviews/tom-clancys-splinter-cell-chaos-theory-review/1900-6121159/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2005/03/24/tom-clancys-splinter-cell-chaos-theory-4"
     }
   ],
   "schema": {
@@ -30,7 +38,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell-chaos-theory#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell-chaos-theory",
         "name": "汤姆·克兰西的细胞分裂：混沌理论评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《汤姆·克兰西的细胞分裂：混沌理论》（Tom Clancy's Splinter Cell: Chaos Theory）是 2005 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot 的中文评测与专题译文。",
+        "description": "《汤姆·克兰西的细胞分裂：混沌理论》（Tom Clancy's Splinter Cell: Chaos Theory）是 2005 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -46,7 +54,8 @@
           "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell-chaos-theory#videogame"
         },
         "citation": [
-          "https://www.gamespot.com/reviews/tom-clancys-splinter-cell-chaos-theory-review/1900-6121159/"
+          "https://www.gamespot.com/reviews/tom-clancys-splinter-cell-chaos-theory-review/1900-6121159/",
+          "https://www.ign.com/articles/2005/03/24/tom-clancys-splinter-cell-chaos-theory-4"
         ]
       },
       {

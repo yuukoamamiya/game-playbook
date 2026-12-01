@@ -56,6 +56,7 @@ export const mediaLabels = {
   ign: 'IGN',
   gamespot: 'GameSpot',
   eurogamer: 'Eurogamer',
+  pcgamer: 'PC Gamer',
   nintendolife: 'Nintendo Life',
   rockpapershotgun: 'Rock Paper Shotgun',
   rpgsite: 'RPG Site',

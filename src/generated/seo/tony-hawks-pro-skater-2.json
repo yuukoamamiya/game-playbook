@@ -2,7 +2,7 @@
   "slug": "tony-hawks-pro-skater-2",
   "title": "托尼·霍克职业滑板2（Tony Hawk's Pro Skater 2）评测与 Metacritic 评分",
   "titleEn": "Tony Hawk's Pro Skater 2",
-  "description": "《托尼·霍克职业滑板2》（Tony Hawk's Pro Skater 2）是 2000 年 Game Boy Advance / PC 平台的游戏，Metacritic 95 分。本站收录 GameSpot 的中文评测与专题译文。",
+  "description": "《托尼·霍克职业滑板2》（Tony Hawk's Pro Skater 2）是 2000 年 Game Boy Advance / PC 平台的游戏，Metacritic 95 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《托尼·霍克职业滑板2》是 Neversoft 2000 年推出的滑板游戏，用连招、手动平衡和授权音乐定义了这类游戏的黄金标准。它常被视为体育游戏里手感与文化的双重标杆。",
   "image": "/img/reviews-webp/tony-hawks-pro-skater-2.webp",
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2",
@@ -17,10 +17,26 @@
     {
       "site": "gamespot",
       "label": "GameSpot",
-      "kind": "feature",
+      "kind": "review",
       "language": "en",
       "score": null,
       "url": "https://www.gamespot.com/reviews/tony-hawks-pro-skater-2-review/1900-2630641/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2001/11/12/tony-hawks-pro-skater-2"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2000/09/20/tony-hawks-pro-skater-2-7"
     }
   ],
   "schema": {
@@ -31,7 +47,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2",
         "name": "托尼·霍克职业滑板2（Tony Hawk's Pro Skater 2）评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《托尼·霍克职业滑板2》（Tony Hawk's Pro Skater 2）是 2000 年 Game Boy Advance / PC 平台的游戏，Metacritic 95 分。本站收录 GameSpot 的中文评测与专题译文。",
+        "description": "《托尼·霍克职业滑板2》（Tony Hawk's Pro Skater 2）是 2000 年 Game Boy Advance / PC 平台的游戏，Metacritic 95 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -47,7 +63,9 @@
           "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2#videogame"
         },
         "citation": [
-          "https://www.gamespot.com/reviews/tony-hawks-pro-skater-2-review/1900-2630641/"
+          "https://www.gamespot.com/reviews/tony-hawks-pro-skater-2-review/1900-2630641/",
+          "https://www.ign.com/articles/2001/11/12/tony-hawks-pro-skater-2",
+          "https://www.ign.com/articles/2000/09/20/tony-hawks-pro-skater-2-7"
         ]
       },
       {

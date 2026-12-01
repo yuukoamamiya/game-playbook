@@ -2,7 +2,7 @@
   "slug": "nfl-2k3",
   "title": "NFL 2K3 评测与 Metacritic 评分",
   "titleEn": "NFL 2K3",
-  "description": "《NFL 2K3》是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN 的中文评测与专题译文。",
+  "description": "《NFL 2K3》是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《NFL 2K3》是 Sega 末代体育模拟的代表作之一，以转播级演出、场上细节和对 Madden 的强势挑战著称。它适合想了解 2000 年代初体育游戏双雄竞争的人。",
   "image": "/img/reviews-webp/nfl-2k3.webp",
   "url": "https://game-playbook.amamiyayuuko.com/docs/games/nfl-2k3",
@@ -20,6 +20,14 @@
       "language": "en",
       "score": 9.1,
       "url": "https://www.ign.com/articles/2002/08/09/nfl-2k3-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/nfl-2k3-review/1900-2877102/"
     }
   ],
   "schema": {
@@ -30,7 +38,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/nfl-2k3#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/nfl-2k3",
         "name": "NFL 2K3 评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《NFL 2K3》是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN 的中文评测与专题译文。",
+        "description": "《NFL 2K3》是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -46,7 +54,8 @@
           "@id": "https://game-playbook.amamiyayuuko.com/docs/games/nfl-2k3#videogame"
         },
         "citation": [
-          "https://www.ign.com/articles/2002/08/09/nfl-2k3-review"
+          "https://www.ign.com/articles/2002/08/09/nfl-2k3-review",
+          "https://www.gamespot.com/reviews/nfl-2k3-review/1900-2877102/"
         ]
       },
       {
