@@ -1,5 +1,7 @@
 import React, {useMemo, useState} from 'react';
 import Link from '@docusaurus/Link';
+import Head from '@docusaurus/Head';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import gamesData from '../generated/games.json';
 import mediaLabelsData from '../generated/media-labels.json';
@@ -86,6 +88,8 @@ const GameCard = React.memo(function GameCard({game}: {game: MergedGame}) {
 });
 
 export default function Home(): React.ReactNode {
+  const {siteConfig} = useDocusaurusContext();
+  const siteUrl = siteConfig.url.replace(/\/$/, '');
   const [platform, setPlatform] = useState(ALL_PLATFORMS);
   const [mediaSelection, setMediaSelection] = useState(ALL_MEDIA);
   const [sortOrder, setSortOrder] = useState<SortOrder>('score');
@@ -102,6 +106,47 @@ export default function Home(): React.ReactNode {
       translatedCount: merged.filter((game) => game.hasTranslation).length,
     };
   }, []);
+
+  const homeDescription = `收录 ${catalogGames.length} 款 Metacritic 高分游戏的中文评测档案，可按平台、媒体筛选并查看评分与译文。`;
+  const structuredData = useMemo(() => {
+    const topGames = [...catalogGames]
+      .sort((left, right) => (
+        (right.score ?? -1) - (left.score ?? -1)
+        || (left.releaseYear ?? 0) - (right.releaseYear ?? 0)
+      ))
+      .slice(0, 20);
+
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebSite',
+          '@id': `${siteUrl}/#website`,
+          url: `${siteUrl}/`,
+          name: siteConfig.title,
+          description: homeDescription,
+          inLanguage: 'zh-Hans',
+          publisher: {
+            '@type': 'Organization',
+            name: siteConfig.title,
+            url: `${siteUrl}/`,
+          },
+        },
+        {
+          '@type': 'ItemList',
+          '@id': `${siteUrl}/#catalog`,
+          name: '游戏橱窗',
+          numberOfItems: catalogGames.length,
+          itemListElement: topGames.map((game, index) => ({
+            '@type': 'ListItem',
+            position: index + 1,
+            url: `${siteUrl}/docs/games/${game.slug}`,
+            name: game.title,
+          })),
+        },
+      ],
+    };
+  }, [catalogGames, homeDescription, siteConfig.title, siteUrl]);
 
   const platformGames = useMemo(
     () => games.filter((game) => platform === ALL_PLATFORMS || game.platform === platform),
@@ -133,8 +178,11 @@ export default function Home(): React.ReactNode {
   return (
     <Layout
       title="游戏橱窗"
-      description={`收录 ${catalogGames.length} 款 Metacritic 高分游戏的中文评测档案，可按平台、媒体筛选并查看评分与译文。`}
+      description={homeDescription}
     >
+      <Head>
+        <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
+      </Head>
       <main className={styles.shelf}>
         <header className={styles.header}>
           <div className={styles.kicker}>GAME PLAYBOOK</div>
