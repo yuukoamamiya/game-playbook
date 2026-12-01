@@ -5,7 +5,7 @@
   "description": "《雷曼 传奇》（Rayman Legends）是 2013 年 Wii U 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《雷曼 传奇》是 Ubisoft 的横版平台游戏，以手绘动画、音乐关卡和本地合作著称。它在十多个小时里不断换新点子，适合想和朋友一起玩、又不想牺牲关卡质量的人。",
   "image": "/img/reviews-webp/rayman-legends.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends/",
   "platforms": [
     "Wii U"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends/",
         "name": "雷曼 传奇（Rayman Legends）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《雷曼 传奇》（Rayman Legends）是 2013 年 Wii U 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2013/08/26/rayman-legends-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends/#videogame",
         "name": "Rayman Legends",
         "alternateName": "雷曼 传奇",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Wii U"

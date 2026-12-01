@@ -5,7 +5,7 @@
   "description": "《蝙蝠侠：阿卡姆之城》（Batman: Arkham City）是 2011 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《蝙蝠侠：阿卡姆之城》把阿卡姆疯人院扩展成一座开放城市，加入更多反派、支线和滑翔移动。它常被视为系列规模与玩法的高峰，适合已经玩过初代的人。",
   "image": "/img/reviews-webp/batman-arkham-city.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city/",
         "name": "蝙蝠侠：阿卡姆之城（Batman: Arkham City）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《蝙蝠侠：阿卡姆之城》（Batman: Arkham City）是 2011 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2011/10/14/batman-arkham-city-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city/#videogame",
         "name": "Batman: Arkham City",
         "alternateName": "蝙蝠侠：阿卡姆之城",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -5,7 +5,7 @@
   "description": "《神界：原罪2》（Divinity: Original Sin II - Definitive Edition）是 2017 年 Nintendo Switch / PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《神界：原罪2》是拉瑞安的回合制 CRPG，以元素地表互动、自由组合的技能和多人合作著称。它允许玩家用非常规方式解决几乎每一个遭遇，适合喜欢慢节奏战术和角色扮演的人。",
   "image": "/img/reviews-webp/divinity-original-sin-ii.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii/",
   "platforms": [
     "Nintendo Switch",
     "PC"
@@ -76,8 +76,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii/",
         "name": "神界：原罪2 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《神界：原罪2》（Divinity: Original Sin II - Definitive Edition）是 2017 年 Nintendo Switch / PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -92,7 +92,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2018/09/01/divinity-original-sin-2-definitive-edition-review",
@@ -106,10 +106,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii/#videogame",
         "name": "Divinity: Original Sin II - Definitive Edition",
         "alternateName": "神界：原罪2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch",

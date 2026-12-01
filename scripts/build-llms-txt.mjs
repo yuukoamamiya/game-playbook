@@ -19,7 +19,7 @@ const lines = [
     + '原文链接、版本信息和相关游戏。评分与平台数据来自 Metacritic，译文来自 IGN、GameSpot、'
     + 'Eurogamer、Unwinnable、Game Studies 等媒体。',
   '',
-  `- 关于与收录标准：${siteUrl}/docs/about`,
+  `- 关于与收录标准：${siteUrl}/docs/about/`,
   `- 游戏文档库：${siteUrl}/docs/games/`,
   '',
   '## 游戏',
@@ -27,7 +27,7 @@ const lines = [
 ];
 
 for (const entry of entries) {
-  lines.push(`- [${entry.title}](${siteUrl}/docs/games/${entry.slug}): ${entry.description}`);
+  lines.push(`- [${entry.title}](${siteUrl}/docs/games/${entry.slug}/): ${entry.description}`);
 }
 
 lines.push('');

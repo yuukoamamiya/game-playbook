@@ -5,7 +5,7 @@
   "description": "《最终幻想VI》（Final Fantasy VI）是 2007 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 Unwinnable、IGN、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《最终幻想VI》是系列在 16 位时代的高峰，用群像叙事、魔导科技和歌剧式场面讲一场反抗帝国的故事。GBA 版保留原作内容并做了本地化调整，适合想补经典 JRPG 的人。",
   "image": "/img/reviews-webp/final-fantasy-vi.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi/",
         "name": "最终幻想VI（Final Fantasy VI）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《最终幻想VI》（Final Fantasy VI）是 2007 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 Unwinnable、IGN、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi/#videogame"
         },
         "citation": [
           "https://unwinnable.com/2020/06/04/final-fantasy-vis-nightmares-in-the-round/",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi/#videogame",
         "name": "Final Fantasy VI",
         "alternateName": "最终幻想VI",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

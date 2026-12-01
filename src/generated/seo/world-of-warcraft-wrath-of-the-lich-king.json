@@ -5,7 +5,7 @@
   "description": "《魔兽世界：巫妖王之怒》（World of Warcraft: Wrath of the Lich King）是 2008 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《魔兽世界：巫妖王之怒》是 WoW 的第二部资料片，围绕阿尔萨斯、诺森德和死亡骑士展开。它常被视为 WoW 黄金时代的代表，适合想补这段主线的人。",
   "image": "/img/reviews-webp/world-of-warcraft-wrath-of-the-lich-king.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king/",
         "name": "魔兽世界：巫妖王之怒评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《魔兽世界：巫妖王之怒》（World of Warcraft: Wrath of the Lich King）是 2008 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2008/11/26/world-of-warcraft-wrath-of-the-lich-king-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king/#videogame",
         "name": "World of Warcraft: Wrath of the Lich King",
         "alternateName": "魔兽世界：巫妖王之怒",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-wrath-of-the-lich-king/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

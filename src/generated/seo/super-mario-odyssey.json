@@ -7,7 +7,7 @@
   "image": "/img/og/super-mario-odyssey.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey/",
         "name": "超级马力欧 奥德赛（Super Mario Odyssey）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧 奥德赛》（Super Mario Odyssey）是 2017 年 Nintendo Switch 平台的游戏，Metacritic 97 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2017/10/26/super-mario-odyssey-review",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey/#videogame",
         "name": "Super Mario Odyssey",
         "alternateName": "超级马力欧 奥德赛",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-odyssey/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

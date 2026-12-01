@@ -5,7 +5,7 @@
   "description": "《生化危机 4》（Resident Evil 4）是 2023 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Unwinnable 的中文评测与专题译文。",
   "intro": "《生化危机4》是系列转向越肩射击的关键作，用资源管理、章节式推进和动作化战斗影响了此后大量作品。这个页面收录的是它的 PC 版评测译文，适合想追溯动作恐怖演变的读者。",
   "image": "/img/reviews-webp/resident-evil-4.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4/",
         "name": "生化危机 4（Resident Evil 4）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《生化危机 4》（Resident Evil 4）是 2023 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Unwinnable 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/05/25/resident-evil-4-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4/#videogame",
         "name": "Resident Evil 4",
         "alternateName": "生化危机 4",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

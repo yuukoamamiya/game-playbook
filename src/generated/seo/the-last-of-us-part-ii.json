@@ -5,7 +5,7 @@
   "description": "《最后生还者 第二部》（The Last of Us Part II Remastered）是 2025 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Game Studies 等 4 家媒体的中文评测与专题译文。",
   "intro": "《最后生还者 第二部》是顽皮狗的动作冒险续作，用艾莉与艾比的双线叙事讲复仇和代价。重制版把画面、模式和 PC 操作补齐，适合已经玩过初代、想看故事如何继续的人。",
   "image": "/img/reviews-webp/the-last-of-us-part-ii.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii/",
   "platforms": [
     "PC"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii/",
         "name": "最后生还者 第二部评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《最后生还者 第二部》（The Last of Us Part II Remastered）是 2025 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Game Studies 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/the-last-of-us-part-2-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii/#videogame",
         "name": "The Last of Us Part II Remastered",
         "alternateName": "最后生还者 第二部",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

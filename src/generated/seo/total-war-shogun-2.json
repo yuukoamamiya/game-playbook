@@ -5,7 +5,7 @@
   "description": "《全面战争：幕府将军2》（Total War: Shogun 2）是 2011 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《全面战争：幕府将军2》是 Creative Assembly 回到日本战国题材的一作，用更精简的战役和刀剑、长枪战斗强调系列核心。它常被视为全面战争最容易上手也最纯粹的一作。",
   "image": "/img/reviews-webp/total-war-shogun-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2/",
         "name": "全面战争：幕府将军2（Total War: Shogun 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《全面战争：幕府将军2》（Total War: Shogun 2）是 2011 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2011/03/17/total-war-shogun-2-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2/#videogame",
         "name": "Total War: Shogun 2",
         "alternateName": "全面战争：幕府将军2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

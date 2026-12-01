@@ -5,7 +5,7 @@
   "description": "《空战奇兵8 希孚之翼》（Ace Combat 8: Wings of Theve）是 2026 年 PlayStation 5 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《空战奇兵8 希孚之翼》是系列的飞行射击新作，用电影式空战、虚构国际政治和反战叙事讲一场新的战争。它适合喜欢街机式飞行、又想看故事的玩家。",
   "image": "/img/reviews-webp/ace-combat-8-wings-of-theve.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve/",
   "platforms": [
     "PlayStation 5"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve/",
         "name": "空战奇兵8 希孚之翼评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《空战奇兵8 希孚之翼》（Ace Combat 8: Wings of Theve）是 2026 年 PlayStation 5 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/ace-combat-8-wings-of-theve-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve/#videogame",
         "name": "Ace Combat 8: Wings of Theve",
         "alternateName": "空战奇兵8 希孚之翼",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ace-combat-8-wings-of-theve/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PlayStation 5"

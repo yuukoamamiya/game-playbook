@@ -5,7 +5,7 @@
   "description": "《神偷：暗黑计划》（Thief: The Dark Project）是 1998 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《神偷：暗黑计划》是 Looking Glass 的潜行开山作之一，主角加雷特要在光线与声音构成的空间里偷东西而不是硬闯。它奠定了“第一人称潜行”的基本语言，适合想追溯沉浸式模拟源头的人。",
   "image": "/img/reviews-webp/thief-the-dark-project.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project/",
         "name": "神偷：暗黑计划（Thief: The Dark Project）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《神偷：暗黑计划》（Thief: The Dark Project）是 1998 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/1998/12/12/thief-the-dark-project",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project/#videogame",
         "name": "Thief: The Dark Project",
         "alternateName": "神偷：暗黑计划",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/thief-the-dark-project/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -5,7 +5,7 @@
   "description": "《铁拳8》（Tekken 8）是 2024 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《铁拳8》是系列的 3D 格斗新作，用 Heat 系统、破坏场景和更完整的训练工具推动进攻节奏。它适合想认真练格斗、又想看剧情模式的人。",
   "image": "/img/reviews-webp/tekken-8.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8/",
   "platforms": [
     "PC"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8/",
         "name": "铁拳8（Tekken 8）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《铁拳8》（Tekken 8）是 2024 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/tekken-8-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8/#videogame",
         "name": "Tekken 8",
         "alternateName": "铁拳8",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

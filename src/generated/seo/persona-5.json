@@ -7,7 +7,7 @@
   "image": "/img/og/persona-5.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -77,8 +77,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5/",
         "name": "女神异闻录5（Persona 5 Royal）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《女神异闻录5》（Persona 5 Royal）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -93,7 +93,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/persona-5-royal-review",
@@ -107,10 +107,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5/#videogame",
         "name": "Persona 5 Royal",
         "alternateName": "女神异闻录5",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

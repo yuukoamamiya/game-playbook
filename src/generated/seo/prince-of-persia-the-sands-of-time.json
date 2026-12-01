@@ -5,7 +5,7 @@
   "description": "《波斯王子：时之沙》（Prince of Persia: The Sands of Time）是 2003 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《波斯王子：时之沙》是 Ubisoft 的动作平台冒险，用时之匕首倒回失误、把战斗和机关解谜串成连续动作。它把“试错”本身做成了叙事体验，适合喜欢流畅跑酷和童话氛围的人。",
   "image": "/img/reviews-webp/prince-of-persia-the-sands-of-time.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time/",
   "platforms": [
     "GameCube"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time/",
         "name": "波斯王子：时之沙评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《波斯王子：时之沙》（Prince of Persia: The Sands of Time）是 2003 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2003/12/09/prince-of-persia-review-2",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time/#videogame",
         "name": "Prince of Persia: The Sands of Time",
         "alternateName": "波斯王子：时之沙",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

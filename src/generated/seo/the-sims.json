@@ -5,7 +5,7 @@
   "description": "《模拟人生》（The Sims）是 2000 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、Radical Philosophy、Game Studies 的中文评测与专题译文。",
   "intro": "《模拟人生》是 Maxis 的生活模拟游戏，玩家不控制角色本身，而是布置房子、安排日程、观察他们自己做出选择。它把“系统叙事”做成了大众玩法，适合想理解模拟游戏如何生成故事的人。",
   "image": "/img/reviews-webp/the-sims.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims/",
   "platforms": [
     "PC"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims/",
         "name": "模拟人生（The Sims）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《模拟人生》（The Sims）是 2000 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、Radical Philosophy、Game Studies 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/the-sims-review/1900-2533406/",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims/#videogame",
         "name": "The Sims",
         "alternateName": "模拟人生",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

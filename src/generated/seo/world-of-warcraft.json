@@ -7,7 +7,7 @@
   "image": "/img/og/world-of-warcraft.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft/",
   "platforms": [
     "PC"
   ],
@@ -61,8 +61,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft/",
         "name": "魔兽世界（World of Warcraft）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《魔兽世界》（World of Warcraft）是 2004 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Game Studies 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -77,7 +77,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2004/12/10/world-of-warcraft-review",
@@ -89,10 +89,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft/#videogame",
         "name": "World of Warcraft",
         "alternateName": "魔兽世界",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

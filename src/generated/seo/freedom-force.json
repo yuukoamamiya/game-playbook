@@ -5,7 +5,7 @@
   "description": "《自由力量》（Freedom Force）是 2002 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《自由力量》是 Irrational 的超级英雄战术 RPG，用可暂停的实时战斗和漫画式角色讲一场冷战背景的英雄故事。它把小队战术和夸张演出结合得很有辨识度，适合喜欢《XCOM》式战斗的人。",
   "image": "/img/reviews-webp/freedom-force.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force/",
         "name": "自由力量（Freedom Force）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《自由力量》（Freedom Force）是 2002 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/05/28/freedom-force-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force/#videogame",
         "name": "Freedom Force",
         "alternateName": "自由力量",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -7,7 +7,7 @@
   "image": "/img/og/homeworld.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld/",
   "platforms": [
     "PC"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld/",
         "name": "家园（Homeworld）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《家园》（Homeworld）是 1999 年 PC 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/homeworld-review/1900-2537718/",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld/#videogame",
         "name": "Homeworld",
         "alternateName": "家园",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

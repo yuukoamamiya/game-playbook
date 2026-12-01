@@ -5,7 +5,7 @@
   "description": "《使命召唤4：现代战争》（Call of Duty 4: Modern Warfare）是 2007 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《使命召唤4：现代战争》是 Infinity Ward 把系列从二战带到现代战场的转折点，以电影化关卡和多人成长系统著称。它影响了此后大量军事射击的节奏与演出，适合想追溯现代 FPS 关卡设计的人。",
   "image": "/img/reviews-webp/call-of-duty-4-modern-warfare.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare/",
         "name": "使命召唤4：现代战争评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《使命召唤4：现代战争》（Call of Duty 4: Modern Warfare）是 2007 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/11/07/call-of-duty-4-modern-warfare-au-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare/#videogame",
         "name": "Call of Duty 4: Modern Warfare",
         "alternateName": "使命召唤4：现代战争",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

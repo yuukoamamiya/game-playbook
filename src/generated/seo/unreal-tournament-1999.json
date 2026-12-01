@@ -5,7 +5,7 @@
   "description": "《虚幻竞技场》（Unreal Tournament (1999)）是 1999 年 PC 平台的游戏，Metacritic 92 分。本站收录 Radical Philosophy、IGN 的中文评测与专题译文。",
   "intro": "《虚幻竞技场》是 Epic 1999 年的竞技场射击游戏，以快节奏死斗、丰富的武器和可观的 bot 对战著称。它代表了 Quake III 之外另一条多人 FPS 路线，适合想补 PC 射击黄金年代的人。",
   "image": "/img/reviews-webp/unreal-tournament-1999.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999/",
         "name": "虚幻竞技场（Unreal Tournament (1999)）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《虚幻竞技场》（Unreal Tournament (1999)）是 1999 年 PC 平台的游戏，Metacritic 92 分。本站收录 Radical Philosophy、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999/#videogame"
         },
         "citation": [
           "https://www.radicalphilosophy.com/article/playing-the-code",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999/#videogame",
         "name": "Unreal Tournament (1999)",
         "alternateName": "虚幻竞技场",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-1999/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

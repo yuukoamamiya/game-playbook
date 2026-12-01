@@ -7,7 +7,7 @@
   "image": "/img/og/baldurs-gate-3.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3/",
   "platforms": [
     "PC"
   ],
@@ -61,8 +61,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3/",
         "name": "博德之门3（Baldur's Gate 3）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《博德之门3》（Baldur's Gate 3）是 2023 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -77,7 +77,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/baldurs-gate-3-review",
@@ -89,10 +89,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3/#videogame",
         "name": "Baldur's Gate 3",
         "alternateName": "博德之门3",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

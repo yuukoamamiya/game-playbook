@@ -7,7 +7,7 @@
   "image": "/img/og/bioshock-infinite.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite/",
   "platforms": [
     "PC"
   ],
@@ -53,8 +53,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite/",
         "name": "生化奇兵：无限（BioShock Infinite）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《生化奇兵：无限》（BioShock Infinite）是 2013 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -69,7 +69,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2013/03/22/bioshock-infinite-pc-review",
@@ -80,10 +80,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite/#videogame",
         "name": "BioShock Infinite",
         "alternateName": "生化奇兵：无限",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -5,7 +5,7 @@
   "description": "《米斯特里亚牧场》（Fields of Mistria）是 2026 年 PC 平台的游戏，Metacritic 88 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《米斯特里亚牧场》是像素风农场生活模拟，玩家种田、养殖、下矿、和镇上的人建立关系。它适合想找一款《牧场物语》式慢生活、又想要现代便利设计的人。",
   "image": "/img/reviews-webp/fields-of-mistria.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria/",
         "name": "米斯特里亚牧场（Fields of Mistria）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《米斯特里亚牧场》（Fields of Mistria）是 2026 年 PC 平台的游戏，Metacritic 88 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/fields-of-mistria-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria/#videogame",
         "name": "Fields of Mistria",
         "alternateName": "米斯特里亚牧场",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -5,7 +5,7 @@
   "description": "《皮克敏2》（Pikmin 2）是 2004 年 GameCube 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《皮克敏2》是任天堂的皮克敏续作，加入两位队长、地下洞穴和可收集的宝物，把实时指挥与解谜做得更完整。它适合喜欢慢节奏策略、又想要一点怪趣生态的人。",
   "image": "/img/reviews-webp/pikmin-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2/",
   "platforms": [
     "GameCube"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2/",
         "name": "皮克敏2（Pikmin 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《皮克敏2》（Pikmin 2）是 2004 年 GameCube 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2004/08/20/pikmin-2",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2/#videogame",
         "name": "Pikmin 2",
         "alternateName": "皮克敏2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

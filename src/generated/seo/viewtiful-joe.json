@@ -7,7 +7,7 @@
   "image": "/img/og/viewtiful-joe.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe/",
   "platforms": [
     "GameCube"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe/",
         "name": "红侠乔伊（Viewtiful Joe）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《红侠乔伊》（Viewtiful Joe）是 2003 年 GameCube 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/viewtiful-joe-review/1900-6076434/",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe/#videogame",
         "name": "Viewtiful Joe",
         "alternateName": "红侠乔伊",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

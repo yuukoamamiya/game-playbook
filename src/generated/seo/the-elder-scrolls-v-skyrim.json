@@ -7,7 +7,7 @@
   "image": "/img/og/the-elder-scrolls-v-skyrim.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim/",
   "platforms": [
     "PC"
   ],
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim/",
         "name": "上古卷轴5：天际（The Elder Scrolls V: Skyrim）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《上古卷轴5：天际》（The Elder Scrolls V: Skyrim）是 2011 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2011/11/10/the-elder-scrolls-v-skyrim-review",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim/#videogame",
         "name": "The Elder Scrolls V: Skyrim",
         "alternateName": "上古卷轴5：天际",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

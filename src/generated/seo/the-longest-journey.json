@@ -5,7 +5,7 @@
   "description": "《最长的旅程》（The Longest Journey）是 2000 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、Unwinnable 的中文评测与专题译文。",
   "intro": "《最长的旅程》是 Funcom 的图形冒险游戏，讲 April Ryan 在科学与魔法两个世界之间穿梭的成长故事。它把经典点击式冒险和世界观构建结合得很完整，适合想补 2000 年代冒险游戏的人。",
   "image": "/img/reviews-webp/the-longest-journey.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey/",
         "name": "最长的旅程（The Longest Journey）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《最长的旅程》（The Longest Journey）是 2000 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、Unwinnable 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/the-longest-journey-review/1900-2594178/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey/#videogame",
         "name": "The Longest Journey",
         "alternateName": "最长的旅程",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

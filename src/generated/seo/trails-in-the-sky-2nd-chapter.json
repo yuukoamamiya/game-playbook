@@ -5,7 +5,7 @@
   "description": "《英雄传说 空之轨迹SC》（Trails in the Sky 2nd Chapter）是 2026 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、RPG Site 的中文评测与专题译文。",
   "intro": "《英雄传说 空之轨迹SC》是轨迹系列早期主线的第二部，接续前作把艾丝蒂尔与约修亚的旅程推向更大的政治阴谋。2026 年的版本让新玩家可以从重制后的第一作直接接上，适合想补轨迹原点的人。",
   "image": "/img/reviews-webp/trails-in-the-sky-2nd-chapter.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter/",
         "name": "英雄传说 空之轨迹SC 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《英雄传说 空之轨迹SC》（Trails in the Sky 2nd Chapter）是 2026 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、RPG Site 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/trails-in-the-sky-2nd-chapter-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter/#videogame",
         "name": "Trails in the Sky 2nd Chapter",
         "alternateName": "英雄传说 空之轨迹SC",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/trails-in-the-sky-2nd-chapter/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

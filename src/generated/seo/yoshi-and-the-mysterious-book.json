@@ -5,7 +5,7 @@
   "description": "《耀西与不可思议的图鉴》（Yoshi and the Mysterious Book）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 80 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《耀西与不可思议的图鉴》是 Switch 2 上的耀西新作，把绘本式世界和探索解谜放在一起。它适合想找一款轻松、画风可爱、又有一点收集乐趣的平台游戏的人。",
   "image": "/img/reviews-webp/yoshi-and-the-mysterious-book.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book/",
   "platforms": [
     "Nintendo Switch 2"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book/",
         "name": "耀西与不可思议的图鉴评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《耀西与不可思议的图鉴》（Yoshi and the Mysterious Book）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 80 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/yoshi-and-the-mysterious-book-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book/#videogame",
         "name": "Yoshi and the Mysterious Book",
         "alternateName": "耀西与不可思议的图鉴",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshi-and-the-mysterious-book/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch 2"

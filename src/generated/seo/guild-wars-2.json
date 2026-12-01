@@ -5,7 +5,7 @@
   "description": "《激战 2》（Guild Wars 2）是 2012 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《激战 2》是 ArenaNet 的 MMORPG，用动态事件、无月费和更偏动作的战斗把开放世界探索做成主要乐趣。它适合想找一款不逼你每天打卡的在线 RPG 的人。",
   "image": "/img/reviews-webp/guild-wars-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2/",
   "platforms": [
     "PC"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2/",
         "name": "激战 2（Guild Wars 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《激战 2》（Guild Wars 2）是 2012 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2012/09/12/guild-wars-2-review",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2/#videogame",
         "name": "Guild Wars 2",
         "alternateName": "激战 2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -7,7 +7,7 @@
   "image": "/img/og/hades-ii.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii/",
   "platforms": [
     "Nintendo Switch 2",
     "PC"
@@ -62,8 +62,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii/",
         "name": "哈迪斯 II（Hades II）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《哈迪斯 II》（Hades II）是 2025 年 Nintendo Switch 2 / PC 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -78,7 +78,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/hades-2-review",
@@ -90,10 +90,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii/#videogame",
         "name": "Hades II",
         "alternateName": "哈迪斯 II",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch 2",

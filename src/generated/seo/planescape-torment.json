@@ -5,7 +5,7 @@
   "description": "《异域镇魂曲》（Planescape: Torment）是 1999 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《异域镇魂曲》是 Black Isle 的异度风景 CRPG，用无名者的不死旅程追问记忆、罪与身份。它的文本密度和哲学气质在 RPG 里极少见，适合喜欢读故事而不是刷数值的人。",
   "image": "/img/reviews-webp/planescape-torment.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment/",
         "name": "异域镇魂曲（Planescape: Torment）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《异域镇魂曲》（Planescape: Torment）是 1999 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/planescape-torment-review/1900-2535119/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment/#videogame",
         "name": "Planescape: Torment",
         "alternateName": "异域镇魂曲",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

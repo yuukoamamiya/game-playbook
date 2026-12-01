@@ -5,7 +5,7 @@
   "description": "《超级马力欧兄弟 惊奇》（Super Mario Bros. Wonder）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧兄弟 惊奇》是 Switch 上的 2D 马力欧新作，用“惊奇花”让每关的规则突然变化，并加入大象形态等新要素。它适合想和朋友或家人同屏、又想要新鲜关卡点子的人。",
   "image": "/img/reviews-webp/super-mario-bros-wonder.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder/",
         "name": "超级马力欧兄弟 惊奇（Super Mario Bros. Wonder）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧兄弟 惊奇》（Super Mario Bros. Wonder）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/super-mario-bros-wonder-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder/#videogame",
         "name": "Super Mario Bros. Wonder",
         "alternateName": "超级马力欧兄弟 惊奇",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

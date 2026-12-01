@@ -5,7 +5,7 @@
   "description": "《文明V》（Sid Meier's Civilization V）是 2010 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《文明V》是 Firaxis 的 4X 策略游戏，用六边形地图、城邦和每格一单位重新设计了系列的核心节奏。它适合想入坑《文明》、又想要比前作更清晰规则的人。",
   "image": "/img/reviews-webp/sid-meiers-civilization-v.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v/",
         "name": "文明V（Sid Meier's Civilization V）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《文明V》（Sid Meier's Civilization V）是 2010 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2010/09/20/civilization-v-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v/#videogame",
         "name": "Sid Meier's Civilization V",
         "alternateName": "文明V",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-v/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

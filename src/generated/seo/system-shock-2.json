@@ -5,7 +5,7 @@
   "description": "《网络奇兵2》（System Shock 2）是 1999 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《网络奇兵2》是 Looking Glass 与 Irrational 合作的沉浸式模拟恐怖游戏，以船上的资源匮乏、技能选择和 SHODAN 的压迫感著称。它把射击、RPG 和恐怖放进同一套系统里，是理解后来《生化奇兵》等作品的关键。",
   "image": "/img/reviews-webp/system-shock-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2/",
         "name": "网络奇兵2（System Shock 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《网络奇兵2》（System Shock 2）是 1999 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/system-shock-2-review/1900-2533150/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2/#videogame",
         "name": "System Shock 2",
         "alternateName": "网络奇兵2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/system-shock-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

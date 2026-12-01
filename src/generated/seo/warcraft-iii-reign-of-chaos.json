@@ -5,7 +5,7 @@
   "description": "《魔兽争霸 III：混乱之治》（Warcraft III: Reign of Chaos）是 2002 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《魔兽争霸 III：混乱之治》是暴雪把英雄单位、技能升级和叙事战役放进 RTS 的一作，也为后来的 MOBA 埋下种子。它适合想理解暴雪式战役设计和英雄化 RTS 的人。",
   "image": "/img/reviews-webp/warcraft-iii-reign-of-chaos.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos/",
         "name": "魔兽争霸 III：混乱之治评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《魔兽争霸 III：混乱之治》（Warcraft III: Reign of Chaos）是 2002 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2001/12/06/warcraft-iii-reign-of-chaos-3",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos/#videogame",
         "name": "Warcraft III: Reign of Chaos",
         "alternateName": "魔兽争霸 III：混乱之治",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/warcraft-iii-reign-of-chaos/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

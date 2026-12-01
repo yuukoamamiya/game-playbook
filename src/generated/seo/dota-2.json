@@ -5,7 +5,7 @@
   "description": "《Dota 2》是 2013 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《Dota 2》是 Valve 的 MOBA，用极高的英雄深度、装备体系和团队配合撑起长期竞技。它入门门槛很高，但一旦跨过去，就是最紧张的多人体验之一。",
   "image": "/img/reviews-webp/dota-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2/",
         "name": "Dota 2 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《Dota 2》是 2013 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2013/07/24/dota-2-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2/#videogame",
         "name": "Dota 2",
         "alternateName": "Dota 2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

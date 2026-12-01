@@ -5,7 +5,7 @@
   "description": "《BALL x PIT》是 2025 年 PC 平台的游戏，Metacritic 84 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《BALL x PIT》把打砖块、roguelite 和基地建设揉在一起，用弹球、角色和升级路线制造连锁快感。它适合想找一款规则简单、但组合空间很大的小品。",
   "image": "/img/reviews-webp/ball-x-pit.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit/",
         "name": "BALL x PIT 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《BALL x PIT》是 2025 年 PC 平台的游戏，Metacritic 84 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/ball-x-pit-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit/#videogame",
         "name": "BALL x PIT",
         "alternateName": "BALL x PIT",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ball-x-pit/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

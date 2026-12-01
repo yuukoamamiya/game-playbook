@@ -5,7 +5,7 @@
   "description": "《文明III》（Sid Meier's Civilization III）是 2001 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Radical Philosophy 的中文评测与专题译文。",
   "intro": "《文明III》是 Firaxis 的 4X 策略游戏，加入文化边界、资源和更细的外交，把“再一回合”做得更完整。它适合想补《文明》系列演进、或喜欢长期经营的人。",
   "image": "/img/reviews-webp/sid-meiers-civilization-iii.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii/",
         "name": "文明III（Sid Meier's Civilization III）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《文明III》（Sid Meier's Civilization III）是 2001 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Radical Philosophy 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/06/25/civilization-iii-full-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii/#videogame",
         "name": "Sid Meier's Civilization III",
         "alternateName": "文明III",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-civilization-iii/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

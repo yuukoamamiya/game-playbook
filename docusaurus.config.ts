@@ -47,6 +47,10 @@ const config: Config = {
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
+  // Cloudflare Pages serves directory indexes at /path/ and 308-redirects the
+  // slashless form. Keep canonical, sitemap and internal links on the same URL.
+  trailingSlash: true,
+
   onBrokenLinks: 'throw',
 
   markdown: {

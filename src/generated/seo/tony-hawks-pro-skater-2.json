@@ -7,7 +7,7 @@
   "image": "/img/og/tony-hawks-pro-skater-2.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2/",
   "platforms": [
     "Game Boy Advance",
     "PC"
@@ -46,8 +46,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2/",
         "name": "托尼·霍克职业滑板2（Tony Hawk's Pro Skater 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《托尼·霍克职业滑板2》（Tony Hawk's Pro Skater 2）是 2000 年 Game Boy Advance / PC 平台的游戏，Metacritic 95 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -62,7 +62,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/tony-hawks-pro-skater-2-review/1900-2630641/",
@@ -72,10 +72,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2/#videogame",
         "name": "Tony Hawk's Pro Skater 2",
         "alternateName": "托尼·霍克职业滑板2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance",

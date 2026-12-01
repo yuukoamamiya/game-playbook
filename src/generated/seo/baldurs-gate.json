@@ -5,7 +5,7 @@
   "description": "《博德之门》（Baldur's Gate）是 1998 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《博德之门》是 BioWare 把《龙与地下城》规则搬进电子游戏的奠基作，以剑湾、队友互动和实时暂停战斗著称。它适合想从源头理解现代 CRPG 的人。",
   "image": "/img/reviews-webp/baldurs-gate.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate/",
         "name": "博德之门（Baldur's Gate）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《博德之门》（Baldur's Gate）是 1998 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/baldurs-gate-review/1900-2538129/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate/#videogame",
         "name": "Baldur's Gate",
         "alternateName": "博德之门",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

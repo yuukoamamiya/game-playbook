@@ -7,7 +7,7 @@
   "image": "/img/og/bioshock.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock/",
   "platforms": [
     "PC"
   ],
@@ -61,8 +61,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock/",
         "name": "生化奇兵（BioShock）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《生化奇兵》（BioShock）是 2007 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -77,7 +77,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/08/17/bioshock-review-2",
@@ -89,10 +89,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock/#videogame",
         "name": "BioShock",
         "alternateName": "生化奇兵",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

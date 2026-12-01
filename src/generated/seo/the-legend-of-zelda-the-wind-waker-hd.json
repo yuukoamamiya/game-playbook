@@ -5,7 +5,7 @@
   "description": "《塞尔达传说 风之杖HD》（The Legend of Zelda: The Wind Waker HD）是 2013 年 Wii U 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《塞尔达传说 风之杖HD》是 GameCube 原作的 Wii U 高清版，保留卡通渲染和航海探索，并加快航行速度、优化界面。它适合想补系列最有冒险气质的一作、或第一次接触 3D 塞尔达的人。",
   "image": "/img/reviews-webp/the-legend-of-zelda-the-wind-waker-hd.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd/",
   "platforms": [
     "Wii U"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd/",
         "name": "塞尔达传说 风之杖HD 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《塞尔达传说 风之杖HD》（The Legend of Zelda: The Wind Waker HD）是 2013 年 Wii U 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2013/09/17/the-legend-of-zelda-the-wind-waker-hd-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd/#videogame",
         "name": "The Legend of Zelda: The Wind Waker HD",
         "alternateName": "塞尔达传说 风之杖HD",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Wii U"

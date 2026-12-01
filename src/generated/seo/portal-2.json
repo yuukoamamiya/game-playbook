@@ -7,7 +7,7 @@
   "image": "/img/og/portal-2.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2/",
   "platforms": [
     "PC"
   ],
@@ -53,8 +53,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2/",
         "name": "传送门2（Portal 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《传送门2》（Portal 2）是 2011 年 PC 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -69,7 +69,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2011/04/19/portal-2-review",
@@ -80,10 +80,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2/#videogame",
         "name": "Portal 2",
         "alternateName": "传送门2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

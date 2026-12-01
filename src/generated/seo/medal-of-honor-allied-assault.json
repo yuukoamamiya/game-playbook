@@ -5,7 +5,7 @@
   "description": "《荣誉勋章：联合袭击》（Medal of Honor: Allied Assault）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《荣誉勋章：联合袭击》是 2015, Inc. 开发的二战第一人称射击，把《拯救大兵瑞恩》式的登陆场面和潜入任务带进 PC。它适合想追溯现代军事射击演出风格的人。",
   "image": "/img/reviews-webp/medal-of-honor-allied-assault.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault/",
         "name": "荣誉勋章：联合袭击评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《荣誉勋章：联合袭击》（Medal of Honor: Allied Assault）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/01/19/medal-of-honor-allied-assault-2",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault/#videogame",
         "name": "Medal of Honor: Allied Assault",
         "alternateName": "荣誉勋章：联合袭击",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

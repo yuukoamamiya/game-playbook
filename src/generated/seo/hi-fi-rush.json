@@ -5,7 +5,7 @@
   "description": "《完美音浪》（Hi-Fi Rush）是 2023 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《完美音浪》是 Tango Gameworks 的节奏动作游戏，把连招、闪避和场景互动都卡在音乐拍点上。它用卡通美术和轻快气质做出少见的“跟着节拍打架”体验，适合喜欢动作游戏又想要新鲜节奏的人。",
   "image": "/img/reviews-webp/hi-fi-rush.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush/",
   "platforms": [
     "PC"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush/",
         "name": "完美音浪（Hi-Fi Rush）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《完美音浪》（Hi-Fi Rush）是 2023 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/hi-fi-rush-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush/#videogame",
         "name": "Hi-Fi Rush",
         "alternateName": "完美音浪",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hi-fi-rush/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

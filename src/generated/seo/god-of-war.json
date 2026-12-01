@@ -5,7 +5,7 @@
   "description": "《战神》（God of War）是 2022 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《战神》是圣莫尼卡工作室把系列带到北欧神话的重启作，围绕奎托斯与阿特柔斯的父子关系展开。它用一镜到底的叙事、利维坦之斧的战斗和半开放地图重新定义了系列，适合新老玩家。",
   "image": "/img/reviews-webp/god-of-war.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war/",
   "platforms": [
     "PC"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war/",
         "name": "战神（God of War）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《战神》（God of War）是 2022 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2018/04/12/god-of-war-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war/#videogame",
         "name": "God of War",
         "alternateName": "战神",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

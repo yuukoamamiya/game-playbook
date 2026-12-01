@@ -5,7 +5,7 @@
   "description": "《无人永生2：挡在 H.A.R.M. 路上的间谍》（No One Lives Forever 2: A Spy in H.A.R.M.'s Way）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《无人永生2：挡在 H.A.R.M. 路上的间谍》是 Monolith 的间谍射击续作，继续用凯特·阿彻、冷幽默和潜行段落讲 1960 年代特工故事。它比初代更完整，适合喜欢有剧本的 FPS 的人。",
   "image": "/img/reviews-webp/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way/",
         "name": "无人永生2：挡在 H.A.R.M. 路上的间谍评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《无人永生2：挡在 H.A.R.M. 路上的间谍》（No One Lives Forever 2: A Spy in H.A.R.M.'s Way）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/10/02/no-one-lives-forever-2-a-spy-in-harms-way",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way/#videogame",
         "name": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way",
         "alternateName": "无人永生2：挡在 H.A.R.M. 路上的间谍",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

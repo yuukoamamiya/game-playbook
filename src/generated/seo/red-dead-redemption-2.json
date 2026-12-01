@@ -5,7 +5,7 @@
   "description": "《荒野大镖客：救赎 2》（Red Dead Redemption 2）是 2019 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《荒野大镖客：救赎2》是 Rockstar 的开放世界西部题材作品，用亚瑟·摩根和范德林德帮的衰落讲忠诚、暴力与文明推进。它的世界细节和慢节奏叙事都很突出，适合想沉进去而不是赶流程的人。",
   "image": "/img/reviews-webp/red-dead-redemption-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2/",
   "platforms": [
     "PC"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2/",
         "name": "荒野大镖客：救赎 2（Red Dead Redemption 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《荒野大镖客：救赎 2》（Red Dead Redemption 2）是 2019 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2018/10/25/red-dead-redemption-2-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2/#videogame",
         "name": "Red Dead Redemption 2",
         "alternateName": "荒野大镖客：救赎 2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

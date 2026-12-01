@@ -5,7 +5,7 @@
   "description": "《大神》（Okami）是 2008 年 Wii 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《大神》是 Clover 的动作冒险游戏，玩家扮演天照大神，用“笔调”在画面上直接改变世界。它把日本神话、水墨画风和塞尔达式探索结合得很完整，适合想补高风格化经典的人。",
   "image": "/img/reviews-webp/okami.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami/",
   "platforms": [
     "Wii"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami/",
         "name": "大神（Okami）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《大神》（Okami）是 2008 年 Wii 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2008/04/11/okami-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami/#videogame",
         "name": "Okami",
         "alternateName": "大神",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Wii"

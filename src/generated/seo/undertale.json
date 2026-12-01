@@ -5,7 +5,7 @@
   "description": "《传说之下》（Undertale）是 2015 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《传说之下》是 Toby Fox 的独立 RPG，用弹幕战斗、对话选择和“是否战斗”本身来讲故事。它把玩家对 RPG 的习惯变成叙事机关，适合想看不按常理出牌的独立作品的人。",
   "image": "/img/reviews-webp/undertale.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale/",
   "platforms": [
     "PC"
   ],
@@ -67,8 +67,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale/",
         "name": "传说之下（Undertale）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《传说之下》（Undertale）是 2015 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -83,7 +83,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2018/09/18/undertale-review",
@@ -96,10 +96,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale/#videogame",
         "name": "Undertale",
         "alternateName": "传说之下",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

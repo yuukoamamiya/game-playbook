@@ -5,7 +5,7 @@
   "description": "《银河文明 II：阿诺的黄昏》（Galactic Civilizations II: Twilight of the Arnor）是 2008 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《银河文明 II：阿诺的黄昏》是 Stardock 的 4X 太空策略资料片，延续沙盒式的星系经营、外交和舰船设计。它适合喜欢慢节奏建设与长期博弈、而不是单局快攻的人。",
   "image": "/img/reviews-webp/galactic-civilizations-ii-twilight-of-the-arnor.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor/",
         "name": "银河文明 II：阿诺的黄昏评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《银河文明 II：阿诺的黄昏》（Galactic Civilizations II: Twilight of the Arnor）是 2008 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2008/05/12/galactic-civilizations-ii-twilight-of-the-arnor-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor/#videogame",
         "name": "Galactic Civilizations II: Twilight of the Arnor",
         "alternateName": "银河文明 II：阿诺的黄昏",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-twilight-of-the-arnor/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

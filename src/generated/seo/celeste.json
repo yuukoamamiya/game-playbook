@@ -5,7 +5,7 @@
   "description": "《蔚蓝》（Celeste）是 2018 年 Nintendo Switch 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《蔚蓝》是 Matt Makes Games 的精准平台跳跃游戏，用数百个短关卡讲一个关于焦虑、自我怀疑和攀登的故事。它提供辅助模式，适合想挑战操作又不想被难度挡在门外的人。",
   "image": "/img/reviews-webp/celeste.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/celeste",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/celeste/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/celeste#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/celeste",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/celeste/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/celeste/",
         "name": "蔚蓝（Celeste）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《蔚蓝》（Celeste）是 2018 年 Nintendo Switch 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/celeste#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/celeste/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2018/01/25/celeste-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/celeste#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/celeste/#videogame",
         "name": "Celeste",
         "alternateName": "蔚蓝",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/celeste",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/celeste/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

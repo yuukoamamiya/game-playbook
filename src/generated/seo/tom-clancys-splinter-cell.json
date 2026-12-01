@@ -5,7 +5,7 @@
   "description": "《汤姆·克兰西的细胞分裂》（Tom Clancy's Splinter Cell）是 2003 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《细胞分裂》是 Ubisoft 的潜行动作游戏，用光影、噪音和情报收集把山姆·费舍尔的任务做成慢节奏潜入。它和《合金装备》一起定义了 2000 年代的战术潜行，适合喜欢耐心布局的人。",
   "image": "/img/reviews-webp/tom-clancys-splinter-cell.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell/",
         "name": "汤姆·克兰西的细胞分裂（Tom Clancy's Splinter Cell）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《汤姆·克兰西的细胞分裂》（Tom Clancy's Splinter Cell）是 2003 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/11/18/splinter-cell-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell/#videogame",
         "name": "Tom Clancy's Splinter Cell",
         "alternateName": "汤姆·克兰西的细胞分裂",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tom-clancys-splinter-cell/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

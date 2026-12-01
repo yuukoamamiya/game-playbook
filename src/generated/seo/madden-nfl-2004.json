@@ -7,7 +7,7 @@
   "image": "/img/og/madden-nfl-2004.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004/",
   "platforms": [
     "GameCube"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004/",
         "name": "麦登橄榄球2004（Madden NFL 2004）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《麦登橄榄球2004》（Madden NFL 2004）是 2003 年 GameCube 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2003/08/11/madden-nfl-2004-3",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004/#videogame",
         "name": "Madden NFL 2004",
         "alternateName": "麦登橄榄球2004",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2004/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

@@ -5,7 +5,7 @@
   "description": "《奥日与精灵意志》（Ori and the Will of the Wisps）是 2020 年 Nintendo Switch 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
   "intro": "《奥日与精灵意志》是 Moon Studios 的类银河恶魔城续作，以流畅的平台动作、手绘画面和情绪化的配乐著称。它在初代基础上加入更完整的战斗和更大的地图，适合喜欢探索与高难度跳跃的人。",
   "image": "/img/reviews-webp/ori-and-the-will-of-the-wisps.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps/",
         "name": "奥日与精灵意志（Ori and the Will of the Wisps）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《奥日与精灵意志》（Ori and the Will of the Wisps）是 2020 年 Nintendo Switch 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/ori-and-the-will-of-the-wisps-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps/#videogame",
         "name": "Ori and the Will of the Wisps",
         "alternateName": "奥日与精灵意志",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-will-of-the-wisps/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

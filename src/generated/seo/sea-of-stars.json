@@ -5,7 +5,7 @@
   "description": "《星之海》（Sea of Stars）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《星之海》是 Sabotage Studio 的复古 JRPG，用像素画面、时机按键和双主角航海冒险致敬 16 位时代。它适合想找一款节奏明快、系统不复杂的现代经典风 RPG 的人。",
   "image": "/img/reviews-webp/sea-of-stars.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -67,8 +67,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars/",
         "name": "星之海（Sea of Stars）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《星之海》（Sea of Stars）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -83,7 +83,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/sea-of-stars-review",
@@ -96,10 +96,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars/#videogame",
         "name": "Sea of Stars",
         "alternateName": "星之海",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

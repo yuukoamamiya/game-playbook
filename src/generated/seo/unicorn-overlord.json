@@ -5,7 +5,7 @@
   "description": "《圣兽之王》（Unicorn Overlord）是 2024 年 Nintendo Switch 平台的游戏，Metacritic 89 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《圣兽之王》是 Vanillaware 的战术 RPG，用编队、自动战斗和大地图解放把奇幻战争做成可规划的棋局。它适合喜欢《火焰之纹章》式策略、又想看 Vanillaware 美术的人。",
   "image": "/img/reviews-webp/unicorn-overlord.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord/",
         "name": "圣兽之王（Unicorn Overlord）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《圣兽之王》（Unicorn Overlord）是 2024 年 Nintendo Switch 平台的游戏，Metacritic 89 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/unicorn-overlord-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord/#videogame",
         "name": "Unicorn Overlord",
         "alternateName": "圣兽之王",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

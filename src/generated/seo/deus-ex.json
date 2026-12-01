@@ -5,7 +5,7 @@
   "description": "《杀出重围》（Deus Ex）是 2000 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、Unwinnable 的中文评测与专题译文。",
   "intro": "《杀出重围》是 Ion Storm 的沉浸式模拟，把赛博朋克阴谋、技能选择和多种通关路线放进同一座城市。它常被视为“玩家自由”在 FPS 与 RPG 里的标杆，适合想补经典 PC 游戏的人。",
   "image": "/img/reviews-webp/deus-ex.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex/",
         "name": "杀出重围（Deus Ex）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《杀出重围》（Deus Ex）是 2000 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、Unwinnable 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/deus-ex-review/1900-2595408/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex/#videogame",
         "name": "Deus Ex",
         "alternateName": "杀出重围",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

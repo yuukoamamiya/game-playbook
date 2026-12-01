@@ -5,7 +5,7 @@
   "description": "《时空之轮》（Chrono Trigger）是 2008 年 Nintendo DS 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPGamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《时空之轮》是 Square 的时空穿越 JRPG，以无缝战斗、多个时代和多种结局著称。DS 版在保留原作的同时加入额外内容，适合想补 16 位 JRPG 黄金年代的人。",
   "image": "/img/reviews-webp/chrono-trigger.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger/",
   "platforms": [
     "Nintendo DS"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger/",
         "name": "时空之轮（Chrono Trigger）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《时空之轮》（Chrono Trigger）是 2008 年 Nintendo DS 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPGamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2011/05/25/chrono-trigger-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger/#videogame",
         "name": "Chrono Trigger",
         "alternateName": "时空之轮",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo DS"

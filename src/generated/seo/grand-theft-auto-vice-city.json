@@ -7,7 +7,7 @@
   "image": "/img/og/grand-theft-auto-vice-city.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city/",
   "platforms": [
     "PC"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city/",
         "name": "侠盗猎车手：罪恶都市（Grand Theft Auto: Vice City）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《侠盗猎车手：罪恶都市》（Grand Theft Auto: Vice City）是 2003 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/grand-theft-auto-vice-city-the-legacy-review",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city/#videogame",
         "name": "Grand Theft Auto: Vice City",
         "alternateName": "侠盗猎车手：罪恶都市",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

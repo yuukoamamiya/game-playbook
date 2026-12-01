@@ -7,7 +7,7 @@
   "image": "/img/og/grand-theft-auto-vi.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi/",
   "platforms": [
     "PlayStation 5"
   ],
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi/",
         "name": "侠盗猎车手VI（Grand Theft Auto VI）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《侠盗猎车手VI》（Grand Theft Auto VI）是 2026 年 PlayStation 5 平台的游戏，Metacritic 99 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/grand-theft-auto-vi-review",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi/#videogame",
         "name": "Grand Theft Auto VI",
         "alternateName": "侠盗猎车手VI",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vi/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PlayStation 5"

@@ -5,7 +5,7 @@
   "description": "《托尼·霍克职业滑板3》（Tony Hawk's Pro Skater 3）是 2001 年 GameCube / Game Boy Advance / PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《托尼·霍克职业滑板3》是 Neversoft 的滑板游戏，加入 revert 让连招可以跨地形延续，并把关卡和音乐做得更完整。它常被视为系列玩法与氛围结合得最好的一作，适合想补极限运动游戏的人。",
   "image": "/img/reviews-webp/tony-hawks-pro-skater-3.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3/",
   "platforms": [
     "GameCube",
     "Game Boy Advance",
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3/",
         "name": "托尼·霍克职业滑板3（Tony Hawk's Pro Skater 3）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《托尼·霍克职业滑板3》（Tony Hawk's Pro Skater 3）是 2001 年 GameCube / Game Boy Advance / PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/04/05/tony-hawk-pro-skater-3-review",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3/#videogame",
         "name": "Tony Hawk's Pro Skater 3",
         "alternateName": "托尼·霍克职业滑板3",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-3/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube",

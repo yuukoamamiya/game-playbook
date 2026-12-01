@@ -7,7 +7,7 @@
   "image": "/img/og/the-legend-of-zelda-ocarina-of-time-3d.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d/",
   "platforms": [
     "3DS"
   ],
@@ -53,8 +53,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d/",
         "name": "塞尔达传说 时之笛 3D 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《塞尔达传说 时之笛 3D》（The Legend of Zelda: Ocarina of Time 3D）是 2011 年 3DS 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、4Gamer.net 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -69,7 +69,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2011/06/17/the-legend-of-zelda-ocarina-of-time-3d-review",
@@ -80,10 +80,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d/#videogame",
         "name": "The Legend of Zelda: Ocarina of Time 3D",
         "alternateName": "塞尔达传说 时之笛 3D",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "3DS"

@@ -5,7 +5,7 @@
   "description": "《塞尔达传说 织梦岛》（The Legend of Zelda: Link's Awakening）是 2019 年 Nintendo Switch 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、RPG Site 等 4 家媒体的中文评测与专题译文。",
   "intro": "《塞尔达传说 织梦岛》是 2019 年 Switch 重制，保留 1993 年原作的俯视迷宫和梦见岛故事，并用黏土玩具风格重做画面。它适合想补经典 2D 塞尔达、又想要现代操作的人。",
   "image": "/img/reviews-webp/the-legend-of-zelda-links-awakening.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening/",
         "name": "塞尔达传说 织梦岛评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《塞尔达传说 织梦岛》（The Legend of Zelda: Link's Awakening）是 2019 年 Nintendo Switch 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、RPG Site 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2019/09/19/the-legend-of-zelda-links-awakening-review",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening/#videogame",
         "name": "The Legend of Zelda: Link's Awakening",
         "alternateName": "塞尔达传说 织梦岛",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

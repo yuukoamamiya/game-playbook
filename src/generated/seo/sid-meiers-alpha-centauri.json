@@ -5,7 +5,7 @@
   "description": "《席德·梅尔的半人马座阿尔法星》（Sid Meier's Alpha Centauri）是 1999 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、Radical Philosophy 的中文评测与专题译文。",
   "intro": "《席德·梅尔的半人马座阿尔法星》把《文明》的 4X 框架搬到外星殖民地，用派系意识形态和科技树讲人类社会的分裂。它的文本和设计野心很大，适合喜欢科幻政治与长期策略的人。",
   "image": "/img/reviews-webp/sid-meiers-alpha-centauri.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri/",
         "name": "席德·梅尔的半人马座阿尔法星评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《席德·梅尔的半人马座阿尔法星》（Sid Meier's Alpha Centauri）是 1999 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、Radical Philosophy 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/sid-meiers-alpha-centauri-review/1900-2533000/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri/#videogame",
         "name": "Sid Meier's Alpha Centauri",
         "alternateName": "席德·梅尔的半人马座阿尔法星",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

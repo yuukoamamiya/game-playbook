@@ -5,7 +5,7 @@
   "description": "《高级战争 双重打击》（Advance Wars: Dual Strike）是 2005 年 Nintendo DS 平台的游戏，Metacritic 90 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《高级战争 双重打击》是 DS 上的回合制战棋，用双屏地图、双指挥官和更长的战役扩展系列玩法。它适合喜欢战棋、又想在一局里玩出更多组合的人。",
   "image": "/img/reviews-webp/advance-wars-dual-strike.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike/",
   "platforms": [
     "Nintendo DS"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike/",
         "name": "高级战争 双重打击（Advance Wars: Dual Strike）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《高级战争 双重打击》（Advance Wars: Dual Strike）是 2005 年 Nintendo DS 平台的游戏，Metacritic 90 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/advance-wars-dual-strike-review/1900-6131573/",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike/#videogame",
         "name": "Advance Wars: Dual Strike",
         "alternateName": "高级战争 双重打击",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars-dual-strike/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo DS"

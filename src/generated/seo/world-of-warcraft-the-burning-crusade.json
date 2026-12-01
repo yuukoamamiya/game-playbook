@@ -5,7 +5,7 @@
   "description": "《魔兽世界：燃烧的远征》（World of Warcraft: The Burning Crusade）是 2007 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《魔兽世界：燃烧的远征》是 WoW 的第一部资料片，把玩家带到外域，加入血精灵、德莱尼和新的团队副本。它适合想补 WoW 早期资料片、或理解 MMO 资料片模式的人。",
   "image": "/img/reviews-webp/world-of-warcraft-the-burning-crusade.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade/",
         "name": "魔兽世界：燃烧的远征评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《魔兽世界：燃烧的远征》（World of Warcraft: The Burning Crusade）是 2007 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/01/30/world-of-warcraft-the-burning-crusade-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade/#videogame",
         "name": "World of Warcraft: The Burning Crusade",
         "alternateName": "魔兽世界：燃烧的远征",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

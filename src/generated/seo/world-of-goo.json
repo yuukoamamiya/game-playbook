@@ -7,7 +7,7 @@
   "image": "/img/og/world-of-goo.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo/",
   "platforms": [
     "Wii",
     "PC"
@@ -54,8 +54,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo/",
         "name": "粘粘世界（World of Goo）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《粘粘世界》（World of Goo）是 2008 年 Wii / PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -70,7 +70,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2008/10/20/world-of-goo-review",
@@ -81,10 +81,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo/#videogame",
         "name": "World of Goo",
         "alternateName": "粘粘世界",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Wii",

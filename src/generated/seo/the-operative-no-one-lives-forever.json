@@ -5,7 +5,7 @@
   "description": "《无人永生》（The Operative: No One Lives Forever）是 2000 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《无人永生》是 Monolith 的第一人称射击游戏，把 1960 年代间谍喜剧、潜行和枪战放进同一部作品。它靠剧本、配音和场景变化在当年的 FPS 里独树一帜，适合想找一部有性格的射击游戏的人。",
   "image": "/img/reviews-webp/the-operative-no-one-lives-forever.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever/",
         "name": "无人永生评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《无人永生》（The Operative: No One Lives Forever）是 2000 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/the-operative-no-one-lives-forever-review/1900-2652466/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever/#videogame",
         "name": "The Operative: No One Lives Forever",
         "alternateName": "无人永生",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-operative-no-one-lives-forever/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

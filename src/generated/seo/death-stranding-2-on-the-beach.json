@@ -5,7 +5,7 @@
   "description": "《死亡搁浅2：冥滩之上》（Death Stranding 2: On The Beach）是 2026 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《死亡搁浅2：冥滩之上》是小岛秀夫的续作，继续用送货、地形和怪异演出讲一个关于连接与隔离的故事。它比前作更怪、更大胆，适合已经接受过初代节奏的人。",
   "image": "/img/reviews-webp/death-stranding-2-on-the-beach.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach/",
         "name": "死亡搁浅2：冥滩之上评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《死亡搁浅2：冥滩之上》（Death Stranding 2: On The Beach）是 2026 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/death-stranding-2-on-the-beach-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach/#videogame",
         "name": "Death Stranding 2: On The Beach",
         "alternateName": "死亡搁浅2：冥滩之上",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

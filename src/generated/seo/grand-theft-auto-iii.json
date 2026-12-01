@@ -7,7 +7,7 @@
   "image": "/img/og/grand-theft-auto-iii.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii/",
   "platforms": [
     "PC"
   ],
@@ -53,8 +53,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii/",
         "name": "侠盗猎车手 III（Grand Theft Auto III）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《侠盗猎车手 III》（Grand Theft Auto III）是 2002 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -69,7 +69,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/grand-theft-auto-iii-the-legacy-review",
@@ -80,10 +80,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii/#videogame",
         "name": "Grand Theft Auto III",
         "alternateName": "侠盗猎车手 III",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-iii/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

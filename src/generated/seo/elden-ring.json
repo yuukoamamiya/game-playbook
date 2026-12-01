@@ -7,7 +7,7 @@
   "image": "/img/og/elden-ring.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring/",
   "platforms": [
     "PC",
     "Nintendo Switch 2"
@@ -62,8 +62,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring/",
         "name": "艾尔登法环（Elden Ring）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《艾尔登法环》（Elden Ring）是 2022 年 PC / Nintendo Switch 2 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Unwinnable 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -78,7 +78,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/elden-ring-review",
@@ -90,10 +90,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring/#videogame",
         "name": "Elden Ring",
         "alternateName": "艾尔登法环",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC",

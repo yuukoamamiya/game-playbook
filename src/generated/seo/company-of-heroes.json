@@ -7,7 +7,7 @@
   "image": "/img/og/company-of-heroes.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes/",
   "platforms": [
     "PC"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes/",
         "name": "英雄连（Company of Heroes）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《英雄连》（Company of Heroes）是 2006 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/04/26/company-of-heroes-review",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes/#videogame",
         "name": "Company of Heroes",
         "alternateName": "英雄连",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -5,7 +5,7 @@
   "description": "《Blue Prince》是 2025 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《Blue Prince》是 Dogubomb 的解谜 roguelite，玩家每天在一座会改变布局的宅邸里选房间、找线索、推进家族谜团。它把纸笔推理、牌组构建和长期记忆绑在一起，适合喜欢慢热解谜的人。",
   "image": "/img/reviews-webp/blue-prince.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince/",
   "platforms": [
     "PC"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince/",
         "name": "Blue Prince 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《Blue Prince》是 2025 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/blue-prince-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince/#videogame",
         "name": "Blue Prince",
         "alternateName": "Blue Prince",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/blue-prince/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

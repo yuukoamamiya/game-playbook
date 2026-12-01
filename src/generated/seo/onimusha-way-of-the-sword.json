@@ -5,7 +5,7 @@
   "description": "《鬼武者：剑之道》（Onimusha: Way of the Sword）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《鬼武者：剑之道》是 Capcom 的动作游戏，以宫本武藏为主角，用刀剑攻防和一闪式反击强调对决节奏。它适合想找一款手感扎实、气质古典的武士动作游戏的人。",
   "image": "/img/reviews-webp/onimusha-way-of-the-sword.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword/",
   "platforms": [
     "Nintendo Switch 2"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword/",
         "name": "鬼武者：剑之道（Onimusha: Way of the Sword）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《鬼武者：剑之道》（Onimusha: Way of the Sword）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/onimusha-way-of-the-sword-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword/#videogame",
         "name": "Onimusha: Way of the Sword",
         "alternateName": "鬼武者：剑之道",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/onimusha-way-of-the-sword/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch 2"

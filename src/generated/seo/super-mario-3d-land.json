@@ -5,7 +5,7 @@
   "description": "《超级马力欧 3D乐园》（Super Mario 3D Land）是 2011 年 3DS 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧 3D乐园》是 3DS 上的 3D 马力欧，把线性关卡、裸眼 3D 和经典道具结合起来。它适合想补掌机马力欧、或研究 3D 平台跳跃如何做轻量入门的人。",
   "image": "/img/reviews-webp/super-mario-3d-land.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land/",
   "platforms": [
     "3DS"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land/",
         "name": "超级马力欧 3D乐园（Super Mario 3D Land）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧 3D乐园》（Super Mario 3D Land）是 2011 年 3DS 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2011/11/09/super-mario-3d-land-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land/#videogame",
         "name": "Super Mario 3D Land",
         "alternateName": "超级马力欧 3D乐园",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "3DS"

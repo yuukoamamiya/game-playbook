@@ -7,7 +7,7 @@
   "image": "/img/og/half-life.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/half-life",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/half-life/",
   "platforms": [
     "PC"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/half-life#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/half-life",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/half-life/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/half-life/",
         "name": "半条命（Half-Life）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《半条命》（Half-Life）是 1998 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/half-life#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/half-life/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/1998/11/26/half-life-5",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/half-life#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/half-life/#videogame",
         "name": "Half-Life",
         "alternateName": "半条命",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/half-life",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/half-life/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

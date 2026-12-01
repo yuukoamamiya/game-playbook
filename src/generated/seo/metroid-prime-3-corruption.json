@@ -5,7 +5,7 @@
   "description": "《银河战士 Prime 3：堕落》（Metroid Prime 3: Corruption）是 2007 年 Wii 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《银河战士 Prime 3：堕落》是 Retro 的 Wii 续作，用体感瞄准、多星球穿梭和更主动的叙事扩展 Prime 系列。它适合已经玩过前两作、想看完三部曲的人。",
   "image": "/img/reviews-webp/metroid-prime-3-corruption.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption/",
   "platforms": [
     "Wii"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption/",
         "name": "银河战士 Prime 3：堕落评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《银河战士 Prime 3：堕落》（Metroid Prime 3: Corruption）是 2007 年 Wii 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/08/27/metroid-prime-3-corruption-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption/#videogame",
         "name": "Metroid Prime 3: Corruption",
         "alternateName": "银河战士 Prime 3：堕落",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Wii"

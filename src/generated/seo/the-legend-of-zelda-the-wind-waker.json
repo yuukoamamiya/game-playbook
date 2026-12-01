@@ -7,7 +7,7 @@
   "image": "/img/og/the-legend-of-zelda-the-wind-waker.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker/",
   "platforms": [
     "GameCube"
   ],
@@ -61,8 +61,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker/",
         "name": "塞尔达传说 风之杖评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《塞尔达传说 风之杖》（The Legend of Zelda: The Wind Waker）是 2003 年 GameCube 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -77,7 +77,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2003/03/21/legend-of-zelda-the-wind-waker",
@@ -89,10 +89,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker/#videogame",
         "name": "The Legend of Zelda: The Wind Waker",
         "alternateName": "塞尔达传说 风之杖",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

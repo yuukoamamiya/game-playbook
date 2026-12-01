@@ -7,7 +7,7 @@
   "image": "/img/og/super-mario-advance-4-super-mario-bros-3.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3/",
         "name": "超级马力欧A4 超级马力欧兄弟3 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧A4 超级马力欧兄弟3》（Super Mario Advance 4: Super Mario Bros. 3）是 2003 年 Game Boy Advance 平台的游戏，Metacritic 94 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/super-mario-advance-4-super-mario-bros-3/1900-6077002/",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3/#videogame",
         "name": "Super Mario Advance 4: Super Mario Bros. 3",
         "alternateName": "超级马力欧A4 超级马力欧兄弟3",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

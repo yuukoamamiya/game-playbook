@@ -5,7 +5,7 @@
   "description": "《集合啦！动物森友会》（Animal Crossing: New Horizons）是 2020 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《集合啦！动物森友会》是 Switch 上的生活模拟游戏，玩家在一座无人岛上建家、收集、布置并和邻居相处。它适合想找一款能每天慢慢玩、不被任务追着跑的游戏的人。",
   "image": "/img/reviews-webp/animal-crossing-new-horizons.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -67,8 +67,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons/",
         "name": "集合啦！动物森友会评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《集合啦！动物森友会》（Animal Crossing: New Horizons）是 2020 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -83,7 +83,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/animal-crossing-new-horizons-review-for-switch",
@@ -96,10 +96,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons/#videogame",
         "name": "Animal Crossing: New Horizons",
         "alternateName": "集合啦！动物森友会",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

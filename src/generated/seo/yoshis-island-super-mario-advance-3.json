@@ -5,7 +5,7 @@
   "description": "《超级马力欧A3 耀西岛》（Yoshi's Island: Super Mario Advance 3）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧A3 耀西岛》是 GBA 上的《耀西岛》移植版，保留手绘蜡笔画面、投蛋和婴儿马力欧的护送玩法。它适合想在掌机上补这款 2D 平台跳跃异类的人。",
   "image": "/img/reviews-webp/yoshis-island-super-mario-advance-3.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3/",
         "name": "超级马力欧A3 耀西岛评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧A3 耀西岛》（Yoshi's Island: Super Mario Advance 3）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/yoshis-island-super-mario-advance-3-review/1900-2882007/",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3/#videogame",
         "name": "Yoshi's Island: Super Mario Advance 3",
         "alternateName": "超级马力欧A3 耀西岛",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

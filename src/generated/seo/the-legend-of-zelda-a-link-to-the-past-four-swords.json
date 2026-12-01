@@ -7,7 +7,7 @@
   "image": "/img/og/the-legend-of-zelda-a-link-to-the-past-four-swords.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords/",
         "name": "塞尔达传说 众神的三角力量与四支剑评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《塞尔达传说 众神的三角力量与四支剑》（The Legend of Zelda: A Link to the Past / Four Swords）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/12/03/legend-of-zelda-a-link-to-the-past",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords/#videogame",
         "name": "The Legend of Zelda: A Link to the Past / Four Swords",
         "alternateName": "塞尔达传说 众神的三角力量与四支剑",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-a-link-to-the-past-four-swords/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

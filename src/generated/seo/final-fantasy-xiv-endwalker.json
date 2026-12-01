@@ -5,7 +5,7 @@
   "description": "《最终幻想14：晓月之终途》（Final Fantasy XIV: Endwalker）是 2021 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPG Site 的中文评测与专题译文。",
   "intro": "《最终幻想14：晓月之终途》是 FFXIV 的资料片，收束海德林与佐迪亚克的长线剧情，并加入新职业与地区。它适合已经投入 FFXIV 主线、想看完这段故事的玩家。",
   "image": "/img/reviews-webp/final-fantasy-xiv-endwalker.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker/",
         "name": "最终幻想14：晓月之终途评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《最终幻想14：晓月之终途》（Final Fantasy XIV: Endwalker）是 2021 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPG Site 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/final-fantasy-xiv-endwalker-review-ffxiv",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker/#videogame",
         "name": "Final Fantasy XIV: Endwalker",
         "alternateName": "最终幻想14：晓月之终途",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

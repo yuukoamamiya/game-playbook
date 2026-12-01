@@ -5,7 +5,7 @@
   "description": "《巫师3：狂猎－血与酒》（The Witcher 3: Wild Hunt - Blood and Wine）是 2016 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《巫师3：狂猎－血与酒》是《巫师3》的大型资料片，把杰洛特带到阳光充足的陶森特，处理一桩与吸血鬼有关的案件。它常被视为系列最好的收尾之一，适合已经通关本体的人。",
   "image": "/img/reviews-webp/the-witcher-3-wild-hunt-blood-and-wine.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine/",
         "name": "巫师3：狂猎－血与酒评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《巫师3：狂猎－血与酒》（The Witcher 3: Wild Hunt - Blood and Wine）是 2016 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2016/05/25/the-witcher-3-wild-hunt-blood-and-wine-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine/#videogame",
         "name": "The Witcher 3: Wild Hunt - Blood and Wine",
         "alternateName": "巫师3：狂猎－血与酒",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

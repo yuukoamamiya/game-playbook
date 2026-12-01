@@ -5,7 +5,7 @@
   "description": "《传送门》（Portal）是 2007 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
   "intro": "《传送门》是 Valve 的第一人称物理解谜游戏，用传送枪、测试室和 GLaDOS 的冷幽默把空间谜题做成一段短小精悍的体验。它适合想补现代解谜游戏原点的人。",
   "image": "/img/reviews-webp/portal.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal/",
         "name": "传送门（Portal）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《传送门》（Portal）是 2007 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/10/09/portal-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/portal/#videogame",
         "name": "Portal",
         "alternateName": "传送门",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

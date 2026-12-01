@@ -5,7 +5,7 @@
   "description": "《马力欧+疯狂兔子 星耀之愿》（Mario + Rabbids Sparks of Hope）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 85 分。本站收录 IGN、GameSpot、RPGamer 的中文评测与专题译文。",
   "intro": "《马力欧+疯狂兔子 星耀之愿》是 Ubisoft 的回合制战术续作，把走位、技能和场景互动做得比前作更自由。它适合喜欢轻量战棋、又想要马力欧式幽默的人。",
   "image": "/img/reviews-webp/mario-plus-rabbids-sparks-of-hope.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope/",
         "name": "马力欧+疯狂兔子 星耀之愿评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《马力欧+疯狂兔子 星耀之愿》（Mario + Rabbids Sparks of Hope）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 85 分。本站收录 IGN、GameSpot、RPGamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/mario-rabbids-sparks-of-hope-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope/#videogame",
         "name": "Mario + Rabbids Sparks of Hope",
         "alternateName": "马力欧+疯狂兔子 星耀之愿",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-plus-rabbids-sparks-of-hope/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

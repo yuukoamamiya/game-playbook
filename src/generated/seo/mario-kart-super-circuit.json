@@ -7,7 +7,7 @@
   "image": "/img/og/mario-kart-super-circuit.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit/",
         "name": "马力欧卡丁车 超级赛道（Mario Kart: Super Circuit）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《马力欧卡丁车 超级赛道》（Mario Kart: Super Circuit）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/mario-kart-super-circuit-review/1900-2808115/",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit/#videogame",
         "name": "Mario Kart: Super Circuit",
         "alternateName": "马力欧卡丁车 超级赛道",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

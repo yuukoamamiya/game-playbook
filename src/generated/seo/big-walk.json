@@ -5,7 +5,7 @@
   "description": "《Big Walk》是 2026 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《Big Walk》是 House House 的多人合作探索游戏，玩家在陌生地形里给东西命名、搬运物体、解开路径。它把“和朋友一起瞎逛、自己发明叫法”做成玩法，适合喜欢慢节奏合作和怪趣味的人。",
   "image": "/img/reviews-webp/big-walk.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk/",
         "name": "Big Walk 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《Big Walk》是 2026 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/big-walk-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk/#videogame",
         "name": "Big Walk",
         "alternateName": "Big Walk",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/big-walk/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

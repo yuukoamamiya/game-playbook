@@ -5,7 +5,7 @@
   "description": "《咚奇刚 蕉力全开》（Donkey Kong Bananza）是 2025 年 Nintendo Switch 2 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《咚奇刚 蕉力全开》是 Switch 2 上的 3D 平台跳跃游戏，把大范围破坏地形和香蕉收集做成了核心玩法。它适合想找一款能一路砸、一路探索的平台游戏的人。",
   "image": "/img/reviews-webp/donkey-kong-bananza.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza/",
   "platforms": [
     "Nintendo Switch 2"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza/",
         "name": "咚奇刚 蕉力全开（Donkey Kong Bananza）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《咚奇刚 蕉力全开》（Donkey Kong Bananza）是 2025 年 Nintendo Switch 2 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/donkey-kong-bananza-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza/#videogame",
         "name": "Donkey Kong Bananza",
         "alternateName": "咚奇刚 蕉力全开",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch 2"

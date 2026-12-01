@@ -7,7 +7,7 @@
   "image": "/img/og/tetris-effect.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect/",
         "name": "俄罗斯方块效应（Tetris Effect: Connected）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《俄罗斯方块效应》（Tetris Effect: Connected）是 2021 年 Nintendo Switch 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2018/11/09/tetris-effect-review",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect/#videogame",
         "name": "Tetris Effect: Connected",
         "alternateName": "俄罗斯方块效应",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

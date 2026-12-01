@@ -5,7 +5,7 @@
   "description": "《银河文明 II：黑暗化身》（Galactic Civilizations II: Dark Avatar）是 2007 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《银河文明 II：黑暗化身》是《银河文明 II》的资料片，加入新的种族、小行星带和更细的星际经营选项。它适合已经玩过本体、想继续深挖沙盒 4X 的人。",
   "image": "/img/reviews-webp/galactic-civilizations-ii-dark-avatar.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar/",
         "name": "银河文明 II：黑暗化身评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《银河文明 II：黑暗化身》（Galactic Civilizations II: Dark Avatar）是 2007 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/02/12/galactic-civilizations-ii-dark-avatar-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar/#videogame",
         "name": "Galactic Civilizations II: Dark Avatar",
         "alternateName": "银河文明 II：黑暗化身",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -7,7 +7,7 @@
   "image": "/img/og/super-mario-galaxy.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy/",
   "platforms": [
     "Wii"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy/",
         "name": "超级马力欧 银河（Super Mario Galaxy）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧 银河》（Super Mario Galaxy）是 2007 年 Wii 平台的游戏，Metacritic 97 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2007/11/08/super-mario-galaxy-review",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy/#videogame",
         "name": "Super Mario Galaxy",
         "alternateName": "超级马力欧 银河",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Wii"

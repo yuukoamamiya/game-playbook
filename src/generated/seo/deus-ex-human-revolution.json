@@ -5,7 +5,7 @@
   "description": "《杀出重围：人类革命》（Deus Ex: Human Revolution）是 2011 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《杀出重围：人类革命》是 Eidos Montreal 的前传，用亚当·詹森、赛博朋克城市和多种潜行或战斗路线重启系列。它适合想找一部有选择、有气氛的沉浸式模拟的人。",
   "image": "/img/reviews-webp/deus-ex-human-revolution.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution/",
   "platforms": [
     "PC"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution/",
         "name": "杀出重围：人类革命（Deus Ex: Human Revolution）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《杀出重围：人类革命》（Deus Ex: Human Revolution）是 2011 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2011/08/22/deus-ex-human-revolution-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution/#videogame",
         "name": "Deus Ex: Human Revolution",
         "alternateName": "杀出重围：人类革命",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -5,7 +5,7 @@
   "description": "《模拟人生2》（The Sims 2）是 2004 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《模拟人生2》是 Maxis 的生活模拟续作，加入年龄成长、愿望系统和更完整的人生阶段。它把“观察角色自己过日子”做得更深，适合喜欢建造、布置和生成故事的人。",
   "image": "/img/reviews-webp/the-sims-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2/",
         "name": "模拟人生2（The Sims 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《模拟人生2》（The Sims 2）是 2004 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2004/09/11/the-sims-2-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2/#videogame",
         "name": "The Sims 2",
         "alternateName": "模拟人生2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

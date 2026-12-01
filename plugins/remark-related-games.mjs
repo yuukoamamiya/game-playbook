@@ -50,7 +50,7 @@ function relatedNodes(records) {
           children: [
             {
               type: 'link',
-              url: `/docs/games/${record.slug}`,
+              url: `/docs/games/${record.slug}/`,
               title: null,
               children: [text(record.title)],
             },

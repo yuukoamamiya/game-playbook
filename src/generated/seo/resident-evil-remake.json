@@ -5,7 +5,7 @@
   "description": "《生化危机（2002）》（Resident Evil (Remake)）是 2002 年 GameCube 平台的游戏，Metacritic 91 分。本站收录 GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《生化危机（2002）》是 Capcom 在 GameCube 上对初代的重制，用固定镜头、资源压力和新增的狂暴丧尸把洋馆恐怖重新做了一遍。它常被视为系列最纯粹的一作，适合想体验经典生存恐怖的人。",
   "image": "/img/reviews-webp/resident-evil-remake.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake/",
   "platforms": [
     "GameCube"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake/",
         "name": "生化危机（2002）（Resident Evil (Remake)）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《生化危机（2002）》（Resident Evil (Remake)）是 2002 年 GameCube 平台的游戏，Metacritic 91 分。本站收录 GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/resident-evil-review/1900-2863158/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake/#videogame",
         "name": "Resident Evil (Remake)",
         "alternateName": "生化危机（2002）",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-remake/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

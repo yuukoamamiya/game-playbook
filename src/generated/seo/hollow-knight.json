@@ -5,7 +5,7 @@
   "description": "《空洞骑士》（Hollow Knight）是 2018 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 4 家媒体的中文评测与专题译文。",
   "intro": "《空洞骑士》是 Team Cherry 的类银河恶魔城，用圣巢的地图、护符搭配和高难 Boss 战撑起一段漫长探索。它适合喜欢手绘世界、碎片叙事和硬派动作的人。",
   "image": "/img/reviews-webp/hollow-knight.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight/",
         "name": "空洞骑士（Hollow Knight）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《空洞骑士》（Hollow Knight）是 2018 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2018/06/22/hollow-knight-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight/#videogame",
         "name": "Hollow Knight",
         "alternateName": "空洞骑士",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

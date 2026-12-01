@@ -5,7 +5,7 @@
   "description": "《吸血鬼爬行者》（Vampire Crawlers: The Turbo Wildcard from Vampire Survivors）是 2026 年 PC 平台的游戏，Metacritic 82 分。本站收录 GameSpot、PC Gamer 的中文评测与专题译文。",
   "intro": "《吸血鬼爬行者》是《吸血鬼幸存者》的牌组构筑衍生作，把割草式成长换成第一人称地牢探索和卡牌组合。它适合已经玩过本体、想换一种方式再刷一轮的人。",
   "image": "/img/reviews-webp/vampire-crawlers.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers/",
         "name": "吸血鬼爬行者评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《吸血鬼爬行者》（Vampire Crawlers: The Turbo Wildcard from Vampire Survivors）是 2026 年 PC 平台的游戏，Metacritic 82 分。本站收录 GameSpot、PC Gamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/vampire-crawlers-review-pixel-perfect-pandemonium/1900-6418483/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers/#videogame",
         "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
         "alternateName": "吸血鬼爬行者",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

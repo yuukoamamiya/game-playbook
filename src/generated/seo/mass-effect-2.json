@@ -7,7 +7,7 @@
   "image": "/img/og/mass-effect-2.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2/",
   "platforms": [
     "PC"
   ],
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2/",
         "name": "质量效应2（Mass Effect 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《质量效应2》（Mass Effect 2）是 2010 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/mass-effect-legendary-edition-review-mass-effect-2-review",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2/#videogame",
         "name": "Mass Effect 2",
         "alternateName": "质量效应2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

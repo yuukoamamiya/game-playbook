@@ -5,7 +5,7 @@
   "description": "《永恒黑暗：理智的安魂曲》（Eternal Darkness: Sanity's Requiem）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《永恒黑暗：理智的安魂曲》是 Silicon Knights 的 GameCube 心理恐怖游戏，用跨越数个时代的角色和“理智值”系统制造不安。它会把界面和存档也纳入幻觉，适合想看恐怖游戏如何玩弄媒介本身的人。",
   "image": "/img/reviews-webp/eternal-darkness-sanitys-requiem.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem/",
   "platforms": [
     "GameCube"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem/",
         "name": "永恒黑暗：理智的安魂曲评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《永恒黑暗：理智的安魂曲》（Eternal Darkness: Sanity's Requiem）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/06/21/eternal-darkness-sanitys-requiem",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem/#videogame",
         "name": "Eternal Darkness: Sanity's Requiem",
         "alternateName": "永恒黑暗：理智的安魂曲",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

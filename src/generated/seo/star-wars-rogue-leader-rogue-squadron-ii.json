@@ -5,7 +5,7 @@
   "description": "《星球大战 侠盗中队II：Rogue Leader》（Star Wars Rogue Leader: Rogue Squadron II）是 2001 年 GameCube 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《星球大战 侠盗中队II：Rogue Leader》是 Factor 5 的 GameCube 飞行射击，用电影级画面重做死星、霍斯等经典场面。它适合想补星战游戏黄金年代、或喜欢街机式空战的人。",
   "image": "/img/reviews-webp/star-wars-rogue-leader-rogue-squadron-ii.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii/",
   "platforms": [
     "GameCube"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii/",
         "name": "星球大战 侠盗中队II：Rogue Leader 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《星球大战 侠盗中队II：Rogue Leader》（Star Wars Rogue Leader: Rogue Squadron II）是 2001 年 GameCube 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2001/11/16/star-wars-rogue-squadron-ii-rogue-leader",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii/#videogame",
         "name": "Star Wars Rogue Leader: Rogue Squadron II",
         "alternateName": "星球大战 侠盗中队II：Rogue Leader",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-rogue-leader-rogue-squadron-ii/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

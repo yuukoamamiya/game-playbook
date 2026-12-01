@@ -5,7 +5,7 @@
   "description": "《杀死公主》（Slay the Princess）是 2023 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、RPG Site、Unwinnable 等 4 家媒体的中文评测与专题译文。",
   "intro": "《杀死公主》是 Black Tabby 的心理恐怖视觉小说，玩家每一轮都要决定是否杀死公主，而故事会记住你的选择。它用循环叙事和大量分支讨论信任、暴力与叙事本身，适合喜欢重文本的人。",
   "image": "/img/reviews-webp/slay-the-princess.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess/",
   "platforms": [
     "PC"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess/",
         "name": "杀死公主（Slay the Princess）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《杀死公主》（Slay the Princess）是 2023 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、RPG Site、Unwinnable 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/slay-the-princess-review-the-pristine-cut-til-death-do-us-part/1900-6418318/",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess/#videogame",
         "name": "Slay the Princess",
         "alternateName": "杀死公主",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/slay-the-princess/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

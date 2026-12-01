@@ -5,7 +5,7 @@
   "description": "《光与影：33号远征队》（Clair Obscur: Expedition 33）是 2025 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《光与影：33号远征队》是 Sandfall Interactive 的回合制 RPG，用法国美好年代风格、即时格挡和“抹除年龄”的设定讲一场远征。它明显受经典 JRPG 影响，但把战斗节奏和演出做出了自己的样子，适合想找一部现代回合制 RPG 的人。",
   "image": "/img/reviews-webp/clair-obscur-expedition-33.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33/",
   "platforms": [
     "PC"
   ],
@@ -59,8 +59,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33/",
         "name": "光与影：33号远征队（Clair Obscur: Expedition 33）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《光与影：33号远征队》（Clair Obscur: Expedition 33）是 2025 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -75,7 +75,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/clair-obscur-expedition-33-review",
@@ -87,10 +87,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33/#videogame",
         "name": "Clair Obscur: Expedition 33",
         "alternateName": "光与影：33号远征队",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

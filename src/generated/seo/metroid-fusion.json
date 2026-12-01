@@ -5,7 +5,7 @@
   "description": "《银河战士 融合》（Metroid Fusion）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《银河战士 融合》是 GBA 上的 2D 银河战士，用更线性的任务结构和紧追不舍的 SA-X 制造压迫感。它在保留探索感的同时把叙事推进得更直接，适合想补完 2D 银河战士主线的人。",
   "image": "/img/reviews-webp/metroid-fusion.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion/",
         "name": "银河战士 融合（Metroid Fusion）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《银河战士 融合》（Metroid Fusion）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/11/12/metroid-fusion-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion/#videogame",
         "name": "Metroid Fusion",
         "alternateName": "银河战士 融合",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-fusion/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

@@ -5,7 +5,7 @@
   "description": "《猎天使魔女2》（Bayonetta 2）是 2014 年 Nintendo Switch / Wii U 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《猎天使魔女2》是 PlatinumGames 的高速动作游戏，用魔女时间、连段和夸张演出把战斗做成表演。它在 Wii U / Switch 上都能玩到，适合喜欢高风格化 ACT 的人。",
   "image": "/img/reviews-webp/bayonetta-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2/",
   "platforms": [
     "Nintendo Switch",
     "Wii U"
@@ -44,8 +44,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2/",
         "name": "猎天使魔女2（Bayonetta 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《猎天使魔女2》（Bayonetta 2）是 2014 年 Nintendo Switch / Wii U 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -60,7 +60,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2014/10/13/bayonetta-2-review",
@@ -70,10 +70,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2/#videogame",
         "name": "Bayonetta 2",
         "alternateName": "猎天使魔女2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bayonetta-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch",

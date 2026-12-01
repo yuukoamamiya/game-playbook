@@ -7,7 +7,7 @@
   "image": "/img/og/super-mario-galaxy-2.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2/",
   "platforms": [
     "Wii"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2/",
         "name": "超级马力欧 银河2（Super Mario Galaxy 2）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧 银河2》（Super Mario Galaxy 2）是 2010 年 Wii 平台的游戏，Metacritic 98 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2010/05/21/super-mario-galaxy-2-review",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2/#videogame",
         "name": "Super Mario Galaxy 2",
         "alternateName": "超级马力欧 银河2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Wii"

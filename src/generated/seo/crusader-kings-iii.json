@@ -5,7 +5,7 @@
   "description": "《十字军之王3》（Crusader Kings III）是 2020 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
   "intro": "《十字军之王3》是 Paradox 的中世纪王朝模拟，用角色关系、继承法和阴谋讲一个家族几百年的故事。它适合喜欢慢节奏沙盒、自己设定目标的人。",
   "image": "/img/reviews-webp/crusader-kings-iii.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii/",
   "platforms": [
     "PC"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii/",
         "name": "十字军之王3（Crusader Kings III）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《十字军之王3》（Crusader Kings III）是 2020 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/crusader-kings-3-review",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii/#videogame",
         "name": "Crusader Kings III",
         "alternateName": "十字军之王3",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -5,7 +5,7 @@
   "description": "《极乐迪斯科》（Disco Elysium）是 2019 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 7 家媒体的中文评测与专题译文。",
   "intro": "《极乐迪斯科》是 ZA/UM 的侦探 RPG，用技能对话、意识形态和失败检定讲一桩谋杀案。它把“说话”本身做成玩法，适合喜欢重文本和角色扮演的人。",
   "image": "/img/reviews-webp/disco-elysium.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium/",
   "platforms": [
     "PC"
   ],
@@ -75,8 +75,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium/",
         "name": "极乐迪斯科（Disco Elysium）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《极乐迪斯科》（Disco Elysium）是 2019 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 7 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -91,7 +91,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2019/10/16/disco-elysium-review",
@@ -105,10 +105,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium/#videogame",
         "name": "Disco Elysium",
         "alternateName": "极乐迪斯科",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

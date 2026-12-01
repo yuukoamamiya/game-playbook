@@ -5,7 +5,7 @@
   "description": "《高级战争》（Advance Wars）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《高级战争》是 Intelligent Systems 在 GBA 上的回合制战棋，用简洁的单位克制、地形和指挥官能力做出易上手但有深度的对局。它适合喜欢战棋、又不想被复杂规则挡住的人。",
   "image": "/img/reviews-webp/advance-wars.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars/",
         "name": "高级战争（Advance Wars）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《高级战争》（Advance Wars）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/advance-wars-review/1900-2811574/",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars/#videogame",
         "name": "Advance Wars",
         "alternateName": "高级战争",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

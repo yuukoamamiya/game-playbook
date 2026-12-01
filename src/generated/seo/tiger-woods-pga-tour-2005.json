@@ -5,7 +5,7 @@
   "description": "《泰格·伍兹 PGA 巡回赛 2005》（Tiger Woods PGA Tour 2005）是 2004 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《泰格·伍兹 PGA 巡回赛 2005》是 EA 的高尔夫模拟游戏，以球员创建、球场数量和更完整的生涯模式著称。它适合想补 2000 年代体育模拟、或找一款节奏舒缓的竞技游戏的人。",
   "image": "/img/reviews-webp/tiger-woods-pga-tour-2005.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005/",
         "name": "泰格·伍兹 PGA 巡回赛 2005 评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《泰格·伍兹 PGA 巡回赛 2005》（Tiger Woods PGA Tour 2005）是 2004 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/tiger-woods-pga-tour-2005-review/1900-6108231/",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005/#videogame",
         "name": "Tiger Woods PGA Tour 2005",
         "alternateName": "泰格·伍兹 PGA 巡回赛 2005",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tiger-woods-pga-tour-2005/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

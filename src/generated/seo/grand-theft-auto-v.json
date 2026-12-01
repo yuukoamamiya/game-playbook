@@ -7,7 +7,7 @@
   "image": "/img/og/grand-theft-auto-v.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v/",
   "platforms": [
     "PC"
   ],
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v/",
         "name": "侠盗猎车手V（Grand Theft Auto V）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《侠盗猎车手V》（Grand Theft Auto V）是 2015 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2015/04/14/gta-5-pc-review",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v/#videogame",
         "name": "Grand Theft Auto V",
         "alternateName": "侠盗猎车手V",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -5,7 +5,7 @@
   "description": "《异度神剑》（Xenoblade Chronicles）是 2010 年 Wii 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《异度神剑》是 Monolith Soft 在 Wii 上的开放世界 JRPG，故事发生在巨神与机神两具遗体之上，以大规模地图和实时战斗著称。它适合想找一款能长期探索、又重视世界观设定的 RPG。",
   "image": "/img/reviews-webp/xenoblade-chronicles.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles/",
   "platforms": [
     "Wii"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles/",
         "name": "异度神剑（Xenoblade Chronicles）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《异度神剑》（Xenoblade Chronicles）是 2010 年 Wii 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2012/04/03/xenoblade-chronicles-review",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles/#videogame",
         "name": "Xenoblade Chronicles",
         "alternateName": "异度神剑",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Wii"

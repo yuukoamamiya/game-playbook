@@ -5,7 +5,7 @@
   "description": "《生化危机：安魂曲》（Resident Evil Requiem）是 2026 年 PC / Nintendo Switch 2 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《生化危机：安魂曲》是卡普空第九部正统生存恐怖作品，开场的疗养院段落以压迫感著称，随后逐步转向更猛烈的动作对抗。它适合想同时要恐怖氛围和系列式火力升级的玩家。",
   "image": "/img/reviews-webp/resident-evil-requiem.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem/",
   "platforms": [
     "PC",
     "Nintendo Switch 2"
@@ -60,8 +60,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem/",
         "name": "生化危机：安魂曲（Resident Evil Requiem）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《生化危机：安魂曲》（Resident Evil Requiem）是 2026 年 PC / Nintendo Switch 2 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -76,7 +76,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/resident-evil-requiem-review",
@@ -88,10 +88,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem/#videogame",
         "name": "Resident Evil Requiem",
         "alternateName": "生化危机：安魂曲",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC",

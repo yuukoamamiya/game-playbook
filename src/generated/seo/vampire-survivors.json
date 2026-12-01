@@ -5,7 +5,7 @@
   "description": "《吸血鬼幸存者》（Vampire Survivors）是 2022 年 PC 平台的游戏，Metacritic 86 分。本站收录 IGN、Rock Paper Shotgun 的中文评测与专题译文。",
   "intro": "《吸血鬼幸存者》是 poncle 的 roguelite，用自动攻击、海量敌人和武器进化把“活下去”做成极简又上瘾的循环。它适合想找一款不需要复杂操作、却能不断解锁新东西的游戏的人。",
   "image": "/img/reviews-webp/vampire-survivors.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors/",
         "name": "吸血鬼幸存者（Vampire Survivors）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《吸血鬼幸存者》（Vampire Survivors）是 2022 年 PC 平台的游戏，Metacritic 86 分。本站收录 IGN、Rock Paper Shotgun 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/vampire-survivors-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors/#videogame",
         "name": "Vampire Survivors",
         "alternateName": "吸血鬼幸存者",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

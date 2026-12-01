@@ -7,7 +7,7 @@
   "image": "/img/og/the-legend-of-zelda-ocarina-of-time-2026.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026/",
   "platforms": [
     "Nintendo Switch 2"
   ],
@@ -45,8 +45,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026/",
         "name": "塞尔达传说 时之笛评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《塞尔达传说 时之笛》（The Legend of Zelda: Ocarina of Time）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -61,7 +61,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-review-remake",
@@ -71,10 +71,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026/#videogame",
         "name": "The Legend of Zelda: Ocarina of Time",
         "alternateName": "塞尔达传说 时之笛",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-2026/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch 2"

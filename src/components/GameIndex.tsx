@@ -43,7 +43,7 @@ export default function GameIndex(): React.ReactElement {
           <ul className={styles.list}>
             {entries.map((entry) => (
               <li key={entry.slug} className={styles.item}>
-                <Link to={`/docs/games/${entry.slug}`} className={styles.title}>
+                <Link to={`/docs/games/${entry.slug}/`} className={styles.title}>
                   {entry.title}
                 </Link>
                 <div className={styles.meta}>

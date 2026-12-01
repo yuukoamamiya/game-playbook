@@ -7,7 +7,7 @@
   "image": "/img/og/grand-theft-auto-san-andreas.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas/",
   "platforms": [
     "PC"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas/",
         "name": "侠盗猎车手：圣安地列斯评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《侠盗猎车手：圣安地列斯》（Grand Theft Auto: San Andreas）是 2005 年 PC 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas/#videogame"
         },
         "citation": [
           "https://www.gamespot.com/reviews/grand-theft-auto-san-andreas-review/1900-6111345/",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas/#videogame",
         "name": "Grand Theft Auto: San Andreas",
         "alternateName": "侠盗猎车手：圣安地列斯",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-san-andreas/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

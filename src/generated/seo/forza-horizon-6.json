@@ -5,7 +5,7 @@
   "description": "《极限竞速：地平线 6》（Forza Horizon 6）是 2026 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《极限竞速：地平线6》把开放世界竞速带到日本，用更密集的城市、山路和汽车文化做舞台。它适合想找一款能随便开车逛、也能认真跑赛事的竞速游戏的人。",
   "image": "/img/reviews-webp/forza-horizon-6.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6/",
   "platforms": [
     "PC"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6/",
         "name": "极限竞速：地平线 6（Forza Horizon 6）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《极限竞速：地平线 6》（Forza Horizon 6）是 2026 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/forza-horizon-6-review",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6/#videogame",
         "name": "Forza Horizon 6",
         "alternateName": "极限竞速：地平线 6",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

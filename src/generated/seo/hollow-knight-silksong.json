@@ -5,7 +5,7 @@
   "description": "《空洞骑士：丝之歌》（Hollow Knight: Silksong）是 2025 年 Nintendo Switch 2 / PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《空洞骑士：丝之歌》是 Team Cherry 的类银河恶魔城续作，主角换成大黄蜂，舞台移到陌生的法罗斯。它在保留初代探索与高难战斗的同时，把动作节奏和地图层次做得更紧，适合已经玩过《空洞骑士》的人。",
   "image": "/img/reviews-webp/hollow-knight-silksong.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong/",
   "platforms": [
     "Nintendo Switch 2",
     "PC"
@@ -52,8 +52,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong/",
         "name": "空洞骑士：丝之歌（Hollow Knight: Silksong）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《空洞骑士：丝之歌》（Hollow Knight: Silksong）是 2025 年 Nintendo Switch 2 / PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -68,7 +68,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/hollow-knight-silksong-review",
@@ -79,10 +79,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong/#videogame",
         "name": "Hollow Knight: Silksong",
         "alternateName": "空洞骑士：丝之歌",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch 2",

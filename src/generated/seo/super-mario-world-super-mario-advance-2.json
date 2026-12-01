@@ -5,7 +5,7 @@
   "description": "《超级马力欧A2 超级马力欧世界》（Super Mario World: Super Mario Advance 2）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《超级马力欧A2 超级马力欧世界》是 GBA 上的《超级马力欧世界》移植版，保留原作地图和耀西机制，并加入马力欧兄弟对战小游戏。它适合想在掌机上补 2D 马力欧巅峰作的人。",
   "image": "/img/reviews-webp/super-mario-world-super-mario-advance-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2/",
         "name": "超级马力欧A2 超级马力欧世界评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧A2 超级马力欧世界》（Super Mario World: Super Mario Advance 2）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/02/11/super-mario-world-super-mario-advance-2-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2/#videogame",
         "name": "Super Mario World: Super Mario Advance 2",
         "alternateName": "超级马力欧A2 超级马力欧世界",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-world-super-mario-advance-2/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

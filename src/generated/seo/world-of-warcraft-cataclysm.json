@@ -5,7 +5,7 @@
   "description": "《魔兽世界：大地的裂变》（World of Warcraft: Cataclysm）是 2010 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《魔兽世界：大地的裂变》是 WoW 的第三部资料片，用死亡之翼重做旧世界、加入新种族组合和高等级内容。它适合想补 WoW 旧世界改版、或回看资料片设计的人。",
   "image": "/img/reviews-webp/world-of-warcraft-cataclysm.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm/",
   "platforms": [
     "PC"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm/",
         "name": "魔兽世界：大地的裂变评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《魔兽世界：大地的裂变》（World of Warcraft: Cataclysm）是 2010 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2010/12/23/world-of-warcraft-cataclysm-review",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm/#videogame",
         "name": "World of Warcraft: Cataclysm",
         "alternateName": "魔兽世界：大地的裂变",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

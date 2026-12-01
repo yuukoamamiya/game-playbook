@@ -7,7 +7,7 @@
   "image": "/img/og/the-legend-of-zelda-breath-of-the-wild.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild/",
   "platforms": [
     "Nintendo Switch",
     "Nintendo Switch 2"
@@ -78,8 +78,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild/",
         "name": "塞尔达传说：旷野之息评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《塞尔达传说：旷野之息》（The Legend of Zelda: Breath of the Wild）是 2017 年 Nintendo Switch / Nintendo Switch 2 平台的游戏，Metacritic 97 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -94,7 +94,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2017/03/02/the-legend-of-zelda-breath-of-the-wild-review",
@@ -108,10 +108,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild/#videogame",
         "name": "The Legend of Zelda: Breath of the Wild",
         "alternateName": "塞尔达传说：旷野之息",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-breath-of-the-wild/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch",

@@ -5,7 +5,7 @@
   "description": "《银河战士 生存恐惧》（Metroid Dread）是 2021 年 Nintendo Switch 平台的游戏，Metacritic 88 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《银河战士 生存恐惧》是系列久违的 2D 新作，用 E.M.M.I. 的追猎、紧张潜行和流畅动作把萨姆斯送回狭窄的星球基地。它适合想补现代 2D 银河战士、又喜欢高压追逐的人。",
   "image": "/img/reviews-webp/metroid-dread.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread/",
   "platforms": [
     "Nintendo Switch"
   ],
@@ -43,8 +43,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread/",
         "name": "银河战士 生存恐惧（Metroid Dread）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《银河战士 生存恐惧》（Metroid Dread）是 2021 年 Nintendo Switch 平台的游戏，Metacritic 88 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -59,7 +59,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/metroid-dread-review-nintendo-switch",
@@ -69,10 +69,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread/#videogame",
         "name": "Metroid Dread",
         "alternateName": "银河战士 生存恐惧",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Nintendo Switch"

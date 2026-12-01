@@ -63,7 +63,7 @@ const GameCard = React.memo(function GameCard({game}: {game: MergedGame}) {
       <div className={styles.gameInfo}>
         <h3>
           {game.hasTranslation ? (
-            <Link to={`/docs/games/${game.slug}`}>{game.title}</Link>
+            <Link to={`/docs/games/${game.slug}/`}>{game.title}</Link>
           ) : game.title}
         </h3>
         <p>
@@ -140,7 +140,7 @@ export default function Home(): React.ReactNode {
           itemListElement: topGames.map((game, index) => ({
             '@type': 'ListItem',
             position: index + 1,
-            url: `${siteUrl}/docs/games/${game.slug}`,
+            url: `${siteUrl}/docs/games/${game.slug}/`,
             name: game.title,
           })),
         },

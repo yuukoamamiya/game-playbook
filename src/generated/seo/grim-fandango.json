@@ -7,7 +7,7 @@
   "image": "/img/og/grim-fandango.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango/",
   "platforms": [
     "PC"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango/",
         "name": "冥界狂想曲（Grim Fandango）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《冥界狂想曲》（Grim Fandango）是 1998 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2015/01/27/grim-fandango-remastered-review",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango/#videogame",
         "name": "Grim Fandango",
         "alternateName": "冥界狂想曲",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

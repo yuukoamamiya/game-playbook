@@ -5,7 +5,7 @@
   "description": "《地球冒险3》（Mother 3）是 2006 年 Game Boy Advance 平台的游戏。本站收录 Eurogamer、RPGFan 的中文评测与专题译文。",
   "intro": "《地球冒险3》是糸井重里的 GBA RPG，用章节式叙事、音乐战斗和苦涩的成长故事讲一个家庭与岛屿的变故。它常被视为系列最成熟的一作，适合想补这部长期未在西方正式发行的经典的人。",
   "image": "/img/reviews-webp/mother-3.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3/",
   "platforms": [
     "Game Boy Advance"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3/",
         "name": "地球冒险3（Mother 3）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《地球冒险3》（Mother 3）是 2006 年 Game Boy Advance 平台的游戏。本站收录 Eurogamer、RPGFan 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3/#videogame"
         },
         "citation": [
           "https://www.eurogamer.net/mother-3-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3/#videogame",
         "name": "Mother 3",
         "alternateName": "地球冒险3",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "Game Boy Advance"

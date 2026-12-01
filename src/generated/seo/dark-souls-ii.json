@@ -5,7 +5,7 @@
   "description": "《黑暗之魂2》（Dark Souls II）是 2014 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《黑暗之魂2》是 FromSoftware 的魂系续作，把舞台搬到多兰古雷格，强调流程长度、构筑多样性和 PvP。它常被视为系列里最“量大管饱”的一作，适合已经玩过初代的人。",
   "image": "/img/reviews-webp/dark-souls-ii.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii/",
   "platforms": [
     "PC"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii/",
         "name": "黑暗之魂2（Dark Souls II）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《黑暗之魂2》（Dark Souls II）是 2014 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2014/03/11/dark-souls-2-review",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii/#videogame",
         "name": "Dark Souls II",
         "alternateName": "黑暗之魂2",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

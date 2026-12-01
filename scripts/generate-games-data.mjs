@@ -239,7 +239,7 @@ for (const game of pages) {
   // mergeGames() keeps the first record's versionTitle, and games.json is
   // sorted by score, so this is the highest-scoring version's English title.
   const titleEn = game.versionTitle || game.title;
-  const url = `${siteUrl}/docs/games/${game.slug}`;
+  const url = `${siteUrl}/docs/games/${game.slug}/`;
   const title = buildTitle({...game, titleEn});
   const description = buildDescription({...game, titleEn});
 

@@ -7,7 +7,7 @@
   "image": "/img/og/metroid-prime.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime/",
   "platforms": [
     "GameCube",
     "Nintendo Switch"
@@ -46,8 +46,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime/",
         "name": "银河战士 Prime（Metroid Prime）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《银河战士 Prime》（Metroid Prime）是 2002 年 GameCube / Nintendo Switch 平台的游戏，Metacritic 97 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -62,7 +62,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/11/11/metroid-prime",
@@ -72,10 +72,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime/#videogame",
         "name": "Metroid Prime",
         "alternateName": "银河战士 Prime",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube",

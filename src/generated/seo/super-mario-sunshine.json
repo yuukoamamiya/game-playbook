@@ -5,7 +5,7 @@
   "description": "《超级马力欧 阳光》（Super Mario Sunshine）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《超级马力欧 阳光》是 GameCube 上的 3D 马力欧，用喷水背包 FLUDD 和德尔菲诺岛把清洁、平台跳跃和度假氛围混在一起。它常被视为系列里最有个性也最有争议的一作，适合想看不走寻常路的马力欧设计。",
   "image": "/img/reviews-webp/super-mario-sunshine.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine/",
   "platforms": [
     "GameCube"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine/",
         "name": "超级马力欧 阳光（Super Mario Sunshine）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《超级马力欧 阳光》（Super Mario Sunshine）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2002/08/22/super-mario-sunshine",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine/#videogame",
         "name": "Super Mario Sunshine",
         "alternateName": "超级马力欧 阳光",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "GameCube"

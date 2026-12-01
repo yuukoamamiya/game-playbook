@@ -5,7 +5,7 @@
   "description": "《街头霸王6》（Street Fighter 6）是 2023 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《街头霸王6》是 Capcom 的格斗游戏，用 Drive 系统、现代操作模式和内容丰富的 World Tour 与 Battle Hub 降低入门门槛。它适合想认真练格斗、又想有单机内容可玩的人。",
   "image": "/img/reviews-webp/street-fighter-6.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6/",
   "platforms": [
     "PC"
   ],
@@ -51,8 +51,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6/",
         "name": "街头霸王6（Street Fighter 6）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《街头霸王6》（Street Fighter 6）是 2023 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -67,7 +67,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/street-fighter-6-review",
@@ -78,10 +78,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6/#videogame",
         "name": "Street Fighter 6",
         "alternateName": "街头霸王6",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

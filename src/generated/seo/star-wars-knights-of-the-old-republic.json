@@ -7,7 +7,7 @@
   "image": "/img/og/star-wars-knights-of-the-old-republic.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic/",
   "platforms": [
     "PC"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic/",
         "name": "星球大战：旧共和国武士评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《星球大战：旧共和国武士》（Star Wars: Knights of the Old Republic）是 2003 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2003/11/22/star-wars-knights-of-the-old-republic-review",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic/#videogame",
         "name": "Star Wars: Knights of the Old Republic",
         "alternateName": "星球大战：旧共和国武士",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/star-wars-knights-of-the-old-republic/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

@@ -7,7 +7,7 @@
   "image": "/img/og/baldurs-gate-ii-shadows-of-amn.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn/",
   "platforms": [
     "PC"
   ],
@@ -37,8 +37,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn/",
         "name": "博德之门2：安姆的阴影评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《博德之门2：安姆的阴影》（Baldur's Gate II: Shadows of Amn）是 2000 年 PC 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -53,7 +53,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/2000/10/10/baldurs-gate-ii-shadows-of-amn",
@@ -62,10 +62,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn/#videogame",
         "name": "Baldur's Gate II: Shadows of Amn",
         "alternateName": "博德之门2：安姆的阴影",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"

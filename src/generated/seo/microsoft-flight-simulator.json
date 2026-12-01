@@ -5,7 +5,7 @@
   "description": "《微软飞行模拟》（Microsoft Flight Simulator）是 2020 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《微软飞行模拟》是 Asobo 的飞行模拟，用真实地图数据、天气和飞机系统把全球天空做成可飞行的沙盒。它适合想认真学飞行、或只想看风景的人。",
   "image": "/img/reviews-webp/microsoft-flight-simulator.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator/",
   "platforms": [
     "PC"
   ],
@@ -35,8 +35,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator#webpage",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator/#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator/",
         "name": "微软飞行模拟（Microsoft Flight Simulator）评测与 Metacritic 评分 | Playbook 游戏档案",
         "description": "《微软飞行模拟》（Microsoft Flight Simulator）是 2020 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
@@ -51,7 +51,7 @@
           "url": "https://game-playbook.amamiyayuuko.com/"
         },
         "mainEntity": {
-          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator#videogame"
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator/#videogame"
         },
         "citation": [
           "https://www.ign.com/articles/microsoft-flight-simulator-review",
@@ -60,10 +60,10 @@
       },
       {
         "@type": "VideoGame",
-        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator#videogame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator/#videogame",
         "name": "Microsoft Flight Simulator",
         "alternateName": "微软飞行模拟",
-        "url": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/microsoft-flight-simulator/",
         "inLanguage": "zh-Hans",
         "gamePlatform": [
           "PC"
