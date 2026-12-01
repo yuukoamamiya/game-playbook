@@ -1,0 +1,78 @@
+{
+  "slug": "soulcalibur-ii",
+  "title": "灵魂能力II（SoulCalibur II）评测与 Metacritic 评分",
+  "titleEn": "SoulCalibur II",
+  "description": "《灵魂能力II》（SoulCalibur II）是 2003 年 GameCube 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "《灵魂能力II》是 Namco 2003 年推出的 3D 格斗游戏，以武器对决、自由移动和各平台独占客串角色著称。它在硬核格斗和易上手之间平衡得很好，是 GameCube 时代最常被提起的格斗游戏之一。",
+  "image": "/img/reviews-webp/soulcalibur-ii.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/soulcalibur-ii",
+  "platforms": [
+    "GameCube"
+  ],
+  "releaseYear": 2003,
+  "score": 93,
+  "metacriticUrl": "https://www.metacritic.com/game/soulcalibur-ii/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.2,
+      "url": "https://www.ign.com/articles/soul-calibur-ii"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8.5,
+      "url": "https://www.gamespot.com/reviews/soul-calibur-ii-review/1900-6073260/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/soulcalibur-ii#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/soulcalibur-ii",
+        "name": "灵魂能力II（SoulCalibur II）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《灵魂能力II》（SoulCalibur II）是 2003 年 GameCube 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/soulcalibur-ii#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/soul-calibur-ii",
+          "https://www.gamespot.com/reviews/soul-calibur-ii-review/1900-6073260/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/soulcalibur-ii#videogame",
+        "name": "SoulCalibur II",
+        "alternateName": "灵魂能力II",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/soulcalibur-ii",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "GameCube"
+        ],
+        "datePublished": "2003",
+        "sameAs": [
+          "https://www.metacritic.com/game/soulcalibur-ii/"
+        ]
+      }
+    ]
+  }
+}

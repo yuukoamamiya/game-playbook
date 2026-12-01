@@ -1,0 +1,78 @@
+{
+  "slug": "super-mario-galaxy-2",
+  "title": "超级马力欧 银河2（Super Mario Galaxy 2）评测与 Metacritic 评分",
+  "titleEn": "Super Mario Galaxy 2",
+  "description": "《超级马力欧 银河2》（Super Mario Galaxy 2）是 2010 年 Wii 平台的游戏，Metacritic 98 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
+  "intro": "《超级马力欧 银河2》是任天堂 2010 年在 Wii 上推出的 3D 平台跳跃续作，沿用前作的星球重力玩法，并把关卡密度和创意再往上推了一档。它常被当作“续作全面超越前作”的范例，适合想补课 3D 马力欧设计演进的人。",
+  "image": "/img/reviews-webp/super-mario-galaxy-2.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2",
+  "platforms": [
+    "Wii"
+  ],
+  "releaseYear": 2010,
+  "score": 98,
+  "metacriticUrl": "https://www.metacritic.com/game/super-mario-galaxy-2/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2010/05/21/super-mario-galaxy-2-review"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/super-mario-galaxy-2-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2",
+        "name": "超级马力欧 银河2（Super Mario Galaxy 2）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《超级马力欧 银河2》（Super Mario Galaxy 2）是 2010 年 Wii 平台的游戏，Metacritic 98 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2010/05/21/super-mario-galaxy-2-review",
+          "https://www.eurogamer.net/super-mario-galaxy-2-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2#videogame",
+        "name": "Super Mario Galaxy 2",
+        "alternateName": "超级马力欧 银河2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Wii"
+        ],
+        "datePublished": "2010",
+        "sameAs": [
+          "https://www.metacritic.com/game/super-mario-galaxy-2/"
+        ]
+      }
+    ]
+  }
+}

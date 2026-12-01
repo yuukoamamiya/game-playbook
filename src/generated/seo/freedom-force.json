@@ -1,0 +1,78 @@
+{
+  "slug": "freedom-force",
+  "title": "自由力量（Freedom Force）评测与 Metacritic 评分",
+  "titleEn": "Freedom Force",
+  "description": "《自由力量》（Freedom Force）是 2002 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/freedom-force.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2002,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/freedom-force/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2002/05/28/freedom-force-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/freedom-force-review/1900-2859351/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force",
+        "name": "自由力量（Freedom Force）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《自由力量》（Freedom Force）是 2002 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2002/05/28/freedom-force-review",
+          "https://www.gamespot.com/reviews/freedom-force-review/1900-2859351/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force#videogame",
+        "name": "Freedom Force",
+        "alternateName": "自由力量",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/freedom-force",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2002",
+        "sameAs": [
+          "https://www.metacritic.com/game/freedom-force/"
+        ]
+      }
+    ]
+  }
+}

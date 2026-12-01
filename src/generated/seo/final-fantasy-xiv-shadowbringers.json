@@ -1,0 +1,78 @@
+{
+  "slug": "final-fantasy-xiv-shadowbringers",
+  "title": "最终幻想14：暗影之逆焰评测与 Metacritic 评分",
+  "titleEn": "Final Fantasy XIV: Shadowbringers",
+  "description": "《最终幻想14：暗影之逆焰》（Final Fantasy XIV: Shadowbringers）是 2019 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/final-fantasy-xiv-shadowbringers.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-shadowbringers",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2019,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/final-fantasy-xiv-shadowbringers/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.5,
+      "url": "https://www.ign.com/articles/2019/07/12/ffxiv-shadowbringers-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/final-fantasy-xiv-shadowbringers-review-dancer-in/1900-6417212/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-shadowbringers#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-shadowbringers",
+        "name": "最终幻想14：暗影之逆焰评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《最终幻想14：暗影之逆焰》（Final Fantasy XIV: Shadowbringers）是 2019 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-shadowbringers#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2019/07/12/ffxiv-shadowbringers-review",
+          "https://www.gamespot.com/reviews/final-fantasy-xiv-shadowbringers-review-dancer-in/1900-6417212/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-shadowbringers#videogame",
+        "name": "Final Fantasy XIV: Shadowbringers",
+        "alternateName": "最终幻想14：暗影之逆焰",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-shadowbringers",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2019",
+        "sameAs": [
+          "https://www.metacritic.com/game/final-fantasy-xiv-shadowbringers/"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "god-of-war",
+  "title": "战神（God of War）评测与 Metacritic 评分",
+  "titleEn": "God of War",
+  "description": "《战神》（God of War）是 2022 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/god-of-war.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2022,
+  "score": 93,
+  "metacriticUrl": "https://www.metacritic.com/game/god-of-war/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.ign.com/articles/2018/04/12/god-of-war-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/god-of-war-review-out-with-the-old-in-with-the-new/1900-6416893/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://www.eurogamer.net/god-of-war-review-astonishing-technological-craft-in-the-service-of-simple-pleasures"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/god-of-war-pc-review"
+    },
+    {
+      "site": "unwinnable",
+      "label": "Unwinnable",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://unwinnable.com/2018/05/02/the-meaninglessness-of-maturity-in-god-of-war/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war",
+        "name": "战神（God of War）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《战神》（God of War）是 2022 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2018/04/12/god-of-war-review",
+          "https://www.gamespot.com/reviews/god-of-war-review-out-with-the-old-in-with-the-new/1900-6416893/",
+          "https://www.eurogamer.net/god-of-war-review-astonishing-technological-craft-in-the-service-of-simple-pleasures",
+          "https://www.rockpapershotgun.com/god-of-war-pc-review",
+          "https://unwinnable.com/2018/05/02/the-meaninglessness-of-maturity-in-god-of-war/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war#videogame",
+        "name": "God of War",
+        "alternateName": "战神",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2022",
+        "sameAs": [
+          "https://www.metacritic.com/game/god-of-war/"
+        ]
+      }
+    ]
+  }
+}

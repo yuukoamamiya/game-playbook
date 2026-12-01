@@ -131,7 +131,10 @@ export default function Home(): React.ReactNode {
   }), [media, platformGames, sortOrder]);
 
   return (
-    <Layout title="游戏橱窗" description="个人游戏评测档案">
+    <Layout
+      title="游戏橱窗"
+      description={`收录 ${catalogGames.length} 款 Metacritic 高分游戏的中文评测档案，可按平台、媒体筛选并查看评分与译文。`}
+    >
       <main className={styles.shelf}>
         <header className={styles.header}>
           <div className={styles.kicker}>GAME PLAYBOOK</div>

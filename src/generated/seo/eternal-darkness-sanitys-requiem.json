@@ -1,0 +1,78 @@
+{
+  "slug": "eternal-darkness-sanitys-requiem",
+  "title": "永恒黑暗：理智的安魂曲评测与 Metacritic 评分",
+  "titleEn": "Eternal Darkness: Sanity's Requiem",
+  "description": "《永恒黑暗：理智的安魂曲》（Eternal Darkness: Sanity's Requiem）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/eternal-darkness-sanitys-requiem.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem",
+  "platforms": [
+    "GameCube"
+  ],
+  "releaseYear": 2002,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/eternal-darkness-sanitys-requiem/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.6,
+      "url": "https://www.ign.com/articles/2002/06/21/eternal-darkness-sanitys-requiem"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.4,
+      "url": "https://www.gamespot.com/reviews/eternal-darkness-sanitys-requiem-review/1900-2872284/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem",
+        "name": "永恒黑暗：理智的安魂曲评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《永恒黑暗：理智的安魂曲》（Eternal Darkness: Sanity's Requiem）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2002/06/21/eternal-darkness-sanitys-requiem",
+          "https://www.gamespot.com/reviews/eternal-darkness-sanitys-requiem-review/1900-2872284/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem#videogame",
+        "name": "Eternal Darkness: Sanity's Requiem",
+        "alternateName": "永恒黑暗：理智的安魂曲",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "GameCube"
+        ],
+        "datePublished": "2002",
+        "sameAs": [
+          "https://www.metacritic.com/game/eternal-darkness-sanitys-requiem/"
+        ]
+      }
+    ]
+  }
+}

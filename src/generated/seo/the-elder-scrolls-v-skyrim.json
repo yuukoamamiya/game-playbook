@@ -1,0 +1,87 @@
+{
+  "slug": "the-elder-scrolls-v-skyrim",
+  "title": "上古卷轴5：天际（The Elder Scrolls V: Skyrim）评测与 Metacritic 评分",
+  "titleEn": "The Elder Scrolls V: Skyrim",
+  "description": "《上古卷轴5：天际》（The Elder Scrolls V: Skyrim）是 2011 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
+  "intro": "《上古卷轴5：天际》是 Bethesda 2011 年推出的开放世界 RPG，以自由度、龙吼、派系线和几乎无穷的 mod 生态著称。它把“想去哪就去哪”的沙盒体验做成了大众现象，是理解现代开放世界的重要参照。",
+  "image": "/img/reviews-webp/the-elder-scrolls-v-skyrim.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2011,
+  "score": 94,
+  "metacriticUrl": "https://www.metacritic.com/game/the-elder-scrolls-v-skyrim/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.5,
+      "url": "https://www.ign.com/articles/2011/11/10/the-elder-scrolls-v-skyrim-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/the-elder-scrolls-v-skyrim-review/1900-6344618/"
+    },
+    {
+      "site": "gamestudies",
+      "label": "Game Studies",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://gamestudies.org/2003/articles/bjorkelo"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim",
+        "name": "上古卷轴5：天际（The Elder Scrolls V: Skyrim）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《上古卷轴5：天际》（The Elder Scrolls V: Skyrim）是 2011 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2011/11/10/the-elder-scrolls-v-skyrim-review",
+          "https://www.gamespot.com/reviews/the-elder-scrolls-v-skyrim-review/1900-6344618/",
+          "https://gamestudies.org/2003/articles/bjorkelo"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim#videogame",
+        "name": "The Elder Scrolls V: Skyrim",
+        "alternateName": "上古卷轴5：天际",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-v-skyrim",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2011",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-elder-scrolls-v-skyrim/"
+        ]
+      }
+    ]
+  }
+}

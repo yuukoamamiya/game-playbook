@@ -1,0 +1,105 @@
+{
+  "slug": "elden-ring-shadow-of-the-erdtree",
+  "title": "艾尔登法环：黄金树幽影评测与 Metacritic 评分",
+  "titleEn": "Elden Ring: Shadow of the Erdtree",
+  "description": "《艾尔登法环：黄金树幽影》（Elden Ring: Shadow of the Erdtree）是 2024 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/elden-ring-shadow-of-the-erdtree.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring-shadow-of-the-erdtree",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2024,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/elden-ring-shadow-of-the-erdtree/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.ign.com/articles/elden-ring-shadow-of-the-erdtree-dlc-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.gamespot.com/reviews/elden-ring-shadow-of-the-erdtree-dlc-review-kill-them-with-kindness/1900-6418243/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 3,
+      "url": "https://www.eurogamer.net/elden-ring-shadow-of-the-erdtree-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/elden-ring-shadow-of-the-erdtree-review"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.rpgsite.net/review/15971-elden-ring-shadow-of-the-erdtree-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring-shadow-of-the-erdtree#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring-shadow-of-the-erdtree",
+        "name": "艾尔登法环：黄金树幽影评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《艾尔登法环：黄金树幽影》（Elden Ring: Shadow of the Erdtree）是 2024 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring-shadow-of-the-erdtree#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/elden-ring-shadow-of-the-erdtree-dlc-review",
+          "https://www.gamespot.com/reviews/elden-ring-shadow-of-the-erdtree-dlc-review-kill-them-with-kindness/1900-6418243/",
+          "https://www.eurogamer.net/elden-ring-shadow-of-the-erdtree-review",
+          "https://www.rockpapershotgun.com/elden-ring-shadow-of-the-erdtree-review",
+          "https://www.rpgsite.net/review/15971-elden-ring-shadow-of-the-erdtree-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring-shadow-of-the-erdtree#videogame",
+        "name": "Elden Ring: Shadow of the Erdtree",
+        "alternateName": "艾尔登法环：黄金树幽影",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring-shadow-of-the-erdtree",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2024",
+        "sameAs": [
+          "https://www.metacritic.com/game/elden-ring-shadow-of-the-erdtree/"
+        ]
+      }
+    ]
+  }
+}

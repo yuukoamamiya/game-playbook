@@ -1,0 +1,78 @@
+{
+  "slug": "rome-total-war",
+  "title": "罗马：全面战争（Rome: Total War）评测与 Metacritic 评分",
+  "titleEn": "Rome: Total War",
+  "description": "《罗马：全面战争》（Rome: Total War）是 2004 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/rome-total-war.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/rome-total-war",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2004,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/rome-total-war/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "feature",
+      "language": "en",
+      "score": 7,
+      "url": "https://www.ign.com/articles/total-war-rome-remastered-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.1,
+      "url": "https://www.gamespot.com/reviews/rome-total-war-review/1900-6108207/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rome-total-war#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/rome-total-war",
+        "name": "罗马：全面战争（Rome: Total War）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《罗马：全面战争》（Rome: Total War）是 2004 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rome-total-war#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/total-war-rome-remastered-review",
+          "https://www.gamespot.com/reviews/rome-total-war-review/1900-6108207/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rome-total-war#videogame",
+        "name": "Rome: Total War",
+        "alternateName": "罗马：全面战争",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/rome-total-war",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2004",
+        "sameAs": [
+          "https://www.metacritic.com/game/rome-total-war/"
+        ]
+      }
+    ]
+  }
+}

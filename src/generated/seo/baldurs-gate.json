@@ -1,0 +1,69 @@
+{
+  "slug": "baldurs-gate",
+  "title": "博德之门（Baldur's Gate）评测与 Metacritic 评分",
+  "titleEn": "Baldur's Gate",
+  "description": "《博德之门》（Baldur's Gate）是 1998 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/baldurs-gate.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 1998,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/baldurs-gate/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.2,
+      "url": "https://www.gamespot.com/reviews/baldurs-gate-review/1900-2538129/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate",
+        "name": "博德之门（Baldur's Gate）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《博德之门》（Baldur's Gate）是 1998 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/baldurs-gate-review/1900-2538129/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate#videogame",
+        "name": "Baldur's Gate",
+        "alternateName": "博德之门",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "1998",
+        "sameAs": [
+          "https://www.metacritic.com/game/baldurs-gate/"
+        ]
+      }
+    ]
+  }
+}

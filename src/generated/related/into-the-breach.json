@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "bayonetta",
+    "title": "猎天使魔女",
+    "year": 2017,
+    "score": 90
+  },
+  {
+    "slug": "final-fantasy-xiv-shadowbringers",
+    "title": "最终幻想14：暗影之逆焰",
+    "year": 2019,
+    "score": 90
+  },
+  {
+    "slug": "disco-elysium",
+    "title": "极乐迪斯科",
+    "year": 2019,
+    "score": 91
+  },
+  {
+    "slug": "divinity-original-sin-ii",
+    "title": "神界：原罪2",
+    "year": 2017,
+    "score": 93
+  }
+]

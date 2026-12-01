@@ -1,0 +1,78 @@
+{
+  "slug": "super-smash-bros-for-nintendo-3ds-wii-u",
+  "title": "任天堂明星大乱斗 for Nintendo 3DS / Wii U 评测与 Metacritic 评分",
+  "titleEn": "Super Smash Bros. for Nintendo 3DS / Wii U",
+  "description": "《任天堂明星大乱斗 for Nintendo 3DS / Wii U》（Super Smash Bros. for Nintendo 3DS / Wii U）是 2014 年 Wii U 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/super-smash-bros-for-nintendo-3ds-wii-u.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-for-nintendo-3ds-wii-u",
+  "platforms": [
+    "Wii U"
+  ],
+  "releaseYear": 2014,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/super-smash-bros-for-nintendo-3ds-wii-u/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.8,
+      "url": "https://www.ign.com/articles/2014/11/19/super-smash-bros-for-wii-u-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/super-smash-bros-for-wii-u-review/1900-6415976/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-for-nintendo-3ds-wii-u#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-for-nintendo-3ds-wii-u",
+        "name": "任天堂明星大乱斗 for Nintendo 3DS / Wii U 评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《任天堂明星大乱斗 for Nintendo 3DS / Wii U》（Super Smash Bros. for Nintendo 3DS / Wii U）是 2014 年 Wii U 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-for-nintendo-3ds-wii-u#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2014/11/19/super-smash-bros-for-wii-u-review",
+          "https://www.gamespot.com/reviews/super-smash-bros-for-wii-u-review/1900-6415976/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-for-nintendo-3ds-wii-u#videogame",
+        "name": "Super Smash Bros. for Nintendo 3DS / Wii U",
+        "alternateName": "任天堂明星大乱斗 for Nintendo 3DS / Wii U",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-for-nintendo-3ds-wii-u",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Wii U"
+        ],
+        "datePublished": "2014",
+        "sameAs": [
+          "https://www.metacritic.com/game/super-smash-bros-for-nintendo-3ds-wii-u/"
+        ]
+      }
+    ]
+  }
+}

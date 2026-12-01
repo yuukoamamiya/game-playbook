@@ -1,0 +1,96 @@
+{
+  "slug": "dark-souls-ii",
+  "title": "黑暗之魂2（Dark Souls II）评测与 Metacritic 评分",
+  "titleEn": "Dark Souls II",
+  "description": "《黑暗之魂2》（Dark Souls II）是 2014 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/dark-souls-ii.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2014,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/dark-souls-ii/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/2014/03/11/dark-souls-2-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 5,
+      "url": "https://www.gamespot.com/reviews/dark-souls-2-review-a-newcomer-in-drangleic/1900-6415748/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.eurogamer.net/dark-souls-2-review"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.rpgsite.net/review/3390-dark-souls-ii-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii",
+        "name": "黑暗之魂2（Dark Souls II）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《黑暗之魂2》（Dark Souls II）是 2014 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2014/03/11/dark-souls-2-review",
+          "https://www.gamespot.com/reviews/dark-souls-2-review-a-newcomer-in-drangleic/1900-6415748/",
+          "https://www.eurogamer.net/dark-souls-2-review",
+          "https://www.rpgsite.net/review/3390-dark-souls-ii-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii#videogame",
+        "name": "Dark Souls II",
+        "alternateName": "黑暗之魂2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/dark-souls-ii",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2014",
+        "sameAs": [
+          "https://www.metacritic.com/game/dark-souls-ii/"
+        ]
+      }
+    ]
+  }
+}

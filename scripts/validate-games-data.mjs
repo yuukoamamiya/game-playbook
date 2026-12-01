@@ -1,4 +1,4 @@
-import {access} from 'node:fs/promises';
+import {access, readFile} from 'node:fs/promises';
 import {basename, resolve} from 'node:path';
 
 import {readGames, root} from './data-store.mjs';
@@ -223,6 +223,29 @@ for (const document of documents) {
 for (const slug of expectedDocs) {
   if (!seenDocs.has(slug)) error(`${slug}: missing document in ${docsPath}`);
 }
+
+// Editorial intros live outside the main data file because they are prose, not
+// game facts. Validate their keys so typos cannot silently create orphaned
+// content that never reaches a page.
+try {
+  const intros = JSON.parse(await readFile(resolve(root, 'data/game-intros.json'), 'utf8'));
+  if (!intros || typeof intros !== 'object' || Array.isArray(intros)) {
+    error('data/game-intros.json must contain a JSON object keyed by game slug');
+  } else {
+    for (const [slug, intro] of Object.entries(intros)) {
+      if (!rowsBySlug.has(slug)) error(`game-intros: ${slug} has no game record`);
+      else if (!documentSlugs.has(slug)) error(`game-intros: ${slug} has no document`);
+      if (typeof intro !== 'string' || !intro.trim()) {
+        error(`game-intros: ${slug} must be a non-empty string`);
+      } else if (intro.trim().length > 320) {
+        warning(`game-intros: ${slug} is longer than 320 characters`);
+      }
+    }
+  }
+} catch (cause) {
+  if (cause.code !== 'ENOENT') throw cause;
+}
+
 if (errors.length) {
   console.error(errors.join('\n'));
   if (warnings.length) console.error(`\nWarnings:\n${warnings.join('\n')}`);

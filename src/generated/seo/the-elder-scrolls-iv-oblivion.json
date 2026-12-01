@@ -1,0 +1,123 @@
+{
+  "slug": "the-elder-scrolls-iv-oblivion",
+  "title": "上古卷轴4：湮没评测与 Metacritic 评分",
+  "titleEn": "The Elder Scrolls IV: Oblivion",
+  "description": "《上古卷轴4：湮没》（The Elder Scrolls IV: Oblivion）是 2006 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、RPG Site 等 5 家媒体的中文评测与专题译文。",
+  "intro": "《上古卷轴4：湮没》是 Bethesda 2006 年推出的开放世界 RPG，把赛洛迪尔省、公会线和湮没之门放进第一人称沙盒。它承上启下地连接了《晨风》和《天际》，适合想理解 Bethesda 式开放世界演进的人。",
+  "image": "/img/reviews-webp/the-elder-scrolls-iv-oblivion.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-iv-oblivion",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2006,
+  "score": 94,
+  "metacriticUrl": "https://www.metacritic.com/game/the-elder-scrolls-iv-oblivion/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "feature",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.ign.com/articles/the-elder-scrolls-iv-oblivion-remastered-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.3,
+      "url": "https://www.gamespot.com/reviews/the-elder-scrolls-iv-oblivion-review/1900-6146661/"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.rpgsite.net/review/2773-elder-scrolls-iv-oblivion-review"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4.5,
+      "url": "https://rpgamer.com/review/the-elder-scrolls-iv-oblivion-review/"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://rpgamer.com/review/the-elder-scrolls-iv-oblivion-retroview/"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/have-you-played-the-elder-scrolls-iv-oblivion"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/elder-scrolls-iv-oblivion-is-ten-years-old"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-iv-oblivion#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-iv-oblivion",
+        "name": "上古卷轴4：湮没评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《上古卷轴4：湮没》（The Elder Scrolls IV: Oblivion）是 2006 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、RPG Site 等 5 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-iv-oblivion#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/the-elder-scrolls-iv-oblivion-remastered-review",
+          "https://www.gamespot.com/reviews/the-elder-scrolls-iv-oblivion-review/1900-6146661/",
+          "https://www.rpgsite.net/review/2773-elder-scrolls-iv-oblivion-review",
+          "https://rpgamer.com/review/the-elder-scrolls-iv-oblivion-review/",
+          "https://rpgamer.com/review/the-elder-scrolls-iv-oblivion-retroview/",
+          "https://www.rockpapershotgun.com/have-you-played-the-elder-scrolls-iv-oblivion",
+          "https://www.rockpapershotgun.com/elder-scrolls-iv-oblivion-is-ten-years-old"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-iv-oblivion#videogame",
+        "name": "The Elder Scrolls IV: Oblivion",
+        "alternateName": "上古卷轴4：湮没",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-elder-scrolls-iv-oblivion",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2006",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-elder-scrolls-iv-oblivion/"
+        ]
+      }
+    ]
+  }
+}

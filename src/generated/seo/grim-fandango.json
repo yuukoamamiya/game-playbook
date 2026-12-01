@@ -1,0 +1,78 @@
+{
+  "slug": "grim-fandango",
+  "title": "冥界狂想曲（Grim Fandango）评测与 Metacritic 评分",
+  "titleEn": "Grim Fandango",
+  "description": "《冥界狂想曲》（Grim Fandango）是 1998 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "《冥界狂想曲》是 LucasArts 1998 年推出的图形冒险游戏，以亡灵节为灵感，讲来世旅行中介曼尼·卡拉维拉的故事。它把黑色幽默、墨西哥民俗和解谜结合得极有辨识度，是冒险游戏黄金年代的必补之作。",
+  "image": "/img/reviews-webp/grim-fandango.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 1998,
+  "score": 94,
+  "metacriticUrl": "https://www.metacritic.com/game/grim-fandango/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "feature",
+      "language": "en",
+      "score": 9.3,
+      "url": "https://www.ign.com/articles/2015/01/27/grim-fandango-remastered-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "feature",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.gamespot.com/reviews/grim-fandango-remastered-review/1900-6416008/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango",
+        "name": "冥界狂想曲（Grim Fandango）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《冥界狂想曲》（Grim Fandango）是 1998 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2015/01/27/grim-fandango-remastered-review",
+          "https://www.gamespot.com/reviews/grim-fandango-remastered-review/1900-6416008/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango#videogame",
+        "name": "Grim Fandango",
+        "alternateName": "冥界狂想曲",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/grim-fandango",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "1998",
+        "sameAs": [
+          "https://www.metacritic.com/game/grim-fandango/"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "pushmo",
+    "title": "推拉方块",
+    "year": 2011,
+    "score": 90
+  },
+  {
+    "slug": "super-mario-3d-land",
+    "title": "超级马力欧 3D乐园",
+    "year": 2011,
+    "score": 90
+  },
+  {
+    "slug": "fire-emblem-awakening",
+    "title": "火焰之纹章 觉醒",
+    "year": 2013,
+    "score": 92
+  },
+  {
+    "slug": "the-legend-of-zelda-a-link-between-worlds",
+    "title": "塞尔达传说 众神的三角力量2",
+    "year": 2013,
+    "score": 91
+  }
+]

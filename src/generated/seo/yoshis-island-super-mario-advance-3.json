@@ -1,0 +1,87 @@
+{
+  "slug": "yoshis-island-super-mario-advance-3",
+  "title": "超级马力欧A3 耀西岛评测与 Metacritic 评分",
+  "titleEn": "Yoshi's Island: Super Mario Advance 3",
+  "description": "《超级马力欧A3 耀西岛》（Yoshi's Island: Super Mario Advance 3）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/yoshis-island-super-mario-advance-3.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3",
+  "platforms": [
+    "Game Boy Advance"
+  ],
+  "releaseYear": 2002,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/yoshis-island-super-mario-advance-3/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.2,
+      "url": "https://www.gamespot.com/reviews/yoshis-island-super-mario-advance-3-review/1900-2882007/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.4,
+      "url": "https://www.ign.com/articles/2002/09/24/yoshis-island-super-mario-advance-3"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.eurogamer.net/r-yoshisisland-gba"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3",
+        "name": "超级马力欧A3 耀西岛评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《超级马力欧A3 耀西岛》（Yoshi's Island: Super Mario Advance 3）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/yoshis-island-super-mario-advance-3-review/1900-2882007/",
+          "https://www.ign.com/articles/2002/09/24/yoshis-island-super-mario-advance-3",
+          "https://www.eurogamer.net/r-yoshisisland-gba"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3#videogame",
+        "name": "Yoshi's Island: Super Mario Advance 3",
+        "alternateName": "超级马力欧A3 耀西岛",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Game Boy Advance"
+        ],
+        "datePublished": "2002",
+        "sameAs": [
+          "https://www.metacritic.com/game/yoshis-island-super-mario-advance-3/"
+        ]
+      }
+    ]
+  }
+}

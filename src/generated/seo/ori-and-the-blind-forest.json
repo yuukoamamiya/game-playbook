@@ -1,0 +1,96 @@
+{
+  "slug": "ori-and-the-blind-forest",
+  "title": "奥日与黑暗森林评测与 Metacritic 评分",
+  "titleEn": "Ori and the Blind Forest: Definitive Edition",
+  "description": "《奥日与黑暗森林》（Ori and the Blind Forest: Definitive Edition）是 2019 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/ori-and-the-blind-forest.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-blind-forest",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "releaseYear": 2019,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/ori-and-the-blind-forest-definitive-edition/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 8.5,
+      "url": "https://www.ign.com/articles/2015/03/10/ori-and-the-blind-forest-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/ori-and-the-blind-forest-review/1900-6416053/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://www.eurogamer.net/ori-and-the-blind-forest-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/ori-and-the-blind-forest-definitive-edition-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-blind-forest#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-blind-forest",
+        "name": "奥日与黑暗森林评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《奥日与黑暗森林》（Ori and the Blind Forest: Definitive Edition）是 2019 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-blind-forest#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2015/03/10/ori-and-the-blind-forest-review",
+          "https://www.gamespot.com/reviews/ori-and-the-blind-forest-review/1900-6416053/",
+          "https://www.eurogamer.net/ori-and-the-blind-forest-review",
+          "https://www.rockpapershotgun.com/ori-and-the-blind-forest-definitive-edition-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-blind-forest#videogame",
+        "name": "Ori and the Blind Forest: Definitive Edition",
+        "alternateName": "奥日与黑暗森林",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/ori-and-the-blind-forest",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch"
+        ],
+        "datePublished": "2019",
+        "sameAs": [
+          "https://www.metacritic.com/game/ori-and-the-blind-forest-definitive-edition/"
+        ]
+      }
+    ]
+  }
+}

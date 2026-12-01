@@ -1,0 +1,107 @@
+{
+  "slug": "elden-ring",
+  "title": "艾尔登法环（Elden Ring）评测与 Metacritic 评分",
+  "titleEn": "Elden Ring",
+  "description": "《艾尔登法环》（Elden Ring）是 2022 年 PC / Nintendo Switch 2 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Unwinnable 等 4 家媒体的中文评测与专题译文。",
+  "intro": "《艾尔登法环》是 FromSoftware 2022 年推出的开放世界动作 RPG，把《黑暗之魂》式战斗放进交界地，并请乔治·R·R·马丁参与神话设定。它用高难度、强探索和大量隐藏内容撑起百小时体验，是理解现代魂系设计的关键作品。",
+  "image": "/img/reviews-webp/elden-ring.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring",
+  "platforms": [
+    "PC",
+    "Nintendo Switch 2"
+  ],
+  "releaseYear": 2022,
+  "score": 94,
+  "metacriticUrl": "https://www.metacritic.com/game/elden-ring/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.ign.com/articles/elden-ring-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.gamespot.com/reviews/elden-ring-review-death-of-the-wild/1900-6417832/"
+    },
+    {
+      "site": "unwinnable",
+      "label": "Unwinnable",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://unwinnable.com/2023/03/22/the-environmental-horror-of-elden-ring-161/"
+    },
+    {
+      "site": "gamestudies",
+      "label": "Game Studies",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://gamestudies.org/2501/articles/mateusz_felczak"
+    },
+    {
+      "site": "gamestudies",
+      "label": "Game Studies",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://gamestudies.org/2501/articles/rendle_pasternack"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring",
+        "name": "艾尔登法环（Elden Ring）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《艾尔登法环》（Elden Ring）是 2022 年 PC / Nintendo Switch 2 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Unwinnable 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/elden-ring-review",
+          "https://www.gamespot.com/reviews/elden-ring-review-death-of-the-wild/1900-6417832/",
+          "https://unwinnable.com/2023/03/22/the-environmental-horror-of-elden-ring-161/",
+          "https://gamestudies.org/2501/articles/mateusz_felczak",
+          "https://gamestudies.org/2501/articles/rendle_pasternack"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring#videogame",
+        "name": "Elden Ring",
+        "alternateName": "艾尔登法环",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC",
+          "Nintendo Switch 2"
+        ],
+        "datePublished": "2022",
+        "sameAs": [
+          "https://www.metacritic.com/game/elden-ring/"
+        ]
+      }
+    ]
+  }
+}

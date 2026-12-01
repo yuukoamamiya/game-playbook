@@ -1,0 +1,98 @@
+{
+  "slug": "hollow-knight-silksong",
+  "title": "空洞骑士：丝之歌（Hollow Knight: Silksong）评测与 Metacritic 评分",
+  "titleEn": "Hollow Knight: Silksong",
+  "description": "《空洞骑士：丝之歌》（Hollow Knight: Silksong）是 2025 年 Nintendo Switch 2 / PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/hollow-knight-silksong.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong",
+  "platforms": [
+    "Nintendo Switch 2",
+    "PC"
+  ],
+  "releaseYear": 2025,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/hollow-knight-silksong/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/hollow-knight-silksong-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/hollow-knight-silksong-review-an-unforgettable-climb/1900-6418415/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 5,
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/hollow-knight-silksong-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong",
+        "name": "空洞骑士：丝之歌（Hollow Knight: Silksong）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《空洞骑士：丝之歌》（Hollow Knight: Silksong）是 2025 年 Nintendo Switch 2 / PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/hollow-knight-silksong-review",
+          "https://www.gamespot.com/reviews/hollow-knight-silksong-review-an-unforgettable-climb/1900-6418415/",
+          "https://www.eurogamer.net/hollow-knight-silksong-review",
+          "https://www.rockpapershotgun.com/hollow-knight-silksong-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong#videogame",
+        "name": "Hollow Knight: Silksong",
+        "alternateName": "空洞骑士：丝之歌",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight-silksong",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch 2",
+          "PC"
+        ],
+        "datePublished": "2025",
+        "sameAs": [
+          "https://www.metacritic.com/game/hollow-knight-silksong/"
+        ]
+      }
+    ]
+  }
+}

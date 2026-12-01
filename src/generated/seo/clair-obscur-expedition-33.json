@@ -1,0 +1,105 @@
+{
+  "slug": "clair-obscur-expedition-33",
+  "title": "光与影：33号远征队（Clair Obscur: Expedition 33）评测与 Metacritic 评分",
+  "titleEn": "Clair Obscur: Expedition 33",
+  "description": "《光与影：33号远征队》（Clair Obscur: Expedition 33）是 2025 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/clair-obscur-expedition-33.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2025,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/clair-obscur-expedition-33/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/clair-obscur-expedition-33-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/clair-obscur-expedition-33-review-light-and-shadow/1900-6418358/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://www.eurogamer.net/clair-obscur-expedition-33-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/clair-obscur-expedition-33-review"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.rpgsite.net/review/17273-clair-obscur-expedition-33-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33",
+        "name": "光与影：33号远征队（Clair Obscur: Expedition 33）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《光与影：33号远征队》（Clair Obscur: Expedition 33）是 2025 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/clair-obscur-expedition-33-review",
+          "https://www.gamespot.com/reviews/clair-obscur-expedition-33-review-light-and-shadow/1900-6418358/",
+          "https://www.eurogamer.net/clair-obscur-expedition-33-review",
+          "https://www.rockpapershotgun.com/clair-obscur-expedition-33-review",
+          "https://www.rpgsite.net/review/17273-clair-obscur-expedition-33-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33#videogame",
+        "name": "Clair Obscur: Expedition 33",
+        "alternateName": "光与影：33号远征队",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/clair-obscur-expedition-33",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2025",
+        "sameAs": [
+          "https://www.metacritic.com/game/clair-obscur-expedition-33/"
+        ]
+      }
+    ]
+  }
+}

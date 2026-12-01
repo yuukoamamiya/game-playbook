@@ -1,0 +1,123 @@
+{
+  "slug": "disco-elysium",
+  "title": "极乐迪斯科（Disco Elysium）评测与 Metacritic 评分",
+  "titleEn": "Disco Elysium",
+  "description": "《极乐迪斯科》（Disco Elysium）是 2019 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 7 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/disco-elysium.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2019,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/disco-elysium/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.6,
+      "url": "https://www.ign.com/articles/2019/10/16/disco-elysium-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.gamespot.com/reviews/disco-elysium-the-final-cut-review-pure-dynamite/1900-6417354/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 3,
+      "url": "https://www.eurogamer.net/disco-elysium-review-large-scale-whodunit-with-a-lack-of-focus"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/disco-elysium-review"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.rpgsite.net/review/10993-disco-elysium-the-final-cut-review"
+    },
+    {
+      "site": "unwinnable",
+      "label": "Unwinnable",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://unwinnable.com/2022/04/14/in-disco-elysium-cops-arent-community/"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4.5,
+      "url": "https://rpgamer.com/review/disco-elysium-review/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium",
+        "name": "极乐迪斯科（Disco Elysium）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《极乐迪斯科》（Disco Elysium）是 2019 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 7 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2019/10/16/disco-elysium-review",
+          "https://www.gamespot.com/reviews/disco-elysium-the-final-cut-review-pure-dynamite/1900-6417354/",
+          "https://www.eurogamer.net/disco-elysium-review-large-scale-whodunit-with-a-lack-of-focus",
+          "https://www.rockpapershotgun.com/disco-elysium-review",
+          "https://www.rpgsite.net/review/10993-disco-elysium-the-final-cut-review",
+          "https://unwinnable.com/2022/04/14/in-disco-elysium-cops-arent-community/",
+          "https://rpgamer.com/review/disco-elysium-review/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium#videogame",
+        "name": "Disco Elysium",
+        "alternateName": "极乐迪斯科",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/disco-elysium",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2019",
+        "sameAs": [
+          "https://www.metacritic.com/game/disco-elysium/"
+        ]
+      }
+    ]
+  }
+}

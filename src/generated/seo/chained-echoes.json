@@ -1,0 +1,78 @@
+{
+  "slug": "chained-echoes",
+  "title": "锁链回声（Chained Echoes）评测与 Metacritic 评分",
+  "titleEn": "Chained Echoes",
+  "description": "《锁链回声》（Chained Echoes）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 RPG Site、RPGamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/chained-echoes.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/chained-echoes",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "releaseYear": 2022,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/chained-echoes/",
+  "sources": [
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.rpgsite.net/review/14174-chained-echoes-review"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4.5,
+      "url": "https://rpgamer.com/review/chained-echoes-review/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chained-echoes#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chained-echoes",
+        "name": "锁链回声（Chained Echoes）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《锁链回声》（Chained Echoes）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 RPG Site、RPGamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chained-echoes#videogame"
+        },
+        "citation": [
+          "https://www.rpgsite.net/review/14174-chained-echoes-review",
+          "https://rpgamer.com/review/chained-echoes-review/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chained-echoes#videogame",
+        "name": "Chained Echoes",
+        "alternateName": "锁链回声",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chained-echoes",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch"
+        ],
+        "datePublished": "2022",
+        "sameAs": [
+          "https://www.metacritic.com/game/chained-echoes/"
+        ]
+      }
+    ]
+  }
+}

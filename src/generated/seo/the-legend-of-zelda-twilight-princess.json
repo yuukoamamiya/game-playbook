@@ -1,0 +1,107 @@
+{
+  "slug": "the-legend-of-zelda-twilight-princess",
+  "title": "塞尔达传说 黄昏公主评测与 Metacritic 评分",
+  "titleEn": "The Legend of Zelda: Twilight Princess",
+  "description": "《塞尔达传说 黄昏公主》（The Legend of Zelda: Twilight Princess）是 2006 年 GameCube / Wii 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "《塞尔达传说 黄昏公主》是 2006 年 GameCube / Wii 上的写实风格塞尔达，以更黑暗的世界观、狼形态和林克与米多娜的关系著称。它被视为《时之笛》公式的一次集大成，适合偏好传统迷宫结构的玩家。",
+  "image": "/img/reviews-webp/the-legend-of-zelda-twilight-princess.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-twilight-princess",
+  "platforms": [
+    "GameCube",
+    "Wii"
+  ],
+  "releaseYear": 2006,
+  "score": 96,
+  "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-twilight-princess/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2006/12/15/the-legend-of-zelda-twilight-princess-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-twilight-princess-review/1900-6161993/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/the-legend-of-zelda-twilight-princess-hd-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-twilight-princess-hd-review/1900-6416369/"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rpgsite.net/review/4759-the-legend-of-zelda-twilight-princess-hd-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-twilight-princess#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-twilight-princess",
+        "name": "塞尔达传说 黄昏公主评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《塞尔达传说 黄昏公主》（The Legend of Zelda: Twilight Princess）是 2006 年 GameCube / Wii 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-twilight-princess#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2006/12/15/the-legend-of-zelda-twilight-princess-review",
+          "https://www.gamespot.com/reviews/the-legend-of-zelda-twilight-princess-review/1900-6161993/",
+          "https://www.eurogamer.net/the-legend-of-zelda-twilight-princess-hd-review",
+          "https://www.gamespot.com/reviews/the-legend-of-zelda-twilight-princess-hd-review/1900-6416369/",
+          "https://www.rpgsite.net/review/4759-the-legend-of-zelda-twilight-princess-hd-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-twilight-princess#videogame",
+        "name": "The Legend of Zelda: Twilight Princess",
+        "alternateName": "塞尔达传说 黄昏公主",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-twilight-princess",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "GameCube",
+          "Wii"
+        ],
+        "datePublished": "2006",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-legend-of-zelda-twilight-princess/"
+        ]
+      }
+    ]
+  }
+}

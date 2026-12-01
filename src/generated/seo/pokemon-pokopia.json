@@ -1,0 +1,87 @@
+{
+  "slug": "pokemon-pokopia",
+  "title": "宝可梦 Pokopia（Pokémon Pokopia）评测与 Metacritic 评分",
+  "titleEn": "Pokémon Pokopia",
+  "description": "《宝可梦 Pokopia》（Pokémon Pokopia）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 89 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/pokemon-pokopia.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/pokemon-pokopia",
+  "platforms": [
+    "Nintendo Switch 2"
+  ],
+  "releaseYear": 2026,
+  "score": 89,
+  "metacriticUrl": "https://www.metacritic.com/game/pokemon-pokopia/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/pokemon-pokopia-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/pokemon-pokopia-review-the-pokemon-anniversary-gift-i-didnt-know-i-wanted/1900-6418465/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://www.eurogamer.net/pokemon-pokopia-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pokemon-pokopia#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/pokemon-pokopia",
+        "name": "宝可梦 Pokopia（Pokémon Pokopia）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《宝可梦 Pokopia》（Pokémon Pokopia）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 89 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pokemon-pokopia#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/pokemon-pokopia-review",
+          "https://www.gamespot.com/reviews/pokemon-pokopia-review-the-pokemon-anniversary-gift-i-didnt-know-i-wanted/1900-6418465/",
+          "https://www.eurogamer.net/pokemon-pokopia-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/pokemon-pokopia#videogame",
+        "name": "Pokémon Pokopia",
+        "alternateName": "宝可梦 Pokopia",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/pokemon-pokopia",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch 2"
+        ],
+        "datePublished": "2026",
+        "sameAs": [
+          "https://www.metacritic.com/game/pokemon-pokopia/"
+        ]
+      }
+    ]
+  }
+}

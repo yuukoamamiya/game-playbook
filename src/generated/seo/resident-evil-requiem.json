@@ -1,0 +1,107 @@
+{
+  "slug": "resident-evil-requiem",
+  "title": "生化危机：安魂曲（Resident Evil Requiem）评测与 Metacritic 评分",
+  "titleEn": "Resident Evil Requiem",
+  "description": "《生化危机：安魂曲》（Resident Evil Requiem）是 2026 年 PC / Nintendo Switch 2 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/resident-evil-requiem.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem",
+  "platforms": [
+    "PC",
+    "Nintendo Switch 2"
+  ],
+  "releaseYear": 2026,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/resident-evil-requiem/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/resident-evil-requiem-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.gamespot.com/reviews/resident-evil-requiem-review-two-headed-mutant/1900-6418464/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 5,
+      "url": "https://www.eurogamer.net/resident-evil-requiem-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/resident-evil-requiem-review-a-cathartic-cross-breed-of-creeps-and-carnage"
+    },
+    {
+      "site": "unwinnable",
+      "label": "Unwinnable",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://unwinnable.com/2026/06/02/requiem-for-a-nightmare-the-dissonance-of-resident-evil-9/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem",
+        "name": "生化危机：安魂曲（Resident Evil Requiem）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《生化危机：安魂曲》（Resident Evil Requiem）是 2026 年 PC / Nintendo Switch 2 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/resident-evil-requiem-review",
+          "https://www.gamespot.com/reviews/resident-evil-requiem-review-two-headed-mutant/1900-6418464/",
+          "https://www.eurogamer.net/resident-evil-requiem-review",
+          "https://www.rockpapershotgun.com/resident-evil-requiem-review-a-cathartic-cross-breed-of-creeps-and-carnage",
+          "https://unwinnable.com/2026/06/02/requiem-for-a-nightmare-the-dissonance-of-resident-evil-9/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem#videogame",
+        "name": "Resident Evil Requiem",
+        "alternateName": "生化危机：安魂曲",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-requiem",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC",
+          "Nintendo Switch 2"
+        ],
+        "datePublished": "2026",
+        "sameAs": [
+          "https://www.metacritic.com/game/resident-evil-requiem/"
+        ]
+      }
+    ]
+  }
+}

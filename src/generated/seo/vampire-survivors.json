@@ -1,0 +1,78 @@
+{
+  "slug": "vampire-survivors",
+  "title": "吸血鬼幸存者（Vampire Survivors）评测与 Metacritic 评分",
+  "titleEn": "Vampire Survivors",
+  "description": "《吸血鬼幸存者》（Vampire Survivors）是 2022 年 PC 平台的游戏，Metacritic 86 分。本站收录 IGN、Rock Paper Shotgun 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/vampire-survivors.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2022,
+  "score": 86,
+  "metacriticUrl": "https://www.metacritic.com/game/vampire-survivors/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/vampire-survivors-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/vampire-survivors-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors",
+        "name": "吸血鬼幸存者（Vampire Survivors）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《吸血鬼幸存者》（Vampire Survivors）是 2022 年 PC 平台的游戏，Metacritic 86 分。本站收录 IGN、Rock Paper Shotgun 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/vampire-survivors-review",
+          "https://www.rockpapershotgun.com/vampire-survivors-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors#videogame",
+        "name": "Vampire Survivors",
+        "alternateName": "吸血鬼幸存者",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-survivors",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2022",
+        "sameAs": [
+          "https://www.metacritic.com/game/vampire-survivors/"
+        ]
+      }
+    ]
+  }
+}

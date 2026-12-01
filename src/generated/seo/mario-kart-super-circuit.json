@@ -1,0 +1,78 @@
+{
+  "slug": "mario-kart-super-circuit",
+  "title": "马力欧卡丁车 超级赛道（Mario Kart: Super Circuit）评测与 Metacritic 评分",
+  "titleEn": "Mario Kart: Super Circuit",
+  "description": "《马力欧卡丁车 超级赛道》（Mario Kart: Super Circuit）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
+  "intro": "《马力欧卡丁车 超级赛道》是 2001 年 GBA 上的系列第三作，沿用 SNES 初代的表现方式，并把赛道和手感做得更完整。它适合想在掌机上补经典卡丁车、或研究 GBA 硬件限制下如何做竞速游戏的人。",
+  "image": "/img/reviews-webp/mario-kart-super-circuit.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit",
+  "platforms": [
+    "Game Boy Advance"
+  ],
+  "releaseYear": 2001,
+  "score": 93,
+  "metacriticUrl": "https://www.metacritic.com/game/mario-kart-super-circuit/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8.2,
+      "url": "https://www.gamespot.com/reviews/mario-kart-super-circuit-review/1900-2808115/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.5,
+      "url": "https://www.ign.com/articles/2001/08/29/mario-kart-super-circuit"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit",
+        "name": "马力欧卡丁车 超级赛道（Mario Kart: Super Circuit）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《马力欧卡丁车 超级赛道》（Mario Kart: Super Circuit）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/mario-kart-super-circuit-review/1900-2808115/",
+          "https://www.ign.com/articles/2001/08/29/mario-kart-super-circuit"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit#videogame",
+        "name": "Mario Kart: Super Circuit",
+        "alternateName": "马力欧卡丁车 超级赛道",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-super-circuit",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Game Boy Advance"
+        ],
+        "datePublished": "2001",
+        "sameAs": [
+          "https://www.metacritic.com/game/mario-kart-super-circuit/"
+        ]
+      }
+    ]
+  }
+}

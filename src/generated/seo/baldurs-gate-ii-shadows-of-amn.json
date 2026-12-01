@@ -1,0 +1,78 @@
+{
+  "slug": "baldurs-gate-ii-shadows-of-amn",
+  "title": "博德之门2：安姆的阴影评测与 Metacritic 评分",
+  "titleEn": "Baldur's Gate II: Shadows of Amn",
+  "description": "《博德之门2：安姆的阴影》（Baldur's Gate II: Shadows of Amn）是 2000 年 PC 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "《博德之门2：安姆的阴影》是 BioWare 2000 年推出的等距视角 CRPG，被视为《博德之门》体系的高峰。它用庞大的支线、法术攻防和队友互动撑起数百小时的内容，适合想补经典 CRPG 的读者。",
+  "image": "/img/reviews-webp/baldurs-gate-ii-shadows-of-amn.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2000,
+  "score": 95,
+  "metacriticUrl": "https://www.metacritic.com/game/baldurs-gate-ii-shadows-of-amn/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.4,
+      "url": "https://www.ign.com/articles/2000/10/10/baldurs-gate-ii-shadows-of-amn"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.2,
+      "url": "https://www.gamespot.com/reviews/baldurs-gate-ii-shadows-of-amn-review/1900-2635279/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn",
+        "name": "博德之门2：安姆的阴影评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《博德之门2：安姆的阴影》（Baldur's Gate II: Shadows of Amn）是 2000 年 PC 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2000/10/10/baldurs-gate-ii-shadows-of-amn",
+          "https://www.gamespot.com/reviews/baldurs-gate-ii-shadows-of-amn-review/1900-2635279/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn#videogame",
+        "name": "Baldur's Gate II: Shadows of Amn",
+        "alternateName": "博德之门2：安姆的阴影",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-ii-shadows-of-amn",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2000",
+        "sameAs": [
+          "https://www.metacritic.com/game/baldurs-gate-ii-shadows-of-amn/"
+        ]
+      }
+    ]
+  }
+}

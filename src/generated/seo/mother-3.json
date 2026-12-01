@@ -1,0 +1,75 @@
+{
+  "slug": "mother-3",
+  "title": "地球冒险3（Mother 3）评测与 Metacritic 评分",
+  "titleEn": "Mother 3",
+  "description": "《地球冒险3》（Mother 3）是 2006 年 Game Boy Advance 平台的游戏。本站收录 Eurogamer、RPGFan 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/mother-3.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3",
+  "platforms": [
+    "Game Boy Advance"
+  ],
+  "releaseYear": 2006,
+  "score": null,
+  "metacriticUrl": "",
+  "sources": [
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 7,
+      "url": "https://www.eurogamer.net/mother-3-review"
+    },
+    {
+      "site": "rpgfan",
+      "label": "RPGFan",
+      "kind": "review",
+      "language": "en",
+      "score": 9.3,
+      "url": "https://www.rpgfan.com/review/mother-3/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3",
+        "name": "地球冒险3（Mother 3）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《地球冒险3》（Mother 3）是 2006 年 Game Boy Advance 平台的游戏。本站收录 Eurogamer、RPGFan 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3#videogame"
+        },
+        "citation": [
+          "https://www.eurogamer.net/mother-3-review",
+          "https://www.rpgfan.com/review/mother-3/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3#videogame",
+        "name": "Mother 3",
+        "alternateName": "地球冒险3",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-3",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Game Boy Advance"
+        ],
+        "datePublished": "2006"
+      }
+    ]
+  }
+}

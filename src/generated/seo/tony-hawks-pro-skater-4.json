@@ -1,0 +1,78 @@
+{
+  "slug": "tony-hawks-pro-skater-4",
+  "title": "托尼·霍克职业滑板4（Tony Hawk's Pro Skater 4）评测与 Metacritic 评分",
+  "titleEn": "Tony Hawk's Pro Skater 4",
+  "description": "《托尼·霍克职业滑板4》（Tony Hawk's Pro Skater 4）是 2002 年 GameCube 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/tony-hawks-pro-skater-4.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-4",
+  "platforms": [
+    "GameCube"
+  ],
+  "releaseYear": 2002,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/tony-hawks-pro-skater-4/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/2002/10/25/tony-hawks-pro-skater-4-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.2,
+      "url": "https://www.gamespot.com/reviews/tony-hawks-pro-skater-4-review/1900-2895591/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-4#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-4",
+        "name": "托尼·霍克职业滑板4（Tony Hawk's Pro Skater 4）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《托尼·霍克职业滑板4》（Tony Hawk's Pro Skater 4）是 2002 年 GameCube 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-4#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2002/10/25/tony-hawks-pro-skater-4-review",
+          "https://www.gamespot.com/reviews/tony-hawks-pro-skater-4-review/1900-2895591/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-4#videogame",
+        "name": "Tony Hawk's Pro Skater 4",
+        "alternateName": "托尼·霍克职业滑板4",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tony-hawks-pro-skater-4",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "GameCube"
+        ],
+        "datePublished": "2002",
+        "sameAs": [
+          "https://www.metacritic.com/game/tony-hawks-pro-skater-4/"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "bioshock-infinite",
+  "title": "生化奇兵：无限（BioShock Infinite）评测与 Metacritic 评分",
+  "titleEn": "BioShock Infinite",
+  "description": "《生化奇兵：无限》（BioShock Infinite）是 2013 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "《生化奇兵：无限》是 Irrational Games 2013 年推出的第一人称射击游戏，把舞台从海底搬到空中城市哥伦比亚，围绕布克与伊丽莎白的关系展开。它延续了系列把系统、世界观和叙事绑在一起的做法。",
+  "image": "/img/reviews-webp/bioshock-infinite.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2013,
+  "score": 94,
+  "metacriticUrl": "https://www.metacritic.com/game/bioshock-infinite/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.5,
+      "url": "https://www.ign.com/articles/2013/03/22/bioshock-infinite-pc-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/bioshock-infinite-review/1900-6405506/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "feature",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.eurogamer.net/bioshock-infinite-burial-at-sea-episode-two-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/bioshock-infinite-pc-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite",
+        "name": "生化奇兵：无限（BioShock Infinite）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《生化奇兵：无限》（BioShock Infinite）是 2013 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2013/03/22/bioshock-infinite-pc-review",
+          "https://www.gamespot.com/reviews/bioshock-infinite-review/1900-6405506/",
+          "https://www.eurogamer.net/bioshock-infinite-burial-at-sea-episode-two-review",
+          "https://www.rockpapershotgun.com/bioshock-infinite-pc-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite#videogame",
+        "name": "BioShock Infinite",
+        "alternateName": "生化奇兵：无限",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock-infinite",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2013",
+        "sameAs": [
+          "https://www.metacritic.com/game/bioshock-infinite/"
+        ]
+      }
+    ]
+  }
+}

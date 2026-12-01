@@ -1,0 +1,87 @@
+{
+  "slug": "mass-effect-2",
+  "title": "质量效应2（Mass Effect 2）评测与 Metacritic 评分",
+  "titleEn": "Mass Effect 2",
+  "description": "《质量效应2》（Mass Effect 2）是 2010 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
+  "intro": "《质量效应2》是 BioWare 2010 年推出的科幻角色扮演射击游戏，以队友招募、选择后果和“自杀任务”式终局著称。它在系列里常被视为角色塑造和任务结构的高峰，适合想补太空歌剧 RPG 的玩家。",
+  "image": "/img/reviews-webp/mass-effect-2.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2010,
+  "score": 94,
+  "metacriticUrl": "https://www.metacritic.com/game/mass-effect-2/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "feature",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/mass-effect-legendary-edition-review-mass-effect-2-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/mass-effect-2-review/1900-6246931/"
+    },
+    {
+      "site": "gamestudies",
+      "label": "Game Studies",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://gamestudies.org/1803/articles/youngblood"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2",
+        "name": "质量效应2（Mass Effect 2）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《质量效应2》（Mass Effect 2）是 2010 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/mass-effect-legendary-edition-review-mass-effect-2-review",
+          "https://www.gamespot.com/reviews/mass-effect-2-review/1900-6246931/",
+          "https://gamestudies.org/1803/articles/youngblood"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2#videogame",
+        "name": "Mass Effect 2",
+        "alternateName": "质量效应2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mass-effect-2",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2010",
+        "sameAs": [
+          "https://www.metacritic.com/game/mass-effect-2/"
+        ]
+      }
+    ]
+  }
+}

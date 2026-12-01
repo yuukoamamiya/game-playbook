@@ -2,6 +2,8 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import remarkGameVersions from './plugins/remark-game-versions.mjs';
+import remarkRelatedGames from './plugins/remark-related-games.mjs';
+import remarkSeoMeta from './plugins/remark-seo-meta.mjs';
 import remarkSourceLinks from './plugins/remark-source-links.mjs';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
@@ -9,9 +11,17 @@ import remarkSourceLinks from './plugins/remark-source-links.mjs';
 // `docusaurus start` sets NODE_ENV=development and has no Pagefind bundle yet.
 const isProduction = process.env.NODE_ENV === 'production';
 
+// Remark plugins read src/generated/*.json at MDX compile time. Rspack's
+// persistent cache keys on the MDX file content, so a data-only regeneration
+// would otherwise keep the old HTML until node_modules/.cache was cleared.
+// Production builds re-read the generated data instead of risking stale pages.
+if (isProduction) {
+  process.env.DOCUSAURUS_NO_PERSISTENT_CACHE = '1';
+}
+
 const config: Config = {
-  title: 'Playbook',
-  tagline: '个人游戏评测档案',
+  title: 'Playbook 游戏档案',
+  tagline: 'Metacritic 高分游戏的中文评测档案',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -83,7 +93,14 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          beforeDefaultRemarkPlugins: [remarkGameVersions, remarkSourceLinks],
+          beforeDefaultRemarkPlugins: [
+            remarkSeoMeta,
+            remarkGameVersions,
+            remarkSourceLinks,
+            remarkRelatedGames,
+          ],
+          // Show a visible "最后更新于" date, sourced from git like sitemap lastmod.
+          showLastUpdateTime: true,
           // Doc ids are built in sidebars.ts from the game slugs, so keep the
           // id equal to the file path: otherwise "13-sentinels-aegis-rim"
           // would be read as a sidebar position prefix and become
@@ -104,6 +121,9 @@ const config: Config = {
 
   themeConfig: {
     image: 'img/social-card.jpg',
+    metadata: [
+      {property: 'og:site_name', content: 'Playbook 游戏档案'},
+    ],
     colorMode: {
       respectPrefersColorScheme: true,
     },

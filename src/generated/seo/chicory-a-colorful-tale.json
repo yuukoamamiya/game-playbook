@@ -1,0 +1,87 @@
+{
+  "slug": "chicory-a-colorful-tale",
+  "title": "菊苣：多彩的故事（Chicory: A Colorful Tale）评测与 Metacritic 评分",
+  "titleEn": "Chicory: A Colorful Tale",
+  "description": "《菊苣：多彩的故事》（Chicory: A Colorful Tale）是 2021 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/chicory-a-colorful-tale.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/chicory-a-colorful-tale",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2021,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/chicory-a-colorful-tale/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/chicory-colorful-tale-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/chicory-a-colorful-tale-review-masterful-strokes/1900-6417696/"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/chicory-a-colorful-tale-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chicory-a-colorful-tale#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chicory-a-colorful-tale",
+        "name": "菊苣：多彩的故事（Chicory: A Colorful Tale）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《菊苣：多彩的故事》（Chicory: A Colorful Tale）是 2021 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chicory-a-colorful-tale#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/chicory-colorful-tale-review",
+          "https://www.gamespot.com/reviews/chicory-a-colorful-tale-review-masterful-strokes/1900-6417696/",
+          "https://www.rockpapershotgun.com/chicory-a-colorful-tale-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chicory-a-colorful-tale#videogame",
+        "name": "Chicory: A Colorful Tale",
+        "alternateName": "菊苣：多彩的故事",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chicory-a-colorful-tale",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2021",
+        "sameAs": [
+          "https://www.metacritic.com/game/chicory-a-colorful-tale/"
+        ]
+      }
+    ]
+  }
+}

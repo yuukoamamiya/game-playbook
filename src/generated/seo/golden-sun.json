@@ -1,0 +1,87 @@
+{
+  "slug": "golden-sun",
+  "title": "黄金太阳（Golden Sun）评测与 Metacritic 评分",
+  "titleEn": "Golden Sun",
+  "description": "《黄金太阳》（Golden Sun）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/golden-sun.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/golden-sun",
+  "platforms": [
+    "Game Boy Advance"
+  ],
+  "releaseYear": 2001,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/golden-sun/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8.6,
+      "url": "https://www.gamespot.com/reviews/golden-sun-review/1900-2824028/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.7,
+      "url": "https://www.ign.com/articles/2001/11/10/golden-sun"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.eurogamer.net/r-goldensun-gba"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/golden-sun#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/golden-sun",
+        "name": "黄金太阳（Golden Sun）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《黄金太阳》（Golden Sun）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/golden-sun#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/golden-sun-review/1900-2824028/",
+          "https://www.ign.com/articles/2001/11/10/golden-sun",
+          "https://www.eurogamer.net/r-goldensun-gba"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/golden-sun#videogame",
+        "name": "Golden Sun",
+        "alternateName": "黄金太阳",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/golden-sun",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Game Boy Advance"
+        ],
+        "datePublished": "2001",
+        "sameAs": [
+          "https://www.metacritic.com/game/golden-sun/"
+        ]
+      }
+    ]
+  }
+}

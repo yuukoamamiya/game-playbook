@@ -21,17 +21,18 @@ npm run start
 npm run verify
 ```
 
-它会依次检查数据、重新生成前台数据、检查脚本语法、类型和回归测试。要验证完整静态构建再跑 `npm run build`（产物在 `build/`，不提交）。`verify:fast` 与 `verify` 相同（不含构建）；CI 另有 `build:ci`（同步插图 + 构建 + 索引，不重复校验/生成）。
+它会依次检查数据、重新生成前台数据、检查脚本语法、类型和回归测试。要验证完整静态构建再跑 `npm run build`（产物在 `build/`，不提交）。构建还会生成 `build/llms.txt`，并逐页检查 description、og:image、canonical、h1 和 JSON-LD；`verify:fast` 与 `verify` 相同（不含构建）；CI 另有 `build:ci`（同步插图 + 构建 + 索引 + llms.txt + SEO 检查，不重复校验/生成）。
 
 ## 目录里都有什么
 
-- `data/` — 主数据，所有游戏事实都只在这维护（人工确认入口另有 `data/confirmed-links.json`）
+- `data/` — 主数据，所有游戏事实都只在这维护（人工确认入口另有 `data/confirmed-links.json`，原创中文导语在 `data/game-intros.json`）
 - `content/reviews/en/` — 英文原文，只用来翻译核对，不会发布
 - `docs/games/` — 中文游戏页面，一个游戏一页，页内按媒体切换译文
 - `static/img/reviews-webp/` — 页面头图
 - `scripts/` — 校验、生成和采集脚本，`scripts/lib/` 是采集公共库，`scripts/archive/` 里是已经用过的一次性脚本
-- `src/lib/mergeGames.ts` — 平台记录合并（最高分/最早年/最高分 URL），首页、侧边栏和回归测试共用这一份
-- `src/generated/versions/<slug>.json`、`src/generated/reviews/<slug>.json` — 按页拆分的生成物；版本数据由 MDX 编译插件生成静态表格，译文标签数据由文档页动态导入，避免全量大 JSON 进 bundle
+- `src/lib/mergeGames.ts` — 平台记录合并（最高分/最早年/最高分 URL），首页、侧边栏、SEO 生成和回归测试共用这一份
+- `src/generated/` — 构建时生成的 `games.json`、`catalog.json`，以及按页拆分的 `versions/`、`reviews/`、`seo/`、`related/`；版本表、SEO 元数据和相关游戏都从这里读取，避免文档页全量引入大 JSON
+- `plugins/` — MDX 编译插件：SEO 元数据、版本表、来源链接、相关游戏
 - `AGENTS.md` — 字段含义、日常维护步骤和协作约定（要动这个仓库，先读它）
 - `DESIGN.md` / `TODO.md` — 视觉规则 / 待办
 

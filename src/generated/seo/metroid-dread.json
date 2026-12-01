@@ -1,0 +1,87 @@
+{
+  "slug": "metroid-dread",
+  "title": "银河战士 生存恐惧（Metroid Dread）评测与 Metacritic 评分",
+  "titleEn": "Metroid Dread",
+  "description": "《银河战士 生存恐惧》（Metroid Dread）是 2021 年 Nintendo Switch 平台的游戏，Metacritic 88 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/metroid-dread.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "releaseYear": 2021,
+  "score": 88,
+  "metacriticUrl": "https://www.metacritic.com/game/metroid-dread/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/metroid-dread-review-nintendo-switch"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/metroid-dread-review-space-truckin/1900-6417757/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/metroid-dread-review-a-sublime-return-for-a-nintendo-icon"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread",
+        "name": "银河战士 生存恐惧（Metroid Dread）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《银河战士 生存恐惧》（Metroid Dread）是 2021 年 Nintendo Switch 平台的游戏，Metacritic 88 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/metroid-dread-review-nintendo-switch",
+          "https://www.gamespot.com/reviews/metroid-dread-review-space-truckin/1900-6417757/",
+          "https://www.eurogamer.net/metroid-dread-review-a-sublime-return-for-a-nintendo-icon"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread#videogame",
+        "name": "Metroid Dread",
+        "alternateName": "银河战士 生存恐惧",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-dread",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch"
+        ],
+        "datePublished": "2021",
+        "sameAs": [
+          "https://www.metacritic.com/game/metroid-dread/"
+        ]
+      }
+    ]
+  }
+}

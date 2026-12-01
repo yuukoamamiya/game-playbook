@@ -1,0 +1,80 @@
+{
+  "slug": "resident-evil-4-2005",
+  "title": "生化危机4（2005）（Resident Evil 4 (2005)）评测与 Metacritic 评分",
+  "titleEn": "Resident Evil 4 (2005)",
+  "description": "《生化危机4（2005）》（Resident Evil 4 (2005)）是 2005 年 GameCube / Wii 平台的游戏，Metacritic 96 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
+  "intro": "《生化危机4》是卡普空 2005 年推出的第三人称动作恐怖游戏，越肩瞄准、资源管理和章节式推进影响了此后大量动作游戏。页面覆盖 GameCube / Wii 版，适合想看“动作化生存恐怖”如何成形的读者。",
+  "image": "/img/reviews-webp/resident-evil-4-2005.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4-2005",
+  "platforms": [
+    "GameCube",
+    "Wii"
+  ],
+  "releaseYear": 2005,
+  "score": 96,
+  "metacriticUrl": "https://www.metacritic.com/game/resident-evil-4-2005/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.6,
+      "url": "https://www.gamespot.com/reviews/resident-evil-4-review/1900-6115968/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/2007/06/19/resident-evil-4-wii-edition-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4-2005#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4-2005",
+        "name": "生化危机4（2005）（Resident Evil 4 (2005)）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《生化危机4（2005）》（Resident Evil 4 (2005)）是 2005 年 GameCube / Wii 平台的游戏，Metacritic 96 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4-2005#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/resident-evil-4-review/1900-6115968/",
+          "https://www.ign.com/articles/2007/06/19/resident-evil-4-wii-edition-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4-2005#videogame",
+        "name": "Resident Evil 4 (2005)",
+        "alternateName": "生化危机4（2005）",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-4-2005",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "GameCube",
+          "Wii"
+        ],
+        "datePublished": "2005",
+        "sameAs": [
+          "https://www.metacritic.com/game/resident-evil-4-2005/"
+        ]
+      }
+    ]
+  }
+}

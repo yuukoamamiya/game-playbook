@@ -1,0 +1,96 @@
+{
+  "slug": "overwatch-2016",
+  "title": "守望先锋（Overwatch (2016)）评测与 Metacritic 评分",
+  "titleEn": "Overwatch (2016)",
+  "description": "《守望先锋》（Overwatch (2016)）是 2016 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/overwatch-2016.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/overwatch-2016",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2016,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/overwatch-2016/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.4,
+      "url": "https://www.ign.com/articles/2016/05/28/overwatch-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/overwatch-review/1900-6416439/"
+    },
+    {
+      "site": "gamestudies",
+      "label": "Game Studies",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://gamestudies.org/2203/articles/valisalo_ruotsalainen"
+    },
+    {
+      "site": "gamestudies",
+      "label": "Game Studies",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://gamestudies.org/2501/articles/chaz_evans"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/overwatch-2016#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/overwatch-2016",
+        "name": "守望先锋（Overwatch (2016)）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《守望先锋》（Overwatch (2016)）是 2016 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/overwatch-2016#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2016/05/28/overwatch-review",
+          "https://www.gamespot.com/reviews/overwatch-review/1900-6416439/",
+          "https://gamestudies.org/2203/articles/valisalo_ruotsalainen",
+          "https://gamestudies.org/2501/articles/chaz_evans"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/overwatch-2016#videogame",
+        "name": "Overwatch (2016)",
+        "alternateName": "守望先锋",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/overwatch-2016",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2016",
+        "sameAs": [
+          "https://www.metacritic.com/game/overwatch-2016/"
+        ]
+      }
+    ]
+  }
+}

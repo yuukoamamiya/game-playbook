@@ -1,0 +1,69 @@
+{
+  "slug": "vampire-crawlers",
+  "title": "吸血鬼爬行者评测与 Metacritic 评分",
+  "titleEn": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+  "description": "《吸血鬼爬行者》（Vampire Crawlers: The Turbo Wildcard from Vampire Survivors）是 2026 年 PC 平台的游戏，Metacritic 82 分。本站收录 GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/vampire-crawlers.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2026,
+  "score": 82,
+  "metacriticUrl": "https://www.metacritic.com/game/vampire-crawlers-the-turbo-wildcard-from-vampire/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/vampire-crawlers-review-pixel-perfect-pandemonium/1900-6418483/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers",
+        "name": "吸血鬼爬行者评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《吸血鬼爬行者》（Vampire Crawlers: The Turbo Wildcard from Vampire Survivors）是 2026 年 PC 平台的游戏，Metacritic 82 分。本站收录 GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/vampire-crawlers-review-pixel-perfect-pandemonium/1900-6418483/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers#videogame",
+        "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+        "alternateName": "吸血鬼爬行者",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/vampire-crawlers",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2026",
+        "sameAs": [
+          "https://www.metacritic.com/game/vampire-crawlers-the-turbo-wildcard-from-vampire/"
+        ]
+      }
+    ]
+  }
+}

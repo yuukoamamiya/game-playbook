@@ -1,0 +1,114 @@
+{
+  "slug": "undertale",
+  "title": "传说之下（Undertale）评测与 Metacritic 评分",
+  "titleEn": "Undertale",
+  "description": "《传说之下》（Undertale）是 2015 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/undertale.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2015,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/undertale/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.ign.com/articles/2018/09/18/undertale-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/undertale-review-nintendo-switch-update/1900-6416315/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://www.eurogamer.net/undertale-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/undertale-review"
+    },
+    {
+      "site": "unwinnable",
+      "label": "Unwinnable",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://unwinnable.com/2015/12/22/how-undertale-broke-the-internet/"
+    },
+    {
+      "site": "gamesandculture",
+      "label": "Games and Culture",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://journals.sagepub.com/doi/10.1177/15554120221105464"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale",
+        "name": "传说之下（Undertale）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《传说之下》（Undertale）是 2015 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2018/09/18/undertale-review",
+          "https://www.gamespot.com/reviews/undertale-review-nintendo-switch-update/1900-6416315/",
+          "https://www.eurogamer.net/undertale-review",
+          "https://www.rockpapershotgun.com/undertale-review",
+          "https://unwinnable.com/2015/12/22/how-undertale-broke-the-internet/",
+          "https://journals.sagepub.com/doi/10.1177/15554120221105464"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/undertale#videogame",
+        "name": "Undertale",
+        "alternateName": "传说之下",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2015",
+        "sameAs": [
+          "https://www.metacritic.com/game/undertale/"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "company-of-heroes",
+    "title": "英雄连",
+    "year": 2006,
+    "score": 93
+  },
+  {
+    "slug": "gtr-2",
+    "title": "GTR 2",
+    "year": 2006,
+    "score": 90
+  },
+  {
+    "slug": "sid-meiers-civilization-iv",
+    "title": "席德·梅尔的文明IV",
+    "year": 2005,
+    "score": 94
+  },
+  {
+    "slug": "grand-theft-auto-san-andreas",
+    "title": "侠盗猎车手：圣安地列斯",
+    "year": 2005,
+    "score": 93
+  }
+]

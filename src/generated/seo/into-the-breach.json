@@ -1,0 +1,96 @@
+{
+  "slug": "into-the-breach",
+  "title": "陷阵之志（Into the Breach）评测与 Metacritic 评分",
+  "titleEn": "Into the Breach",
+  "description": "《陷阵之志》（Into the Breach）是 2018 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/into-the-breach.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/into-the-breach",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2018,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/into-the-breach/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/2018/02/27/into-the-breach-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.gamespot.com/reviews/into-the-breach-advanced-edition-review-a-mechanized-masterpiece/1900-6416865/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://www.eurogamer.net/into-the-breach-review-tactical-greatness-in-glorious-miniature"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/into-the-breach-ftl-sequel-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/into-the-breach#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/into-the-breach",
+        "name": "陷阵之志（Into the Breach）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《陷阵之志》（Into the Breach）是 2018 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/into-the-breach#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2018/02/27/into-the-breach-review",
+          "https://www.gamespot.com/reviews/into-the-breach-advanced-edition-review-a-mechanized-masterpiece/1900-6416865/",
+          "https://www.eurogamer.net/into-the-breach-review-tactical-greatness-in-glorious-miniature",
+          "https://www.rockpapershotgun.com/into-the-breach-ftl-sequel-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/into-the-breach#videogame",
+        "name": "Into the Breach",
+        "alternateName": "陷阵之志",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/into-the-breach",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2018",
+        "sameAs": [
+          "https://www.metacritic.com/game/into-the-breach/"
+        ]
+      }
+    ]
+  }
+}

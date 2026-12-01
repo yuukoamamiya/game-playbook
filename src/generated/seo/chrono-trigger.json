@@ -1,0 +1,105 @@
+{
+  "slug": "chrono-trigger",
+  "title": "时空之轮（Chrono Trigger）评测与 Metacritic 评分",
+  "titleEn": "Chrono Trigger",
+  "description": "《时空之轮》（Chrono Trigger）是 2008 年 Nintendo DS 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPGamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/chrono-trigger.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger",
+  "platforms": [
+    "Nintendo DS"
+  ],
+  "releaseYear": 2008,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/chrono-trigger/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "feature",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.ign.com/articles/2011/05/25/chrono-trigger-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8.5,
+      "url": "https://www.gamespot.com/reviews/chrono-trigger-review/1900-6201545/"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 3.5,
+      "url": "https://rpgamer.com/review/chrono-trigger-ds-review-3/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 8.8,
+      "url": "https://www.ign.com/articles/2008/11/20/chrono-trigger-ds-review"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.eurogamer.net/chrono-trigger-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger",
+        "name": "时空之轮（Chrono Trigger）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《时空之轮》（Chrono Trigger）是 2008 年 Nintendo DS 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPGamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2011/05/25/chrono-trigger-review",
+          "https://www.gamespot.com/reviews/chrono-trigger-review/1900-6201545/",
+          "https://rpgamer.com/review/chrono-trigger-ds-review-3/",
+          "https://www.ign.com/articles/2008/11/20/chrono-trigger-ds-review",
+          "https://www.eurogamer.net/chrono-trigger-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger#videogame",
+        "name": "Chrono Trigger",
+        "alternateName": "时空之轮",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/chrono-trigger",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo DS"
+        ],
+        "datePublished": "2008",
+        "sameAs": [
+          "https://www.metacritic.com/game/chrono-trigger/"
+        ]
+      }
+    ]
+  }
+}

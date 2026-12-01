@@ -1,0 +1,69 @@
+{
+  "slug": "neverwinter-nights",
+  "title": "无冬之夜（Neverwinter Nights）评测与 Metacritic 评分",
+  "titleEn": "Neverwinter Nights",
+  "description": "《无冬之夜》（Neverwinter Nights）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/neverwinter-nights.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2002,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/neverwinter-nights/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.2,
+      "url": "https://www.gamespot.com/reviews/neverwinter-nights-review/1900-2872002/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights",
+        "name": "无冬之夜（Neverwinter Nights）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《无冬之夜》（Neverwinter Nights）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/neverwinter-nights-review/1900-2872002/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights#videogame",
+        "name": "Neverwinter Nights",
+        "alternateName": "无冬之夜",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/neverwinter-nights",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2002",
+        "sameAs": [
+          "https://www.metacritic.com/game/neverwinter-nights/"
+        ]
+      }
+    ]
+  }
+}

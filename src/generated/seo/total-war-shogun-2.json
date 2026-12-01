@@ -1,0 +1,87 @@
+{
+  "slug": "total-war-shogun-2",
+  "title": "全面战争：幕府将军2（Total War: Shogun 2）评测与 Metacritic 评分",
+  "titleEn": "Total War: Shogun 2",
+  "description": "《全面战争：幕府将军2》（Total War: Shogun 2）是 2011 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/total-war-shogun-2.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2011,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/total-war-shogun-2/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/2011/03/17/total-war-shogun-2-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/shogun-2-total-war-review/1900-6304519/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "feature",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.eurogamer.net/total-war-shogun-2-fall-of-the-samurai-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2",
+        "name": "全面战争：幕府将军2（Total War: Shogun 2）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《全面战争：幕府将军2》（Total War: Shogun 2）是 2011 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2011/03/17/total-war-shogun-2-review",
+          "https://www.gamespot.com/reviews/shogun-2-total-war-review/1900-6304519/",
+          "https://www.eurogamer.net/total-war-shogun-2-fall-of-the-samurai-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2#videogame",
+        "name": "Total War: Shogun 2",
+        "alternateName": "全面战争：幕府将军2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/total-war-shogun-2",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2011",
+        "sameAs": [
+          "https://www.metacritic.com/game/total-war-shogun-2/"
+        ]
+      }
+    ]
+  }
+}

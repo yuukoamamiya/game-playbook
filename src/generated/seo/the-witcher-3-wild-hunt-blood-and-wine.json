@@ -1,0 +1,78 @@
+{
+  "slug": "the-witcher-3-wild-hunt-blood-and-wine",
+  "title": "巫师3：狂猎－血与酒评测与 Metacritic 评分",
+  "titleEn": "The Witcher 3: Wild Hunt - Blood and Wine",
+  "description": "《巫师3：狂猎－血与酒》（The Witcher 3: Wild Hunt - Blood and Wine）是 2016 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/the-witcher-3-wild-hunt-blood-and-wine.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2016,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/the-witcher-3-wild-hunt-blood-and-wine/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/2016/05/25/the-witcher-3-wild-hunt-blood-and-wine-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.gamespot.com/reviews/the-witcher-3-wild-hunt-blood-and-wine-review/1900-6416443/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine",
+        "name": "巫师3：狂猎－血与酒评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《巫师3：狂猎－血与酒》（The Witcher 3: Wild Hunt - Blood and Wine）是 2016 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2016/05/25/the-witcher-3-wild-hunt-blood-and-wine-review",
+          "https://www.gamespot.com/reviews/the-witcher-3-wild-hunt-blood-and-wine-review/1900-6416443/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine#videogame",
+        "name": "The Witcher 3: Wild Hunt - Blood and Wine",
+        "alternateName": "巫师3：狂猎－血与酒",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2016",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-witcher-3-wild-hunt-blood-and-wine/"
+        ]
+      }
+    ]
+  }
+}

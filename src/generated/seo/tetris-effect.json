@@ -1,0 +1,87 @@
+{
+  "slug": "tetris-effect",
+  "title": "俄罗斯方块效应（Tetris Effect: Connected）评测与 Metacritic 评分",
+  "titleEn": "Tetris Effect: Connected",
+  "description": "《俄罗斯方块效应》（Tetris Effect: Connected）是 2021 年 Nintendo Switch 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "《俄罗斯方块效应》是水口哲也团队 Enhance 推出的《俄罗斯方块》变体，把落块、音乐、粒子和震动反馈融成一种视听体验。它适合想找一款能长时间放松游玩的益智游戏，或对“游戏与音乐如何同步”感兴趣的人。",
+  "image": "/img/reviews-webp/tetris-effect.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "releaseYear": 2021,
+  "score": 94,
+  "metacriticUrl": "https://www.metacritic.com/game/tetris-effect-connected/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "feature",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2018/11/09/tetris-effect-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/tetris-effect-connected-review/1900-6417618/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/tetris-effect-connected-review-pure-multiplayer-joy"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect",
+        "name": "俄罗斯方块效应（Tetris Effect: Connected）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《俄罗斯方块效应》（Tetris Effect: Connected）是 2021 年 Nintendo Switch 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2018/11/09/tetris-effect-review",
+          "https://www.gamespot.com/reviews/tetris-effect-connected-review/1900-6417618/",
+          "https://www.eurogamer.net/tetris-effect-connected-review-pure-multiplayer-joy"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect#videogame",
+        "name": "Tetris Effect: Connected",
+        "alternateName": "俄罗斯方块效应",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/tetris-effect",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch"
+        ],
+        "datePublished": "2021",
+        "sameAs": [
+          "https://www.metacritic.com/game/tetris-effect-connected/"
+        ]
+      }
+    ]
+  }
+}

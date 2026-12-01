@@ -1,0 +1,96 @@
+{
+  "slug": "the-legend-of-zelda-ocarina-of-time-3d",
+  "title": "塞尔达传说 时之笛 3D 评测与 Metacritic 评分",
+  "titleEn": "The Legend of Zelda: Ocarina of Time 3D",
+  "description": "《塞尔达传说 时之笛 3D》（The Legend of Zelda: Ocarina of Time 3D）是 2011 年 3DS 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、4Gamer.net 等 4 家媒体的中文评测与专题译文。",
+  "intro": "《塞尔达传说 时之笛 3D》是 Grezzo 与任天堂 2011 年在 3DS 上推出的重制版，在保留 N64 原版结构的同时更新了画面、操作和部分谜题提示。它适合第一次接触《时之笛》，或想重温这部 3D 塞尔达原点的人。",
+  "image": "/img/reviews-webp/the-legend-of-zelda-ocarina-of-time-3d.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d",
+  "platforms": [
+    "3DS"
+  ],
+  "releaseYear": 2011,
+  "score": 94,
+  "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-3d/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.5,
+      "url": "https://www.ign.com/articles/2011/06/17/the-legend-of-zelda-ocarina-of-time-3d-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8.5,
+      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-ocarina-of-time-3d-review/1900-6320103/"
+    },
+    {
+      "site": "4gamer",
+      "label": "4Gamer.net",
+      "kind": "review",
+      "language": "ja",
+      "score": null,
+      "url": "https://www.4gamer.net/games/113/G011358/20110722077/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-3d-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d",
+        "name": "塞尔达传说 时之笛 3D 评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《塞尔达传说 时之笛 3D》（The Legend of Zelda: Ocarina of Time 3D）是 2011 年 3DS 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、4Gamer.net 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2011/06/17/the-legend-of-zelda-ocarina-of-time-3d-review",
+          "https://www.gamespot.com/reviews/the-legend-of-zelda-ocarina-of-time-3d-review/1900-6320103/",
+          "https://www.4gamer.net/games/113/G011358/20110722077/",
+          "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-3d-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d#videogame",
+        "name": "The Legend of Zelda: Ocarina of Time 3D",
+        "alternateName": "塞尔达传说 时之笛 3D",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-ocarina-of-time-3d",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "3DS"
+        ],
+        "datePublished": "2011",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-3d/"
+        ]
+      }
+    ]
+  }
+}

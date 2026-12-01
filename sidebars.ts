@@ -81,7 +81,11 @@ if (unknownYear) {
 }
 
 const sidebars: SidebarsConfig = {
-  librarySidebar: [{type: 'doc', id: 'games/index'}, ...yearCategories],
+  librarySidebar: [
+    {type: 'doc', id: 'about'},
+    {type: 'doc', id: 'games/index'},
+    ...yearCategories,
+  ],
 };
 
 export default sidebars;

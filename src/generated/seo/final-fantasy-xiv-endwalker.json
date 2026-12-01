@@ -1,0 +1,87 @@
+{
+  "slug": "final-fantasy-xiv-endwalker",
+  "title": "最终幻想14：晓月之终途评测与 Metacritic 评分",
+  "titleEn": "Final Fantasy XIV: Endwalker",
+  "description": "《最终幻想14：晓月之终途》（Final Fantasy XIV: Endwalker）是 2021 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPG Site 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/final-fantasy-xiv-endwalker.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2021,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/final-fantasy-xiv-endwalker/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/final-fantasy-xiv-endwalker-review-ffxiv"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.gamespot.com/reviews/final-fantasy-xiv-endwalker-review-that-i-cant-deny/1900-6417806/"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.rpgsite.net/review/12179-final-fantasy-xiv-endwalker-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker",
+        "name": "最终幻想14：晓月之终途评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《最终幻想14：晓月之终途》（Final Fantasy XIV: Endwalker）是 2021 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPG Site 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/final-fantasy-xiv-endwalker-review-ffxiv",
+          "https://www.gamespot.com/reviews/final-fantasy-xiv-endwalker-review-that-i-cant-deny/1900-6417806/",
+          "https://www.rpgsite.net/review/12179-final-fantasy-xiv-endwalker-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker#videogame",
+        "name": "Final Fantasy XIV: Endwalker",
+        "alternateName": "最终幻想14：晓月之终途",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2021",
+        "sameAs": [
+          "https://www.metacritic.com/game/final-fantasy-xiv-endwalker/"
+        ]
+      }
+    ]
+  }
+}

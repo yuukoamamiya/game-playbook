@@ -1,0 +1,107 @@
+{
+  "slug": "mario-and-luigi-bowsers-inside-story",
+  "title": "马力欧与路易吉RPG3!!!评测与 Metacritic 评分",
+  "titleEn": "Mario & Luigi: Bowser's Inside Story",
+  "description": "《马力欧与路易吉RPG3!!!》（Mario & Luigi: Bowser's Inside Story）是 2009 年 Nintendo DS / 3DS 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/mario-and-luigi-bowsers-inside-story.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-bowsers-inside-story",
+  "platforms": [
+    "Nintendo DS",
+    "3DS"
+  ],
+  "releaseYear": 2009,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/mario-and-luigi-bowsers-inside-story/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 8.4,
+      "url": "https://www.ign.com/articles/2009/10/21/mario-luigi-bowsers-inside-story-au-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/mario-and-luigi-bowsers-inside-story/1900-6226786/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.5,
+      "url": "https://www.ign.com/articles/2009/09/10/mario-luigi-bowsers-inside-story-review"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.eurogamer.net/mario-and-luigi-bowsers-inside-story-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.gamespot.com/reviews/mario-and-luigi-bowsers-inside-story-bowser-jrs-jo/1900-6417070/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-bowsers-inside-story#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-bowsers-inside-story",
+        "name": "马力欧与路易吉RPG3!!!评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《马力欧与路易吉RPG3!!!》（Mario & Luigi: Bowser's Inside Story）是 2009 年 Nintendo DS / 3DS 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-bowsers-inside-story#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2009/10/21/mario-luigi-bowsers-inside-story-au-review",
+          "https://www.gamespot.com/reviews/mario-and-luigi-bowsers-inside-story/1900-6226786/",
+          "https://www.ign.com/articles/2009/09/10/mario-luigi-bowsers-inside-story-review",
+          "https://www.eurogamer.net/mario-and-luigi-bowsers-inside-story-review",
+          "https://www.gamespot.com/reviews/mario-and-luigi-bowsers-inside-story-bowser-jrs-jo/1900-6417070/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-bowsers-inside-story#videogame",
+        "name": "Mario & Luigi: Bowser's Inside Story",
+        "alternateName": "马力欧与路易吉RPG3!!!",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-bowsers-inside-story",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo DS",
+          "3DS"
+        ],
+        "datePublished": "2009",
+        "sameAs": [
+          "https://www.metacritic.com/game/mario-and-luigi-bowsers-inside-story/"
+        ]
+      }
+    ]
+  }
+}

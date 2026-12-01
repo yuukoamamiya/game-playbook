@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "xenoblade-chronicles",
+    "title": "异度神剑",
+    "year": 2010,
+    "score": 92
+  },
+  {
+    "slug": "super-mario-galaxy-2",
+    "title": "超级马力欧 银河2",
+    "year": 2010,
+    "score": 98
+  },
+  {
+    "slug": "metroid-prime-trilogy",
+    "title": "银河战士 Prime 三部曲",
+    "year": 2009,
+    "score": 91
+  },
+  {
+    "slug": "super-smash-bros-brawl",
+    "title": "任天堂明星大乱斗X",
+    "year": 2008,
+    "score": 93
+  }
+]

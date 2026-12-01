@@ -1,0 +1,78 @@
+{
+  "slug": "unreal-tournament-2004",
+  "title": "虚幻竞技场2004（Unreal Tournament 2004）评测与 Metacritic 评分",
+  "titleEn": "Unreal Tournament 2004",
+  "description": "《虚幻竞技场2004》（Unreal Tournament 2004）是 2004 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "《虚幻竞技场2004》是 Epic 2004 年推出的竞技场射击游戏，以快节奏对战、载具模式和丰富的社区地图著称。它代表了大制作 FPS 在写实军事风之外的另一条路，适合想补 PC 多人射击历史的人。",
+  "image": "/img/reviews-webp/unreal-tournament-2004.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-2004",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2004,
+  "score": 93,
+  "metacriticUrl": "https://www.metacritic.com/game/unreal-tournament-2004/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.4,
+      "url": "https://www.ign.com/articles/2004/03/12/unreal-tournament-2004-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.4,
+      "url": "https://www.gamespot.com/reviews/unreal-tournament-2004-review/1900-6091581/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-2004#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-2004",
+        "name": "虚幻竞技场2004（Unreal Tournament 2004）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《虚幻竞技场2004》（Unreal Tournament 2004）是 2004 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-2004#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2004/03/12/unreal-tournament-2004-review",
+          "https://www.gamespot.com/reviews/unreal-tournament-2004-review/1900-6091581/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-2004#videogame",
+        "name": "Unreal Tournament 2004",
+        "alternateName": "虚幻竞技场2004",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-2004",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2004",
+        "sameAs": [
+          "https://www.metacritic.com/game/unreal-tournament-2004/"
+        ]
+      }
+    ]
+  }
+}

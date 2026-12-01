@@ -1,0 +1,105 @@
+{
+  "slug": "the-legend-of-zelda-the-wind-waker",
+  "title": "塞尔达传说 风之杖评测与 Metacritic 评分",
+  "titleEn": "The Legend of Zelda: The Wind Waker",
+  "description": "《塞尔达传说 风之杖》（The Legend of Zelda: The Wind Waker）是 2003 年 GameCube 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "《塞尔达传说 风之杖》是 2003 年 GameCube 上的卡通渲染塞尔达，以航海探索、岛屿链和鲜明的美术风格著称。它当年因画风争议不小，如今常被视为系列最具冒险气质的一作。",
+  "image": "/img/reviews-webp/the-legend-of-zelda-the-wind-waker.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker",
+  "platforms": [
+    "GameCube"
+  ],
+  "releaseYear": 2003,
+  "score": 96,
+  "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-the-wind-waker/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2003/03/21/legend-of-zelda-the-wind-waker"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-the-wind-waker-review/1900-6023591/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/the-legend-of-zelda-the-wind-waker-hd-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-the-wind-waker-hd-review/1900-6414506/"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rpgsite.net/review/3156-the-legend-of-zelda-the-wind-waker-hd-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker",
+        "name": "塞尔达传说 风之杖评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《塞尔达传说 风之杖》（The Legend of Zelda: The Wind Waker）是 2003 年 GameCube 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2003/03/21/legend-of-zelda-the-wind-waker",
+          "https://www.gamespot.com/reviews/the-legend-of-zelda-the-wind-waker-review/1900-6023591/",
+          "https://www.eurogamer.net/the-legend-of-zelda-the-wind-waker-hd-review",
+          "https://www.gamespot.com/reviews/the-legend-of-zelda-the-wind-waker-hd-review/1900-6414506/",
+          "https://www.rpgsite.net/review/3156-the-legend-of-zelda-the-wind-waker-hd-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker#videogame",
+        "name": "The Legend of Zelda: The Wind Waker",
+        "alternateName": "塞尔达传说 风之杖",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "GameCube"
+        ],
+        "datePublished": "2003",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-legend-of-zelda-the-wind-waker/"
+        ]
+      }
+    ]
+  }
+}

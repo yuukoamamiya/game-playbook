@@ -1,0 +1,105 @@
+{
+  "slug": "triangle-strategy",
+  "title": "三角战略（Triangle Strategy）评测与 Metacritic 评分",
+  "titleEn": "Triangle Strategy",
+  "description": "《三角战略》（Triangle Strategy）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 83 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/triangle-strategy.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/triangle-strategy",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "releaseYear": 2022,
+  "score": 83,
+  "metacriticUrl": "https://www.metacritic.com/game/triangle-strategy/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/triangle-strategy-review-nintendo-switch"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/triangle-strategy-review-were-talking-kings-and-successions/1900-6417840/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/triangle-strategy-review-an-enjoyably-complex-tale-of-a-battle-over-salt"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rpgsite.net/review/12464-triangle-strategy-review"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://rpgamer.com/review/triangle-strategy-review/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/triangle-strategy#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/triangle-strategy",
+        "name": "三角战略（Triangle Strategy）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《三角战略》（Triangle Strategy）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 83 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/triangle-strategy#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/triangle-strategy-review-nintendo-switch",
+          "https://www.gamespot.com/reviews/triangle-strategy-review-were-talking-kings-and-successions/1900-6417840/",
+          "https://www.eurogamer.net/triangle-strategy-review-an-enjoyably-complex-tale-of-a-battle-over-salt",
+          "https://www.rpgsite.net/review/12464-triangle-strategy-review",
+          "https://rpgamer.com/review/triangle-strategy-review/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/triangle-strategy#videogame",
+        "name": "Triangle Strategy",
+        "alternateName": "三角战略",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/triangle-strategy",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch"
+        ],
+        "datePublished": "2022",
+        "sameAs": [
+          "https://www.metacritic.com/game/triangle-strategy/"
+        ]
+      }
+    ]
+  }
+}

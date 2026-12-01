@@ -1,0 +1,78 @@
+{
+  "slug": "super-smash-bros-melee",
+  "title": "任天堂明星大乱斗DX（Super Smash Bros. Melee）评测与 Metacritic 评分",
+  "titleEn": "Super Smash Bros. Melee",
+  "description": "《任天堂明星大乱斗DX》（Super Smash Bros. Melee）是 2001 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/super-smash-bros-melee.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-melee",
+  "platforms": [
+    "GameCube"
+  ],
+  "releaseYear": 2001,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/super-smash-bros-melee/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.6,
+      "url": "https://www.ign.com/articles/2001/12/03/super-smash-bros-melee"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8.9,
+      "url": "https://www.gamespot.com/reviews/super-smash-bros-melee-review/1900-2829090/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-melee#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-melee",
+        "name": "任天堂明星大乱斗DX（Super Smash Bros. Melee）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《任天堂明星大乱斗DX》（Super Smash Bros. Melee）是 2001 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-melee#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2001/12/03/super-smash-bros-melee",
+          "https://www.gamespot.com/reviews/super-smash-bros-melee-review/1900-2829090/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-melee#videogame",
+        "name": "Super Smash Bros. Melee",
+        "alternateName": "任天堂明星大乱斗DX",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-melee",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "GameCube"
+        ],
+        "datePublished": "2001",
+        "sameAs": [
+          "https://www.metacritic.com/game/super-smash-bros-melee/"
+        ]
+      }
+    ]
+  }
+}

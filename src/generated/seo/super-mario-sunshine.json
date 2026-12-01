@@ -1,0 +1,78 @@
+{
+  "slug": "super-mario-sunshine",
+  "title": "超级马力欧 阳光（Super Mario Sunshine）评测与 Metacritic 评分",
+  "titleEn": "Super Mario Sunshine",
+  "description": "《超级马力欧 阳光》（Super Mario Sunshine）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/super-mario-sunshine.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine",
+  "platforms": [
+    "GameCube"
+  ],
+  "releaseYear": 2002,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/super-mario-sunshine/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2002/08/22/super-mario-sunshine"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/super-mario-sunshine-review/1900-2878399/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine",
+        "name": "超级马力欧 阳光（Super Mario Sunshine）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《超级马力欧 阳光》（Super Mario Sunshine）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2002/08/22/super-mario-sunshine",
+          "https://www.gamespot.com/reviews/super-mario-sunshine-review/1900-2878399/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine#videogame",
+        "name": "Super Mario Sunshine",
+        "alternateName": "超级马力欧 阳光",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-sunshine",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "GameCube"
+        ],
+        "datePublished": "2002",
+        "sameAs": [
+          "https://www.metacritic.com/game/super-mario-sunshine/"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "rayman-legends",
+  "title": "雷曼 传奇（Rayman Legends）评测与 Metacritic 评分",
+  "titleEn": "Rayman Legends",
+  "description": "《雷曼 传奇》（Rayman Legends）是 2013 年 Wii U 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/rayman-legends.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends",
+  "platforms": [
+    "Wii U"
+  ],
+  "releaseYear": 2013,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/rayman-legends/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.5,
+      "url": "https://www.ign.com/articles/2013/08/26/rayman-legends-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/rayman-legends-review/1900-6413616/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends",
+        "name": "雷曼 传奇（Rayman Legends）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《雷曼 传奇》（Rayman Legends）是 2013 年 Wii U 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2013/08/26/rayman-legends-review",
+          "https://www.gamespot.com/reviews/rayman-legends-review/1900-6413616/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends#videogame",
+        "name": "Rayman Legends",
+        "alternateName": "雷曼 传奇",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/rayman-legends",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Wii U"
+        ],
+        "datePublished": "2013",
+        "sameAs": [
+          "https://www.metacritic.com/game/rayman-legends/"
+        ]
+      }
+    ]
+  }
+}

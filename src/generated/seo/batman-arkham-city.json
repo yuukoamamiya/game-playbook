@@ -1,0 +1,87 @@
+{
+  "slug": "batman-arkham-city",
+  "title": "蝙蝠侠：阿卡姆之城（Batman: Arkham City）评测与 Metacritic 评分",
+  "titleEn": "Batman: Arkham City",
+  "description": "《蝙蝠侠：阿卡姆之城》（Batman: Arkham City）是 2011 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/batman-arkham-city.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2011,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/batman-arkham-city/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.5,
+      "url": "https://www.ign.com/articles/2011/10/14/batman-arkham-city-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/batman-arkham-city-review/1900-6339933/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "feature",
+      "language": "en",
+      "score": 7,
+      "url": "https://www.eurogamer.net/batman-arkham-city-harley-quinns-revenge-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city",
+        "name": "蝙蝠侠：阿卡姆之城（Batman: Arkham City）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《蝙蝠侠：阿卡姆之城》（Batman: Arkham City）是 2011 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2011/10/14/batman-arkham-city-review",
+          "https://www.gamespot.com/reviews/batman-arkham-city-review/1900-6339933/",
+          "https://www.eurogamer.net/batman-arkham-city-harley-quinns-revenge-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city#videogame",
+        "name": "Batman: Arkham City",
+        "alternateName": "蝙蝠侠：阿卡姆之城",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2011",
+        "sameAs": [
+          "https://www.metacritic.com/game/batman-arkham-city/"
+        ]
+      }
+    ]
+  }
+}

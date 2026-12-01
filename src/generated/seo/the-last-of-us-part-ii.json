@@ -1,0 +1,105 @@
+{
+  "slug": "the-last-of-us-part-ii",
+  "title": "最后生还者 第二部评测与 Metacritic 评分",
+  "titleEn": "The Last of Us Part II Remastered",
+  "description": "《最后生还者 第二部》（The Last of Us Part II Remastered）是 2025 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Game Studies 等 4 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/the-last-of-us-part-ii.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2025,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/the-last-of-us-part-ii-remastered/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.ign.com/articles/the-last-of-us-part-2-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.gamespot.com/reviews/the-last-of-us-part-2-spoilerfree-review/1900-6417483/"
+    },
+    {
+      "site": "gamestudies",
+      "label": "Game Studies",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://gamestudies.org/2203/articles/banfi"
+    },
+    {
+      "site": "gamestudies",
+      "label": "Game Studies",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://gamestudies.org/2101/articles/reay"
+    },
+    {
+      "site": "todigra",
+      "label": "ToDiGRA",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://todigra.org/index.php/todigra/article/view/1772"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii",
+        "name": "最后生还者 第二部评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《最后生还者 第二部》（The Last of Us Part II Remastered）是 2025 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Game Studies 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/the-last-of-us-part-2-review",
+          "https://www.gamespot.com/reviews/the-last-of-us-part-2-spoilerfree-review/1900-6417483/",
+          "https://gamestudies.org/2203/articles/banfi",
+          "https://gamestudies.org/2101/articles/reay",
+          "https://todigra.org/index.php/todigra/article/view/1772"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii#videogame",
+        "name": "The Last of Us Part II Remastered",
+        "alternateName": "最后生还者 第二部",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-last-of-us-part-ii",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2025",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-last-of-us-part-ii-remastered/"
+        ]
+      }
+    ]
+  }
+}

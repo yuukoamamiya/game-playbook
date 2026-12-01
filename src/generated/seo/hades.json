@@ -1,0 +1,116 @@
+{
+  "slug": "hades",
+  "title": "哈迪斯（Hades）评测与 Metacritic 评分",
+  "titleEn": "Hades",
+  "description": "《哈迪斯》（Hades）是 2020 年 Nintendo Switch / PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/hades.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades",
+  "platforms": [
+    "Nintendo Switch",
+    "PC"
+  ],
+  "releaseYear": 2020,
+  "score": 93,
+  "metacriticUrl": "https://www.metacritic.com/game/hades/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/hades-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/hades-review-the-long-hard-road-out-of-hell/1900-6417568/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 5,
+      "url": "https://www.eurogamer.net/hades-review-of-myth-and-mayhem"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.rpgsite.net/review/10265-hades-review"
+    },
+    {
+      "site": "unwinnable",
+      "label": "Unwinnable",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://unwinnable.com/2020/09/01/hades/"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "feature",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/early-access-review-hades"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades",
+        "name": "哈迪斯（Hades）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《哈迪斯》（Hades）是 2020 年 Nintendo Switch / PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/hades-review",
+          "https://www.gamespot.com/reviews/hades-review-the-long-hard-road-out-of-hell/1900-6417568/",
+          "https://www.eurogamer.net/hades-review-of-myth-and-mayhem",
+          "https://www.rpgsite.net/review/10265-hades-review",
+          "https://unwinnable.com/2020/09/01/hades/",
+          "https://www.rockpapershotgun.com/early-access-review-hades"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/hades#videogame",
+        "name": "Hades",
+        "alternateName": "哈迪斯",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch",
+          "PC"
+        ],
+        "datePublished": "2020",
+        "sameAs": [
+          "https://www.metacritic.com/game/hades/"
+        ]
+      }
+    ]
+  }
+}

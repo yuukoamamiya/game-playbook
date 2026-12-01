@@ -1,0 +1,78 @@
+{
+  "slug": "paper-mario-the-thousand-year-door",
+  "title": "纸片马力欧RPG 千年之门评测与 Metacritic 评分",
+  "titleEn": "Paper Mario: The Thousand-Year Door",
+  "description": "《纸片马力欧RPG 千年之门》（Paper Mario: The Thousand-Year Door）是 2024 年 Nintendo Switch 平台的游戏，Metacritic 88 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/paper-mario-the-thousand-year-door.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/paper-mario-the-thousand-year-door",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "releaseYear": 2024,
+  "score": 88,
+  "metacriticUrl": "https://www.metacritic.com/game/paper-mario-the-thousand-year-door/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/paper-mario-the-thousand-year-door-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/paper-mario-the-thousand-year-door-review-step-inside-the-plumber-rpgs-back/1900-6418230/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/paper-mario-the-thousand-year-door#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/paper-mario-the-thousand-year-door",
+        "name": "纸片马力欧RPG 千年之门评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《纸片马力欧RPG 千年之门》（Paper Mario: The Thousand-Year Door）是 2024 年 Nintendo Switch 平台的游戏，Metacritic 88 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/paper-mario-the-thousand-year-door#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/paper-mario-the-thousand-year-door-review",
+          "https://www.gamespot.com/reviews/paper-mario-the-thousand-year-door-review-step-inside-the-plumber-rpgs-back/1900-6418230/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/paper-mario-the-thousand-year-door#videogame",
+        "name": "Paper Mario: The Thousand-Year Door",
+        "alternateName": "纸片马力欧RPG 千年之门",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/paper-mario-the-thousand-year-door",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch"
+        ],
+        "datePublished": "2024",
+        "sameAs": [
+          "https://www.metacritic.com/game/paper-mario-the-thousand-year-door/"
+        ]
+      }
+    ]
+  }
+}

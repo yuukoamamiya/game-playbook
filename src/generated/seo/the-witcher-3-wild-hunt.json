@@ -1,0 +1,87 @@
+{
+  "slug": "the-witcher-3-wild-hunt",
+  "title": "巫师3：狂猎（The Witcher 3: Wild Hunt）评测与 Metacritic 评分",
+  "titleEn": "The Witcher 3: Wild Hunt",
+  "description": "《巫师3：狂猎》（The Witcher 3: Wild Hunt）是 2015 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、Eurogamer、RPGamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/the-witcher-3-wild-hunt.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2015,
+  "score": 93,
+  "metacriticUrl": "https://www.metacritic.com/game/the-witcher-3-wild-hunt/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.3,
+      "url": "https://www.ign.com/articles/2015/05/12/the-witcher-3-the-wild-hunt-review"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 5,
+      "url": "https://www.eurogamer.net/the-witcher-3-wild-hunt-review"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4.5,
+      "url": "https://rpgamer.com/review/the-witcher-3-wild-hunt-review/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt",
+        "name": "巫师3：狂猎（The Witcher 3: Wild Hunt）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《巫师3：狂猎》（The Witcher 3: Wild Hunt）是 2015 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、Eurogamer、RPGamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2015/05/12/the-witcher-3-the-wild-hunt-review",
+          "https://www.eurogamer.net/the-witcher-3-wild-hunt-review",
+          "https://rpgamer.com/review/the-witcher-3-wild-hunt-review/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt#videogame",
+        "name": "The Witcher 3: Wild Hunt",
+        "alternateName": "巫师3：狂猎",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2015",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-witcher-3-wild-hunt/"
+        ]
+      }
+    ]
+  }
+}

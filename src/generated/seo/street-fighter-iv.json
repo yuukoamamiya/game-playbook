@@ -1,0 +1,87 @@
+{
+  "slug": "street-fighter-iv",
+  "title": "街头霸王4（Street Fighter IV）评测与 Metacritic 评分",
+  "titleEn": "Street Fighter IV",
+  "description": "《街头霸王4》（Street Fighter IV）是 2009 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/street-fighter-iv.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-iv",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2009,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/street-fighter-iv/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/2009/02/13/street-fighter-iv-au-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/street-fighter-iv-review/1900-6204782/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "feature",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.eurogamer.net/ultra-street-fighter-4-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-iv#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-iv",
+        "name": "街头霸王4（Street Fighter IV）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《街头霸王4》（Street Fighter IV）是 2009 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-iv#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2009/02/13/street-fighter-iv-au-review",
+          "https://www.gamespot.com/reviews/street-fighter-iv-review/1900-6204782/",
+          "https://www.eurogamer.net/ultra-street-fighter-4-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-iv#videogame",
+        "name": "Street Fighter IV",
+        "alternateName": "街头霸王4",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-iv",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2009",
+        "sameAs": [
+          "https://www.metacritic.com/game/street-fighter-iv/"
+        ]
+      }
+    ]
+  }
+}

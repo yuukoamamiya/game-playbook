@@ -1,0 +1,78 @@
+{
+  "slug": "call-of-duty",
+  "title": "使命召唤（Call of Duty）评测与 Metacritic 评分",
+  "titleEn": "Call of Duty",
+  "description": "《使命召唤》（Call of Duty）是 2003 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/call-of-duty.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2003,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/call-of-duty/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.3,
+      "url": "https://www.ign.com/articles/2003/10/28/call-of-duty-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/call-of-duty-review/1900-6077549/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty",
+        "name": "使命召唤（Call of Duty）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《使命召唤》（Call of Duty）是 2003 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2003/10/28/call-of-duty-review",
+          "https://www.gamespot.com/reviews/call-of-duty-review/1900-6077549/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty#videogame",
+        "name": "Call of Duty",
+        "alternateName": "使命召唤",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2003",
+        "sameAs": [
+          "https://www.metacritic.com/game/call-of-duty/"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "mario-and-luigi-superstar-saga",
+  "title": "马力欧与路易吉RPG 评测与 Metacritic 评分",
+  "titleEn": "Mario & Luigi: Superstar Saga",
+  "description": "《马力欧与路易吉RPG》（Mario & Luigi: Superstar Saga）是 2003 年 Game Boy Advance / 3DS 平台的游戏，Metacritic 90 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/mario-and-luigi-superstar-saga.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-superstar-saga",
+  "platforms": [
+    "Game Boy Advance",
+    "3DS"
+  ],
+  "releaseYear": 2003,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/mario-and-luigi-superstar-saga/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9.2,
+      "url": "https://www.gamespot.com/reviews/mario-and-luigi-superstar-saga/1900-6083876/"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2003/12/15/mario-luigi-superstar-saga"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.eurogamer.net/r-marioandluigi-gba"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8,
+      "url": "https://www.gamespot.com/reviews/mario-and-luigi-superstar-saga-bowsers-minions-rev/1900-6416785/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-superstar-saga#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-superstar-saga",
+        "name": "马力欧与路易吉RPG 评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《马力欧与路易吉RPG》（Mario & Luigi: Superstar Saga）是 2003 年 Game Boy Advance / 3DS 平台的游戏，Metacritic 90 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-superstar-saga#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/mario-and-luigi-superstar-saga/1900-6083876/",
+          "https://www.ign.com/articles/2003/12/15/mario-luigi-superstar-saga",
+          "https://www.eurogamer.net/r-marioandluigi-gba",
+          "https://www.gamespot.com/reviews/mario-and-luigi-superstar-saga-bowsers-minions-rev/1900-6416785/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-superstar-saga#videogame",
+        "name": "Mario & Luigi: Superstar Saga",
+        "alternateName": "马力欧与路易吉RPG",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-superstar-saga",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Game Boy Advance",
+          "3DS"
+        ],
+        "datePublished": "2003",
+        "sameAs": [
+          "https://www.metacritic.com/game/mario-and-luigi-superstar-saga/"
+        ]
+      }
+    ]
+  }
+}

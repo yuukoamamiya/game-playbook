@@ -1,0 +1,87 @@
+{
+  "slug": "death-stranding-2-on-the-beach",
+  "title": "死亡搁浅2：冥滩之上评测与 Metacritic 评分",
+  "titleEn": "Death Stranding 2: On The Beach",
+  "description": "《死亡搁浅2：冥滩之上》（Death Stranding 2: On The Beach）是 2026 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/death-stranding-2-on-the-beach.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2026,
+  "score": 91,
+  "metacriticUrl": "https://www.metacritic.com/game/death-stranding-2-on-the-beach/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/death-stranding-2-on-the-beach-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 7,
+      "url": "https://www.gamespot.com/reviews/death-stranding-2-review-tied-up/1900-6418377/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://www.eurogamer.net/death-stranding-2-on-the-beach-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach",
+        "name": "死亡搁浅2：冥滩之上评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《死亡搁浅2：冥滩之上》（Death Stranding 2: On The Beach）是 2026 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/death-stranding-2-on-the-beach-review",
+          "https://www.gamespot.com/reviews/death-stranding-2-review-tied-up/1900-6418377/",
+          "https://www.eurogamer.net/death-stranding-2-on-the-beach-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach#videogame",
+        "name": "Death Stranding 2: On The Beach",
+        "alternateName": "死亡搁浅2：冥滩之上",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2026",
+        "sameAs": [
+          "https://www.metacritic.com/game/death-stranding-2-on-the-beach/"
+        ]
+      }
+    ]
+  }
+}

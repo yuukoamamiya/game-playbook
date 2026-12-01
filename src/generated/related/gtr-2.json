@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "company-of-heroes",
+    "title": "英雄连",
+    "year": 2006,
+    "score": 93
+  },
+  {
+    "slug": "the-elder-scrolls-iv-oblivion",
+    "title": "上古卷轴4：湮没",
+    "year": 2006,
+    "score": 94
+  },
+  {
+    "slug": "half-life-2-episode-two",
+    "title": "半条命2：第二章",
+    "year": 2007,
+    "score": 90
+  },
+  {
+    "slug": "portal",
+    "title": "传送门",
+    "year": 2007,
+    "score": 90
+  }
+]

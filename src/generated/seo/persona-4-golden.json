@@ -1,0 +1,132 @@
+{
+  "slug": "persona-4-golden",
+  "title": "女神异闻录4 黄金版（Persona 4 Golden）评测与 Metacritic 评分",
+  "titleEn": "Persona 4 Golden",
+  "description": "《女神异闻录4 黄金版》（Persona 4 Golden）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/persona-4-golden.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-4-golden",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "releaseYear": 2023,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/persona-4-golden/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.3,
+      "url": "https://www.ign.com/articles/2012/11/21/persona-4-golden-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/persona-4-golden-review-stay-golden/1900-6400482/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.eurogamer.net/persona-4-golden-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/persona-4-golden-review"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.rpgsite.net/review/3111-persona-4-golden-review"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://rpgamer.com/review/persona-4-golden-ps4-review/"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4.5,
+      "url": "https://rpgamer.com/review/persona-4-golden-pc-review/"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 5,
+      "url": "https://rpgamer.com/review/persona-4-golden-review/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-4-golden#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-4-golden",
+        "name": "女神异闻录4 黄金版（Persona 4 Golden）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《女神异闻录4 黄金版》（Persona 4 Golden）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-4-golden#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2012/11/21/persona-4-golden-review",
+          "https://www.gamespot.com/reviews/persona-4-golden-review-stay-golden/1900-6400482/",
+          "https://www.eurogamer.net/persona-4-golden-review",
+          "https://www.rockpapershotgun.com/persona-4-golden-review",
+          "https://www.rpgsite.net/review/3111-persona-4-golden-review",
+          "https://rpgamer.com/review/persona-4-golden-ps4-review/",
+          "https://rpgamer.com/review/persona-4-golden-pc-review/",
+          "https://rpgamer.com/review/persona-4-golden-review/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/persona-4-golden#videogame",
+        "name": "Persona 4 Golden",
+        "alternateName": "女神异闻录4 黄金版",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-4-golden",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch"
+        ],
+        "datePublished": "2023",
+        "sameAs": [
+          "https://www.metacritic.com/game/persona-4-golden/"
+        ]
+      }
+    ]
+  }
+}

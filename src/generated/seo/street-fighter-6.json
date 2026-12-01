@@ -1,0 +1,96 @@
+{
+  "slug": "street-fighter-6",
+  "title": "街头霸王6（Street Fighter 6）评测与 Metacritic 评分",
+  "titleEn": "Street Fighter 6",
+  "description": "《街头霸王6》（Street Fighter 6）是 2023 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/street-fighter-6.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2023,
+  "score": 92,
+  "metacriticUrl": "https://www.metacritic.com/game/street-fighter-6/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/street-fighter-6-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.gamespot.com/reviews/street-fighter-6-review-battle-hardened/1900-6418073/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4,
+      "url": "https://www.eurogamer.net/street-fighter-6-review-social-silly-spectacular"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/street-fighter-6-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6",
+        "name": "街头霸王6（Street Fighter 6）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《街头霸王6》（Street Fighter 6）是 2023 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/street-fighter-6-review",
+          "https://www.gamespot.com/reviews/street-fighter-6-review-battle-hardened/1900-6418073/",
+          "https://www.eurogamer.net/street-fighter-6-review-social-silly-spectacular",
+          "https://www.rockpapershotgun.com/street-fighter-6-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6#videogame",
+        "name": "Street Fighter 6",
+        "alternateName": "街头霸王6",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2023",
+        "sameAs": [
+          "https://www.metacritic.com/game/street-fighter-6/"
+        ]
+      }
+    ]
+  }
+}

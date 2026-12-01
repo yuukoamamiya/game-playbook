@@ -1,0 +1,125 @@
+{
+  "slug": "divinity-original-sin-ii",
+  "title": "神界：原罪2 评测与 Metacritic 评分",
+  "titleEn": "Divinity: Original Sin II - Definitive Edition",
+  "description": "《神界：原罪2》（Divinity: Original Sin II - Definitive Edition）是 2017 年 Nintendo Switch / PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/divinity-original-sin-ii.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii",
+  "platforms": [
+    "Nintendo Switch",
+    "PC"
+  ],
+  "releaseYear": 2017,
+  "score": 93,
+  "metacriticUrl": "https://www.metacritic.com/game/divinity-original-sin-ii-definitive-edition/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.6,
+      "url": "https://www.ign.com/articles/2018/09/01/divinity-original-sin-2-definitive-edition-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.gamespot.com/reviews/divinity-original-sin-2-review/1900-6416769/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 5,
+      "url": "https://www.eurogamer.net/divinity-original-sin-2-review"
+    },
+    {
+      "site": "rockpapershotgun",
+      "label": "Rock Paper Shotgun",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.rockpapershotgun.com/divinity-original-sin-2-review"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.rpgsite.net/review/7663-divinity-original-sin-ii-definitive-edition-console-review"
+    },
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9.6,
+      "url": "https://www.ign.com/articles/2017/09/21/divinity-original-sin-2-review"
+    },
+    {
+      "site": "rpgamer",
+      "label": "RPGamer",
+      "kind": "review",
+      "language": "en",
+      "score": 4.5,
+      "url": "https://rpgamer.com/review/divinity-original-sin-ii-review/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii",
+        "name": "神界：原罪2 评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《神界：原罪2》（Divinity: Original Sin II - Definitive Edition）是 2017 年 Nintendo Switch / PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2018/09/01/divinity-original-sin-2-definitive-edition-review",
+          "https://www.gamespot.com/reviews/divinity-original-sin-2-review/1900-6416769/",
+          "https://www.eurogamer.net/divinity-original-sin-2-review",
+          "https://www.rockpapershotgun.com/divinity-original-sin-2-review",
+          "https://www.rpgsite.net/review/7663-divinity-original-sin-ii-definitive-edition-console-review",
+          "https://www.ign.com/articles/2017/09/21/divinity-original-sin-2-review",
+          "https://rpgamer.com/review/divinity-original-sin-ii-review/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii#videogame",
+        "name": "Divinity: Original Sin II - Definitive Edition",
+        "alternateName": "神界：原罪2",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin-ii",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Nintendo Switch",
+          "PC"
+        ],
+        "datePublished": "2017",
+        "sameAs": [
+          "https://www.metacritic.com/game/divinity-original-sin-ii-definitive-edition/"
+        ]
+      }
+    ]
+  }
+}

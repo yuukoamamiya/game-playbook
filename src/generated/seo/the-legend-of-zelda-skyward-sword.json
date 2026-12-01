@@ -1,0 +1,96 @@
+{
+  "slug": "the-legend-of-zelda-skyward-sword",
+  "title": "塞尔达传说 御天之剑评测与 Metacritic 评分",
+  "titleEn": "The Legend of Zelda: Skyward Sword",
+  "description": "《塞尔达传说 御天之剑》（The Legend of Zelda: Skyward Sword）是 2011 年 Wii 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/the-legend-of-zelda-skyward-sword.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-skyward-sword",
+  "platforms": [
+    "Wii"
+  ],
+  "releaseYear": 2011,
+  "score": 93,
+  "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-skyward-sword/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2011/11/11/the-legend-of-zelda-skyward-sword-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-skyward-sword-review/1900-6345839/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/review-the-legend-of-zelda-skyward-sword-hd-a-cloud-bound-romance"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-skyward-sword-hd-review-link-to-the-past/1900-6417698/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-skyward-sword#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-skyward-sword",
+        "name": "塞尔达传说 御天之剑评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《塞尔达传说 御天之剑》（The Legend of Zelda: Skyward Sword）是 2011 年 Wii 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-skyward-sword#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2011/11/11/the-legend-of-zelda-skyward-sword-review",
+          "https://www.gamespot.com/reviews/the-legend-of-zelda-skyward-sword-review/1900-6345839/",
+          "https://www.eurogamer.net/review-the-legend-of-zelda-skyward-sword-hd-a-cloud-bound-romance",
+          "https://www.gamespot.com/reviews/the-legend-of-zelda-skyward-sword-hd-review-link-to-the-past/1900-6417698/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-skyward-sword#videogame",
+        "name": "The Legend of Zelda: Skyward Sword",
+        "alternateName": "塞尔达传说 御天之剑",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-skyward-sword",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Wii"
+        ],
+        "datePublished": "2011",
+        "sameAs": [
+          "https://www.metacritic.com/game/the-legend-of-zelda-skyward-sword/"
+        ]
+      }
+    ]
+  }
+}

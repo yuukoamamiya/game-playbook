@@ -1,0 +1,96 @@
+{
+  "slug": "world-of-warcraft-cataclysm",
+  "title": "魔兽世界：大地的裂变评测与 Metacritic 评分",
+  "titleEn": "World of Warcraft: Cataclysm",
+  "description": "《魔兽世界：大地的裂变》（World of Warcraft: Cataclysm）是 2010 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/world-of-warcraft-cataclysm.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2010,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/world-of-warcraft-cataclysm/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.ign.com/articles/2010/12/23/world-of-warcraft-cataclysm-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8.5,
+      "url": "https://www.gamespot.com/reviews/world-of-warcraft-cataclysm-review/1900-6285551/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": 10,
+      "url": "https://www.eurogamer.net/world-of-warcraft-cataclysm-review"
+    },
+    {
+      "site": "rpgsite",
+      "label": "RPG Site",
+      "kind": "review",
+      "language": "en",
+      "score": 9,
+      "url": "https://www.rpgsite.net/review/2974-world-of-warcraft-cataclysm-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm",
+        "name": "魔兽世界：大地的裂变评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《魔兽世界：大地的裂变》（World of Warcraft: Cataclysm）是 2010 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2010/12/23/world-of-warcraft-cataclysm-review",
+          "https://www.gamespot.com/reviews/world-of-warcraft-cataclysm-review/1900-6285551/",
+          "https://www.eurogamer.net/world-of-warcraft-cataclysm-review",
+          "https://www.rpgsite.net/review/2974-world-of-warcraft-cataclysm-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm#videogame",
+        "name": "World of Warcraft: Cataclysm",
+        "alternateName": "魔兽世界：大地的裂变",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-cataclysm",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2010",
+        "sameAs": [
+          "https://www.metacritic.com/game/world-of-warcraft-cataclysm/"
+        ]
+      }
+    ]
+  }
+}

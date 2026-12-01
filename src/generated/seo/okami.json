@@ -1,0 +1,87 @@
+{
+  "slug": "okami",
+  "title": "大神（Okami）评测与 Metacritic 评分",
+  "titleEn": "Okami",
+  "description": "《大神》（Okami）是 2008 年 Wii 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/okami.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami",
+  "platforms": [
+    "Wii"
+  ],
+  "releaseYear": 2008,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/okami/",
+  "sources": [
+    {
+      "site": "ign",
+      "label": "IGN",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.ign.com/articles/2008/04/11/okami-review"
+    },
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.gamespot.com/reviews/okami-review/1900-6189305/"
+    },
+    {
+      "site": "eurogamer",
+      "label": "Eurogamer",
+      "kind": "review",
+      "language": "en",
+      "score": null,
+      "url": "https://www.eurogamer.net/okami-hd-review"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami",
+        "name": "大神（Okami）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《大神》（Okami）是 2008 年 Wii 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami#videogame"
+        },
+        "citation": [
+          "https://www.ign.com/articles/2008/04/11/okami-review",
+          "https://www.gamespot.com/reviews/okami-review/1900-6189305/",
+          "https://www.eurogamer.net/okami-hd-review"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/okami#videogame",
+        "name": "Okami",
+        "alternateName": "大神",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/okami",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "Wii"
+        ],
+        "datePublished": "2008",
+        "sameAs": [
+          "https://www.metacritic.com/game/okami/"
+        ]
+      }
+    ]
+  }
+}

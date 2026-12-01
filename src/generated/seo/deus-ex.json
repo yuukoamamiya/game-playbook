@@ -1,0 +1,78 @@
+{
+  "slug": "deus-ex",
+  "title": "杀出重围（Deus Ex）评测与 Metacritic 评分",
+  "titleEn": "Deus Ex",
+  "description": "《杀出重围》（Deus Ex）是 2000 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、Unwinnable 的中文评测与专题译文。",
+  "intro": "",
+  "image": "/img/reviews-webp/deus-ex.webp",
+  "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex",
+  "platforms": [
+    "PC"
+  ],
+  "releaseYear": 2000,
+  "score": 90,
+  "metacriticUrl": "https://www.metacritic.com/game/deus-ex/",
+  "sources": [
+    {
+      "site": "gamespot",
+      "label": "GameSpot",
+      "kind": "review",
+      "language": "en",
+      "score": 8.2,
+      "url": "https://www.gamespot.com/reviews/deus-ex-review/1900-2595408/"
+    },
+    {
+      "site": "unwinnable",
+      "label": "Unwinnable",
+      "kind": "essay",
+      "language": "en",
+      "score": null,
+      "url": "https://unwinnable.com/2019/03/26/replaying-deus-ex-19-years-later-113/"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex#webpage",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex",
+        "name": "杀出重围（Deus Ex）评测与 Metacritic 评分 | Playbook 游戏档案",
+        "description": "《杀出重围》（Deus Ex）是 2000 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、Unwinnable 的中文评测与专题译文。",
+        "inLanguage": "zh-Hans",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Playbook 游戏档案",
+          "url": "https://game-playbook.amamiyayuuko.com/"
+        },
+        "mainEntity": {
+          "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex#videogame"
+        },
+        "citation": [
+          "https://www.gamespot.com/reviews/deus-ex-review/1900-2595408/",
+          "https://unwinnable.com/2019/03/26/replaying-deus-ex-19-years-later-113/"
+        ]
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex#videogame",
+        "name": "Deus Ex",
+        "alternateName": "杀出重围",
+        "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex",
+        "inLanguage": "zh-Hans",
+        "gamePlatform": [
+          "PC"
+        ],
+        "datePublished": "2000",
+        "sameAs": [
+          "https://www.metacritic.com/game/deus-ex/"
+        ]
+      }
+    ]
+  }
+}
