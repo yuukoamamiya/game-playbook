@@ -1,26 +1,14 @@
 [
   {
-    "slug": "metroid-dread",
-    "title": "银河战士 生存恐惧",
-    "year": 2021,
-    "score": 88
-  },
-  {
-    "slug": "persona-5",
-    "title": "女神异闻录5",
-    "year": 2022,
+    "slug": "world-of-goo",
+    "title": "粘粘世界",
+    "year": 2008,
     "score": 94
   },
   {
-    "slug": "hades",
-    "title": "哈迪斯",
-    "year": 2020,
-    "score": 93
-  },
-  {
-    "slug": "ori-and-the-will-of-the-wisps",
-    "title": "奥日与精灵意志",
-    "year": 2020,
-    "score": 93
+    "slug": "pushmo",
+    "title": "推拉方块",
+    "year": 2011,
+    "score": 90
   }
 ]

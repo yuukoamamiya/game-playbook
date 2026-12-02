@@ -1,26 +1,26 @@
 [
   {
-    "slug": "the-longest-journey",
-    "title": "最长的旅程",
-    "year": 2000,
-    "score": 91
-  },
-  {
-    "slug": "the-operative-no-one-lives-forever",
-    "title": "无人永生",
-    "year": 2000,
-    "score": 91
-  },
-  {
-    "slug": "deus-ex",
-    "title": "杀出重围",
-    "year": 2000,
+    "slug": "the-sims-2",
+    "title": "模拟人生2",
+    "year": 2004,
     "score": 90
   },
   {
-    "slug": "nhl-2001",
-    "title": "NHL 2001",
-    "year": 2000,
+    "slug": "sid-meiers-alpha-centauri",
+    "title": "席德·梅尔的半人马座阿尔法星",
+    "year": 1999,
+    "score": 92
+  },
+  {
+    "slug": "unreal-tournament-1999",
+    "title": "虚幻竞技场",
+    "year": 1999,
+    "score": 92
+  },
+  {
+    "slug": "sid-meiers-civilization-iii",
+    "title": "文明III",
+    "year": 2001,
     "score": 90
   }
 ]

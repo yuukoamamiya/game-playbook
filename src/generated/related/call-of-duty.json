@@ -1,26 +1,8 @@
 [
   {
-    "slug": "tom-clancys-splinter-cell",
-    "title": "汤姆·克兰西的细胞分裂",
-    "year": 2003,
-    "score": 91
-  },
-  {
-    "slug": "star-wars-knights-of-the-old-republic",
-    "title": "星球大战：旧共和国武士",
-    "year": 2003,
-    "score": 93
-  },
-  {
-    "slug": "grand-theft-auto-vice-city",
-    "title": "侠盗猎车手：罪恶都市",
-    "year": 2003,
-    "score": 94
-  },
-  {
-    "slug": "medal-of-honor-allied-assault",
-    "title": "荣誉勋章：联合袭击",
-    "year": 2002,
-    "score": 91
+    "slug": "call-of-duty-4-modern-warfare",
+    "title": "使命召唤4：现代战争",
+    "year": 2007,
+    "score": 92
   }
 ]

@@ -1,26 +1,8 @@
 [
   {
-    "slug": "bioshock",
-    "title": "生化奇兵",
-    "year": 2007,
-    "score": 96
-  },
-  {
-    "slug": "call-of-duty-4-modern-warfare",
-    "title": "使命召唤4：现代战争",
-    "year": 2007,
-    "score": 92
-  },
-  {
-    "slug": "team-fortress-2",
-    "title": "军团要塞2",
-    "year": 2007,
-    "score": 92
-  },
-  {
-    "slug": "crysis",
-    "title": "孤岛危机",
-    "year": 2007,
+    "slug": "metroid-prime-trilogy",
+    "title": "银河战士 Prime 三部曲",
+    "year": 2009,
     "score": 91
   }
 ]

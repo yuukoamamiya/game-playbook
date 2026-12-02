@@ -1,26 +1,26 @@
 [
   {
-    "slug": "inside",
-    "title": "囚禁",
-    "year": 2018,
+    "slug": "blue-prince",
+    "title": "Blue Prince",
+    "year": 2025,
+    "score": 92
+  },
+  {
+    "slug": "against-the-storm",
+    "title": "风暴之城",
+    "year": 2023,
     "score": 91
   },
   {
-    "slug": "sonic-mania",
-    "title": "索尼克 狂欢",
-    "year": 2018,
-    "score": 91
-  },
-  {
-    "slug": "super-smash-bros-ultimate",
-    "title": "任天堂明星大乱斗 特别版",
-    "year": 2018,
-    "score": 93
-  },
-  {
-    "slug": "hollow-knight",
-    "title": "空洞骑士",
-    "year": 2018,
+    "slug": "balatro",
+    "title": "小丑牌",
+    "year": 2024,
     "score": 90
+  },
+  {
+    "slug": "rayman-legends",
+    "title": "雷曼 传奇",
+    "year": 2013,
+    "score": 92
   }
 ]

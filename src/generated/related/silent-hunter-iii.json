@@ -1,26 +1,26 @@
 [
   {
-    "slug": "battlefield-2",
-    "title": "战地2",
-    "year": 2005,
+    "slug": "star-wars-rogue-leader-rogue-squadron-ii",
+    "title": "星球大战 侠盗中队II：Rogue Leader",
+    "year": 2001,
+    "score": 90
+  },
+  {
+    "slug": "freespace-2",
+    "title": "自由空间2",
+    "year": 1999,
     "score": 91
   },
   {
-    "slug": "tom-clancys-splinter-cell-chaos-theory",
-    "title": "汤姆·克兰西的细胞分裂：混沌理论",
-    "year": 2005,
-    "score": 92
+    "slug": "ace-combat-8-wings-of-theve",
+    "title": "空战奇兵8 希孚之翼",
+    "year": 2026,
+    "score": 87
   },
   {
-    "slug": "grand-theft-auto-san-andreas",
-    "title": "侠盗猎车手：圣安地列斯",
-    "year": 2005,
-    "score": 93
-  },
-  {
-    "slug": "sid-meiers-civilization-iv",
-    "title": "席德·梅尔的文明IV",
-    "year": 2005,
-    "score": 94
+    "slug": "forza-horizon-6",
+    "title": "极限竞速：地平线 6",
+    "year": 2026,
+    "score": 90
   }
 ]

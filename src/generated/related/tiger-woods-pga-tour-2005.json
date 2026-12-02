@@ -1,26 +1,26 @@
 [
   {
-    "slug": "rome-total-war",
-    "title": "罗马：全面战争",
-    "year": 2004,
-    "score": 92
+    "slug": "forza-horizon-5",
+    "title": "极限竞速：地平线 5",
+    "year": 2021,
+    "score": 91
   },
   {
-    "slug": "the-chronicles-of-riddick-escape-from-butcher-bay",
-    "title": "星际传奇：逃离屠夫湾",
-    "year": 2004,
+    "slug": "freespace-2",
+    "title": "自由空间2",
+    "year": 1999,
+    "score": 91
+  },
+  {
+    "slug": "microsoft-flight-simulator",
+    "title": "微软飞行模拟",
+    "year": 2020,
+    "score": 91
+  },
+  {
+    "slug": "forza-horizon-6",
+    "title": "极限竞速：地平线 6",
+    "year": 2026,
     "score": 90
-  },
-  {
-    "slug": "the-sims-2",
-    "title": "模拟人生2",
-    "year": 2004,
-    "score": 90
-  },
-  {
-    "slug": "unreal-tournament-2004",
-    "title": "虚幻竞技场2004",
-    "year": 2004,
-    "score": 93
   }
 ]

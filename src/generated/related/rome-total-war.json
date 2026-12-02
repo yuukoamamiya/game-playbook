@@ -1,26 +1,26 @@
 [
   {
-    "slug": "tiger-woods-pga-tour-2005",
-    "title": "泰格·伍兹 PGA 巡回赛 2005",
-    "year": 2004,
-    "score": 91
-  },
-  {
-    "slug": "unreal-tournament-2004",
-    "title": "虚幻竞技场2004",
-    "year": 2004,
-    "score": 93
-  },
-  {
-    "slug": "world-of-warcraft",
-    "title": "魔兽世界",
-    "year": 2004,
-    "score": 93
-  },
-  {
-    "slug": "the-chronicles-of-riddick-escape-from-butcher-bay",
-    "title": "星际传奇：逃离屠夫湾",
-    "year": 2004,
+    "slug": "empire-total-war",
+    "title": "帝国：全面战争",
+    "year": 2009,
     "score": 90
+  },
+  {
+    "slug": "total-war-shogun-2",
+    "title": "全面战争：幕府将军2",
+    "year": 2011,
+    "score": 90
+  },
+  {
+    "slug": "warcraft-iii-reign-of-chaos",
+    "title": "魔兽争霸 III：混乱之治",
+    "year": 2002,
+    "score": 92
+  },
+  {
+    "slug": "company-of-heroes",
+    "title": "英雄连",
+    "year": 2006,
+    "score": 93
   }
 ]

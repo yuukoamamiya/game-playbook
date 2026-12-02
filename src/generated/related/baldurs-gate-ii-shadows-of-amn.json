@@ -1,26 +1,26 @@
 [
   {
-    "slug": "tony-hawks-pro-skater-2",
-    "title": "托尼·霍克职业滑板2",
-    "year": 2000,
-    "score": 95
-  },
-  {
-    "slug": "the-sims",
-    "title": "模拟人生",
-    "year": 2000,
-    "score": 92
-  },
-  {
-    "slug": "the-longest-journey",
-    "title": "最长的旅程",
-    "year": 2000,
+    "slug": "baldurs-gate",
+    "title": "博德之门",
+    "year": 1998,
     "score": 91
   },
   {
-    "slug": "the-operative-no-one-lives-forever",
-    "title": "无人永生",
-    "year": 2000,
-    "score": 91
+    "slug": "baldurs-gate-3",
+    "title": "博德之门3",
+    "year": 2023,
+    "score": 96
+  },
+  {
+    "slug": "mass-effect-2",
+    "title": "质量效应2",
+    "year": 2010,
+    "score": 94
+  },
+  {
+    "slug": "the-elder-scrolls-iv-oblivion",
+    "title": "上古卷轴4：湮没",
+    "year": 2006,
+    "score": 94
   }
 ]

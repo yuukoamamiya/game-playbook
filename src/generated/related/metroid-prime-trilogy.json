@@ -1,26 +1,26 @@
 [
   {
-    "slug": "okami",
-    "title": "大神",
-    "year": 2008,
+    "slug": "metroid-prime-3-corruption",
+    "title": "银河战士 Prime 3：堕落",
+    "year": 2007,
     "score": 90
   },
   {
-    "slug": "xenoblade-chronicles",
-    "title": "异度神剑",
-    "year": 2010,
+    "slug": "metroid-prime-2-echoes",
+    "title": "银河战士 Prime 2：回声",
+    "year": 2004,
     "score": 92
   },
   {
-    "slug": "super-smash-bros-brawl",
-    "title": "任天堂明星大乱斗X",
-    "year": 2008,
-    "score": 93
+    "slug": "metroid-fusion",
+    "title": "银河战士 融合",
+    "year": 2002,
+    "score": 92
   },
   {
-    "slug": "world-of-goo",
-    "title": "粘粘世界",
-    "year": 2008,
-    "score": 94
+    "slug": "metroid-prime",
+    "title": "银河战士 Prime",
+    "year": 2002,
+    "score": 97
   }
 ]

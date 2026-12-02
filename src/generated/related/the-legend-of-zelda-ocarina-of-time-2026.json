@@ -1,26 +1,26 @@
 [
   {
-    "slug": "resident-evil-2-deluxe-edition",
-    "title": "生化危机2 豪华版",
-    "year": 2026,
-    "score": 93
+    "slug": "the-legend-of-zelda-echoes-of-wisdom",
+    "title": "塞尔达传说 智慧的再现",
+    "year": 2024,
+    "score": 85
   },
   {
-    "slug": "resident-evil-requiem",
-    "title": "生化危机：安魂曲",
-    "year": 2026,
-    "score": 92
+    "slug": "the-legend-of-zelda-tears-of-the-kingdom",
+    "title": "塞尔达传说 王国之泪",
+    "year": 2023,
+    "score": 96
   },
   {
-    "slug": "mina-the-hollower",
-    "title": "挖掘者米娜",
-    "year": 2026,
-    "score": 90
+    "slug": "the-legend-of-zelda-links-awakening",
+    "title": "塞尔达传说 织梦岛",
+    "year": 2019,
+    "score": 87
   },
   {
-    "slug": "onimusha-way-of-the-sword",
-    "title": "鬼武者：剑之道",
-    "year": 2026,
-    "score": 90
+    "slug": "the-legend-of-zelda-breath-of-the-wild",
+    "title": "塞尔达传说：旷野之息",
+    "year": 2017,
+    "score": 97
   }
 ]

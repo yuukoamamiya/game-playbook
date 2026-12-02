@@ -1,26 +1,26 @@
 [
   {
-    "slug": "tetris-effect",
-    "title": "俄罗斯方块效应",
-    "year": 2021,
-    "score": 94
+    "slug": "metroid-prime-trilogy",
+    "title": "银河战士 Prime 三部曲",
+    "year": 2009,
+    "score": 91
   },
   {
-    "slug": "13-sentinels-aegis-rim",
-    "title": "十三机兵防卫圈",
-    "year": 2022,
-    "score": 88
-  },
-  {
-    "slug": "animal-crossing-new-horizons",
-    "title": "集合啦！动物森友会",
-    "year": 2020,
+    "slug": "metroid-prime-3-corruption",
+    "title": "银河战士 Prime 3：堕落",
+    "year": 2007,
     "score": 90
   },
   {
-    "slug": "chained-echoes",
-    "title": "锁链回声",
-    "year": 2022,
-    "score": 90
+    "slug": "metroid-prime-2-echoes",
+    "title": "银河战士 Prime 2：回声",
+    "year": 2004,
+    "score": 92
+  },
+  {
+    "slug": "metroid-fusion",
+    "title": "银河战士 融合",
+    "year": 2002,
+    "score": 92
   }
 ]

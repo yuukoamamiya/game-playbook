@@ -1,26 +1,26 @@
 [
   {
-    "slug": "god-of-war",
-    "title": "战神",
-    "year": 2022,
+    "slug": "elden-ring-shadow-of-the-erdtree",
+    "title": "艾尔登法环：黄金树幽影",
+    "year": 2024,
+    "score": 92
+  },
+  {
+    "slug": "mass-effect-2",
+    "title": "质量效应2",
+    "year": 2010,
+    "score": 94
+  },
+  {
+    "slug": "the-elder-scrolls-v-skyrim",
+    "title": "上古卷轴5：天际",
+    "year": 2011,
+    "score": 94
+  },
+  {
+    "slug": "grand-theft-auto-iii",
+    "title": "侠盗猎车手 III",
+    "year": 2002,
     "score": 93
-  },
-  {
-    "slug": "the-stanley-parable",
-    "title": "斯坦利的寓言",
-    "year": 2022,
-    "score": 90
-  },
-  {
-    "slug": "vampire-survivors",
-    "title": "吸血鬼幸存者",
-    "year": 2022,
-    "score": 86
-  },
-  {
-    "slug": "baldurs-gate-3",
-    "title": "博德之门3",
-    "year": 2023,
-    "score": 96
   }
 ]

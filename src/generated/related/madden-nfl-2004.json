@@ -1,26 +1,26 @@
 [
   {
-    "slug": "soulcalibur-ii",
-    "title": "灵魂能力II",
-    "year": 2003,
-    "score": 93
+    "slug": "madden-nfl-2005",
+    "title": "麦登橄榄球2005",
+    "year": 2004,
+    "score": 90
   },
   {
-    "slug": "viewtiful-joe",
-    "title": "红侠乔伊",
-    "year": 2003,
-    "score": 93
-  },
-  {
-    "slug": "prince-of-persia-the-sands-of-time",
-    "title": "波斯王子：时之沙",
-    "year": 2003,
+    "slug": "nfl-2k3",
+    "title": "NFL 2K3",
+    "year": 2002,
     "score": 92
   },
   {
-    "slug": "ssx-3",
-    "title": "SSX 3",
-    "year": 2003,
-    "score": 92
+    "slug": "forza-horizon-5",
+    "title": "极限竞速：地平线 5",
+    "year": 2021,
+    "score": 91
+  },
+  {
+    "slug": "freespace-2",
+    "title": "自由空间2",
+    "year": 1999,
+    "score": 91
   }
 ]

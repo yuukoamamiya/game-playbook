@@ -1,26 +1,26 @@
 [
   {
-    "slug": "the-witcher-3-wild-hunt",
-    "title": "巫师3：狂猎",
-    "year": 2015,
-    "score": 93
-  },
-  {
-    "slug": "grand-theft-auto-v",
-    "title": "侠盗猎车手V",
-    "year": 2015,
-    "score": 96
-  },
-  {
-    "slug": "the-witcher-3-wild-hunt-blood-and-wine",
-    "title": "巫师3：狂猎－血与酒",
-    "year": 2016,
+    "slug": "chrono-trigger",
+    "title": "时空之轮",
+    "year": 2008,
     "score": 92
   },
   {
-    "slug": "dark-souls-ii",
-    "title": "黑暗之魂2",
-    "year": 2014,
-    "score": 91
+    "slug": "final-fantasy-vi",
+    "title": "最终幻想VI",
+    "year": 2007,
+    "score": 92
+  },
+  {
+    "slug": "metaphor-refantazio",
+    "title": "暗喻幻想：ReFantazio",
+    "year": 2024,
+    "score": 92
+  },
+  {
+    "slug": "trails-in-the-sky-2nd-chapter",
+    "title": "英雄传说 空之轨迹SC",
+    "year": 2026,
+    "score": 92
   }
 ]

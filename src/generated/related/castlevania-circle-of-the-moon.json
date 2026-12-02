@@ -1,26 +1,26 @@
 [
   {
-    "slug": "golden-sun",
-    "title": "黄金太阳",
-    "year": 2001,
+    "slug": "castlevania-aria-of-sorrow",
+    "title": "恶魔城 晓月圆舞曲",
+    "year": 2003,
     "score": 91
   },
   {
-    "slug": "tony-hawks-pro-skater-3",
-    "title": "托尼·霍克职业滑板3",
-    "year": 2001,
+    "slug": "hollow-knight-silksong",
+    "title": "空洞骑士：丝之歌",
+    "year": 2025,
     "score": 91
   },
   {
-    "slug": "advance-wars",
-    "title": "高级战争",
-    "year": 2001,
-    "score": 92
+    "slug": "animal-well",
+    "title": "动物井",
+    "year": 2024,
+    "score": 90
   },
   {
-    "slug": "mario-kart-super-circuit",
-    "title": "马力欧卡丁车 超级赛道",
-    "year": 2001,
-    "score": 93
+    "slug": "hollow-knight",
+    "title": "空洞骑士",
+    "year": 2018,
+    "score": 90
   }
 ]

@@ -7,6 +7,8 @@ import {numberValue} from './data-store.mjs';
 import {getSources, mediaLabels} from './media-sources.mjs';
 import {readGameDocuments, translatedTabs} from './content-manifest.mjs';
 import {compareText} from './lib/csv.mjs';
+import {assignSeries} from './lib/game-series.mjs';
+import {buildRelatedContext, relatedGames} from './lib/related-games.mjs';
 import {siteUrl, siteLanguage, siteTitle} from './lib/site.mjs';
 // The merge implementation lives in src/lib so the site, sidebars and tests all
 // share one definition. Node 22.6+ strips the type annotations on import.
@@ -137,31 +139,6 @@ function buildSchema(game, {url, title, description}) {
   };
 }
 
-function relatedGames(game, pages) {
-  const others = pages.filter((candidate) => candidate.slug !== game.slug);
-  const sharesPlatform = (candidate) => candidate.platforms.some(
-    (platform) => game.platforms.includes(platform),
-  );
-  const rank = (left, right) => {
-    const yearDelta = Math.abs((left.releaseYear ?? 9999) - (game.releaseYear ?? 9999))
-      - Math.abs((right.releaseYear ?? 9999) - (game.releaseYear ?? 9999));
-    if (yearDelta !== 0) return yearDelta;
-    const scoreDelta = Math.abs((left.score ?? 0) - (game.score ?? 0))
-      - Math.abs((right.score ?? 0) - (game.score ?? 0));
-    if (scoreDelta !== 0) return scoreDelta;
-    return compareText(left.slug, right.slug);
-  };
-
-  const samePlatform = others.filter(sharesPlatform).sort(rank);
-  const rest = others.filter((candidate) => !sharesPlatform(candidate)).sort(rank);
-  return [...samePlatform, ...rest].slice(0, 4).map((candidate) => ({
-    slug: candidate.slug,
-    title: candidate.title,
-    year: candidate.releaseYear,
-    score: candidate.score,
-  }));
-}
-
 const rows = JSON.parse(await readFile(dataPath, 'utf8'));
 const intros = await readIntros();
 const {translations, media} = await readTranslations();
@@ -177,6 +154,7 @@ const games = rows
       title: translation?.title || row.title,
       versionTitle: row.title,
       platform: row.platform,
+      genre: row.genre || '',
       score: numberValue(row.metacritic_score),
       releaseYear: numberValue(row.release_year),
       metacriticUrl: row.metacritic_url,
@@ -192,9 +170,12 @@ const games = rows
 // Sort by score, then by the ASCII slug so the output is identical on every
 // platform (localeCompare on CJK titles differs between Windows and Linux).
 games.sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || compareText(a.slug, b.slug));
-// Only ship fields the front end reads. sourceSlug/versionTitle stay in memory
-// for the per-page version table below, but are not duplicated into games.json.
-const frontEndGames = games.map(({sourceSlug: _sourceSlug, versionTitle: _versionTitle, ...game}) => game);
+// Only ship fields the front end reads. sourceSlug/versionTitle/genre stay in
+// memory for the version table and the related-game ranking, but are not
+// duplicated into games.json.
+const frontEndGames = games.map(
+  ({sourceSlug: _sourceSlug, versionTitle: _versionTitle, genre: _genre, ...game}) => game,
+);
 await writeFile(outputPath, `${JSON.stringify(frontEndGames, null, 2)}\n`, 'utf8');
 
 // Merge platform records once, then reuse the result for SEO metadata, the
@@ -203,6 +184,17 @@ await writeFile(outputPath, `${JSON.stringify(frontEndGames, null, 2)}\n`, 'utf8
 // become public URLs.
 const pages = mergeGames(games).filter((game) => translations.has(game.slug));
 const pageEntries = [];
+
+// 相关游戏需要的三组上下文都只算一次。
+const genreBySlug = new Map();
+for (const game of games) {
+  if (game.genre && !genreBySlug.has(game.slug)) genreBySlug.set(game.slug, game.genre);
+}
+const relatedContext = buildRelatedContext(
+  pages,
+  assignSeries(pages.map((game) => ({slug: game.slug, title: game.versionTitle || game.title}))),
+  genreBySlug,
+);
 
 // Per-page slices so the front end can dynamically import one page's data
 // instead of the full catalog. Contract: src/generated/<kind>/<pageSlug>.json
@@ -284,7 +276,7 @@ for (const game of pages) {
 
   await writeFile(
     resolve(relatedDir, `${game.slug}.json`),
-    `${JSON.stringify(relatedGames(game, pages), null, 2)}\n`,
+    `${JSON.stringify(relatedGames(game, pages, relatedContext), null, 2)}\n`,
     'utf8',
   );
 }

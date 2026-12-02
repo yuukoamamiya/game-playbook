@@ -1,26 +1,26 @@
 [
   {
-    "slug": "castlevania-circle-of-the-moon",
-    "title": "恶魔城 月轮",
-    "year": 2001,
+    "slug": "clair-obscur-expedition-33",
+    "title": "光与影：33号远征队",
+    "year": 2025,
     "score": 91
   },
   {
-    "slug": "tony-hawks-pro-skater-3",
-    "title": "托尼·霍克职业滑板3",
-    "year": 2001,
+    "slug": "dragon-quest-xi",
+    "title": "勇者斗恶龙XI",
+    "year": 2019,
     "score": 91
   },
   {
-    "slug": "advance-wars",
-    "title": "高级战争",
-    "year": 2001,
+    "slug": "chained-echoes",
+    "title": "锁链回声",
+    "year": 2022,
+    "score": 90
+  },
+  {
+    "slug": "chrono-trigger",
+    "title": "时空之轮",
+    "year": 2008,
     "score": 92
-  },
-  {
-    "slug": "mario-kart-super-circuit",
-    "title": "马力欧卡丁车 超级赛道",
-    "year": 2001,
-    "score": 93
   }
 ]

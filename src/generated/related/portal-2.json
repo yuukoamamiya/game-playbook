@@ -1,26 +1,8 @@
 [
   {
-    "slug": "the-elder-scrolls-v-skyrim",
-    "title": "上古卷轴5：天际",
-    "year": 2011,
-    "score": 94
-  },
-  {
-    "slug": "minecraft",
-    "title": "我的世界",
-    "year": 2011,
-    "score": 93
-  },
-  {
-    "slug": "batman-arkham-city",
-    "title": "蝙蝠侠：阿卡姆之城",
-    "year": 2011,
-    "score": 91
-  },
-  {
-    "slug": "deus-ex-human-revolution",
-    "title": "杀出重围：人类革命",
-    "year": 2011,
+    "slug": "portal",
+    "title": "传送门",
+    "year": 2007,
     "score": 90
   }
 ]

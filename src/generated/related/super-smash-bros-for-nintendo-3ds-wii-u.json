@@ -1,26 +1,26 @@
 [
   {
-    "slug": "bayonetta-2",
-    "title": "猎天使魔女2",
-    "year": 2014,
-    "score": 92
-  },
-  {
-    "slug": "rayman-legends",
-    "title": "雷曼 传奇",
-    "year": 2013,
-    "score": 92
-  },
-  {
-    "slug": "mother-2",
-    "title": "地球冒险2",
-    "year": 2013,
-    "score": 91
-  },
-  {
-    "slug": "super-mario-3d-world",
-    "title": "超级马力欧 3D世界",
-    "year": 2013,
+    "slug": "super-smash-bros-ultimate",
+    "title": "任天堂明星大乱斗 特别版",
+    "year": 2018,
     "score": 93
+  },
+  {
+    "slug": "super-smash-bros-brawl",
+    "title": "任天堂明星大乱斗X",
+    "year": 2008,
+    "score": 93
+  },
+  {
+    "slug": "super-smash-bros-melee",
+    "title": "任天堂明星大乱斗DX",
+    "year": 2001,
+    "score": 92
+  },
+  {
+    "slug": "street-fighter-6",
+    "title": "街头霸王6",
+    "year": 2023,
+    "score": 92
   }
 ]

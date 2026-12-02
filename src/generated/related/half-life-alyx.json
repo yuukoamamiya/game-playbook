@@ -1,26 +1,20 @@
 [
   {
-    "slug": "hades",
-    "title": "哈迪斯",
-    "year": 2020,
-    "score": 93
+    "slug": "half-life-2-episode-two",
+    "title": "半条命2：第二章",
+    "year": 2007,
+    "score": 90
   },
   {
-    "slug": "crusader-kings-iii",
-    "title": "十字军之王3",
-    "year": 2020,
-    "score": 91
+    "slug": "half-life-2",
+    "title": "半条命2",
+    "year": 2004,
+    "score": 96
   },
   {
-    "slug": "microsoft-flight-simulator",
-    "title": "微软飞行模拟",
-    "year": 2020,
-    "score": 91
-  },
-  {
-    "slug": "spelunky-2",
-    "title": "洞穴探险2",
-    "year": 2020,
-    "score": 91
+    "slug": "half-life",
+    "title": "半条命",
+    "year": 1998,
+    "score": 96
   }
 ]

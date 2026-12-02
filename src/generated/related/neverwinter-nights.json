@@ -1,26 +1,26 @@
 [
   {
-    "slug": "medal-of-honor-allied-assault",
-    "title": "荣誉勋章：联合袭击",
-    "year": 2002,
+    "slug": "baldurs-gate",
+    "title": "博德之门",
+    "year": 1998,
     "score": 91
   },
   {
-    "slug": "no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way",
-    "title": "无人永生2：挡在 H.A.R.M. 路上的间谍",
-    "year": 2002,
+    "slug": "disco-elysium",
+    "title": "极乐迪斯科",
+    "year": 2019,
     "score": 91
   },
   {
-    "slug": "freedom-force",
-    "title": "自由力量",
-    "year": 2002,
-    "score": 90
+    "slug": "dragon-age-origins",
+    "title": "龙腾世纪：起源",
+    "year": 2009,
+    "score": 91
   },
   {
-    "slug": "warcraft-iii-reign-of-chaos",
-    "title": "魔兽争霸 III：混乱之治",
-    "year": 2002,
-    "score": 92
+    "slug": "fallout-3",
+    "title": "辐射3",
+    "year": 2008,
+    "score": 91
   }
 ]

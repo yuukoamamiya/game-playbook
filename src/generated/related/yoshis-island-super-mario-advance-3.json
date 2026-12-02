@@ -1,26 +1,26 @@
 [
   {
-    "slug": "metroid-fusion",
-    "title": "银河战士 融合",
-    "year": 2002,
-    "score": 92
+    "slug": "inside",
+    "title": "囚禁",
+    "year": 2018,
+    "score": 91
   },
   {
-    "slug": "super-mario-world-super-mario-advance-2",
-    "title": "超级马力欧A2 超级马力欧世界",
-    "year": 2002,
-    "score": 92
+    "slug": "shovel-knight",
+    "title": "铲子骑士",
+    "year": 2017,
+    "score": 91
   },
   {
-    "slug": "the-legend-of-zelda-a-link-to-the-past-four-swords",
-    "title": "塞尔达传说 众神的三角力量与四支剑",
-    "year": 2002,
-    "score": 95
+    "slug": "sonic-mania",
+    "title": "索尼克 狂欢",
+    "year": 2018,
+    "score": 91
   },
   {
-    "slug": "castlevania-aria-of-sorrow",
-    "title": "恶魔城 晓月圆舞曲",
-    "year": 2003,
+    "slug": "spelunky-2",
+    "title": "洞穴探险2",
+    "year": 2020,
     "score": 91
   }
 ]

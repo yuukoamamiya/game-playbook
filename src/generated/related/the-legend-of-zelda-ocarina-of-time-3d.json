@@ -1,26 +1,26 @@
 [
   {
-    "slug": "pushmo",
-    "title": "推拉方块",
+    "slug": "the-legend-of-zelda-skyward-sword",
+    "title": "塞尔达传说 御天之剑",
     "year": 2011,
-    "score": 90
-  },
-  {
-    "slug": "super-mario-3d-land",
-    "title": "超级马力欧 3D乐园",
-    "year": 2011,
-    "score": 90
-  },
-  {
-    "slug": "fire-emblem-awakening",
-    "title": "火焰之纹章 觉醒",
-    "year": 2013,
-    "score": 92
+    "score": 93
   },
   {
     "slug": "the-legend-of-zelda-a-link-between-worlds",
     "title": "塞尔达传说 众神的三角力量2",
     "year": 2013,
     "score": 91
+  },
+  {
+    "slug": "the-legend-of-zelda-the-wind-waker-hd",
+    "title": "塞尔达传说 风之杖HD",
+    "year": 2013,
+    "score": 90
+  },
+  {
+    "slug": "the-legend-of-zelda-phantom-hourglass",
+    "title": "塞尔达传说 幻影沙漏",
+    "year": 2007,
+    "score": 90
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "slug": "metaphor-refantazio",
-    "title": "暗喻幻想：ReFantazio",
-    "year": 2024,
+    "slug": "elden-ring",
+    "title": "艾尔登法环",
+    "year": 2022,
+    "score": 94
+  },
+  {
+    "slug": "the-witcher-3-wild-hunt-blood-and-wine",
+    "title": "巫师3：狂猎－血与酒",
+    "year": 2016,
     "score": 92
   },
   {
-    "slug": "satisfactory",
-    "title": "幸福工厂",
-    "year": 2024,
-    "score": 91
+    "slug": "xenoblade-chronicles",
+    "title": "异度神剑",
+    "year": 2010,
+    "score": 92
   },
   {
-    "slug": "tekken-8",
-    "title": "铁拳8",
-    "year": 2024,
-    "score": 91
-  },
-  {
-    "slug": "ufo-50",
-    "title": "UFO 50",
-    "year": 2024,
+    "slug": "dark-souls-ii",
+    "title": "黑暗之魂2",
+    "year": 2014,
     "score": 91
   }
 ]

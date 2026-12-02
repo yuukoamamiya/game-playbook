@@ -1,14 +1,8 @@
 [
   {
-    "slug": "age-of-empires-ii-the-age-of-kings",
-    "title": "帝国时代2：帝王时代",
-    "year": 1999,
-    "score": 92
-  },
-  {
-    "slug": "system-shock-2",
-    "title": "网络奇兵2",
-    "year": 1999,
+    "slug": "the-sims",
+    "title": "模拟人生",
+    "year": 2000,
     "score": 92
   },
   {
@@ -18,9 +12,15 @@
     "score": 92
   },
   {
-    "slug": "freespace-2",
-    "title": "自由空间2",
-    "year": 1999,
-    "score": 91
+    "slug": "sid-meiers-civilization-iii",
+    "title": "文明III",
+    "year": 2001,
+    "score": 90
+  },
+  {
+    "slug": "galactic-civilizations-ii-twilight-of-the-arnor",
+    "title": "银河文明 II：阿诺的黄昏",
+    "year": 2008,
+    "score": 92
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "slug": "fallout-3",
-    "title": "辐射3",
-    "year": 2008,
+    "slug": "galactic-civilizations-ii-dark-avatar",
+    "title": "银河文明 II：黑暗化身",
+    "year": 2007,
     "score": 91
   },
   {
-    "slug": "world-of-warcraft-wrath-of-the-lich-king",
-    "title": "魔兽世界：巫妖王之怒",
-    "year": 2008,
-    "score": 91
+    "slug": "sid-meiers-alpha-centauri",
+    "title": "席德·梅尔的半人马座阿尔法星",
+    "year": 1999,
+    "score": 92
   },
   {
-    "slug": "grand-theft-auto-iv",
-    "title": "侠盗猎车手 IV",
-    "year": 2008,
+    "slug": "sid-meiers-civilization-iii",
+    "title": "文明III",
+    "year": 2001,
     "score": 90
   },
   {
-    "slug": "world-of-goo",
-    "title": "粘粘世界",
-    "year": 2008,
+    "slug": "sid-meiers-civilization-iv",
+    "title": "席德·梅尔的文明IV",
+    "year": 2005,
     "score": 94
   }
 ]

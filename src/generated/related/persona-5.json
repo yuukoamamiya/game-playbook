@@ -1,26 +1,26 @@
 [
   {
-    "slug": "chained-echoes",
-    "title": "锁链回声",
-    "year": 2022,
+    "slug": "persona-4-golden",
+    "title": "女神异闻录4 黄金版",
+    "year": 2023,
     "score": 90
   },
   {
-    "slug": "13-sentinels-aegis-rim",
-    "title": "十三机兵防卫圈",
-    "year": 2022,
-    "score": 88
+    "slug": "chrono-trigger",
+    "title": "时空之轮",
+    "year": 2008,
+    "score": 92
   },
   {
-    "slug": "mario-plus-rabbids-sparks-of-hope",
-    "title": "马力欧+疯狂兔子 星耀之愿",
-    "year": 2022,
-    "score": 85
+    "slug": "final-fantasy-vi",
+    "title": "最终幻想VI",
+    "year": 2007,
+    "score": 92
   },
   {
-    "slug": "triangle-strategy",
-    "title": "三角战略",
-    "year": 2022,
-    "score": 83
+    "slug": "metaphor-refantazio",
+    "title": "暗喻幻想：ReFantazio",
+    "year": 2024,
+    "score": 92
   }
 ]

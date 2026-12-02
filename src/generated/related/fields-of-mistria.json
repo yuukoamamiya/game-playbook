@@ -1,26 +1,26 @@
 [
   {
-    "slug": "phantom-blade-zero",
-    "title": "影之刃零",
+    "slug": "pokemon-pokopia",
+    "title": "宝可梦 Pokopia",
     "year": 2026,
-    "score": 88
+    "score": 89
   },
   {
-    "slug": "forza-horizon-6",
-    "title": "极限竞速：地平线 6",
-    "year": 2026,
+    "slug": "animal-crossing-new-horizons",
+    "title": "集合啦！动物森友会",
+    "year": 2020,
     "score": 90
   },
   {
-    "slug": "mina-the-hollower",
-    "title": "挖掘者米娜",
-    "year": 2026,
+    "slug": "the-sims-2",
+    "title": "模拟人生2",
+    "year": 2004,
     "score": 90
   },
   {
-    "slug": "valheim",
-    "title": "英灵神殿",
-    "year": 2026,
-    "score": 90
+    "slug": "the-sims",
+    "title": "模拟人生",
+    "year": 2000,
+    "score": 92
   }
 ]

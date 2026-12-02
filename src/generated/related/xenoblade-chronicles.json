@@ -1,26 +1,26 @@
 [
   {
-    "slug": "super-mario-galaxy-2",
-    "title": "超级马力欧 银河2",
-    "year": 2010,
-    "score": 98
+    "slug": "xenoblade-chronicles-2",
+    "title": "异度神剑2",
+    "year": 2017,
+    "score": 83
   },
   {
-    "slug": "metroid-prime-trilogy",
-    "title": "银河战士 Prime 三部曲",
-    "year": 2009,
+    "slug": "elden-ring-shadow-of-the-erdtree",
+    "title": "艾尔登法环：黄金树幽影",
+    "year": 2024,
+    "score": 92
+  },
+  {
+    "slug": "the-witcher-3-wild-hunt-blood-and-wine",
+    "title": "巫师3：狂猎－血与酒",
+    "year": 2016,
+    "score": 92
+  },
+  {
+    "slug": "dark-souls-ii",
+    "title": "黑暗之魂2",
+    "year": 2014,
     "score": 91
-  },
-  {
-    "slug": "the-legend-of-zelda-skyward-sword",
-    "title": "塞尔达传说 御天之剑",
-    "year": 2011,
-    "score": 93
-  },
-  {
-    "slug": "super-smash-bros-brawl",
-    "title": "任天堂明星大乱斗X",
-    "year": 2008,
-    "score": 93
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "slug": "tony-hawks-pro-skater-3",
-    "title": "托尼·霍克职业滑板3",
-    "year": 2001,
-    "score": 91
+    "slug": "super-smash-bros-brawl",
+    "title": "任天堂明星大乱斗X",
+    "year": 2008,
+    "score": 93
   },
   {
-    "slug": "star-wars-rogue-leader-rogue-squadron-ii",
-    "title": "星球大战 侠盗中队II：Rogue Leader",
-    "year": 2001,
-    "score": 90
-  },
-  {
-    "slug": "eternal-darkness-sanitys-requiem",
-    "title": "永恒黑暗：理智的安魂曲",
-    "year": 2002,
+    "slug": "super-smash-bros-for-nintendo-3ds-wii-u",
+    "title": "任天堂明星大乱斗 for Nintendo 3DS / Wii U",
+    "year": 2014,
     "score": 92
   },
   {
-    "slug": "nfl-2k3",
-    "title": "NFL 2K3",
-    "year": 2002,
+    "slug": "super-smash-bros-ultimate",
+    "title": "任天堂明星大乱斗 特别版",
+    "year": 2018,
+    "score": 93
+  },
+  {
+    "slug": "street-fighter-6",
+    "title": "街头霸王6",
+    "year": 2023,
     "score": 92
   }
 ]

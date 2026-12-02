@@ -1,26 +1,26 @@
 [
   {
-    "slug": "mario-kart-ds",
-    "title": "马力欧卡丁车DS",
-    "year": 2005,
-    "score": 91
+    "slug": "advance-wars",
+    "title": "高级战争",
+    "year": 2001,
+    "score": 92
   },
   {
-    "slug": "mario-and-luigi-partners-in-time",
-    "title": "马力欧与路易吉RPG2",
-    "year": 2005,
-    "score": 86
-  },
-  {
-    "slug": "the-legend-of-zelda-phantom-hourglass",
-    "title": "塞尔达传说 幻影沙漏",
-    "year": 2007,
+    "slug": "into-the-breach",
+    "title": "陷阵之志",
+    "year": 2018,
     "score": 90
   },
   {
-    "slug": "chrono-trigger",
-    "title": "时空之轮",
-    "year": 2008,
+    "slug": "fire-emblem-fortunes-weave",
+    "title": "火焰之纹章 万缕千丝",
+    "year": 2026,
+    "score": 89
+  },
+  {
+    "slug": "fire-emblem-awakening",
+    "title": "火焰之纹章 觉醒",
+    "year": 2013,
     "score": 92
   }
 ]

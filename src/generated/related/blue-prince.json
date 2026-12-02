@@ -1,26 +1,26 @@
 [
   {
-    "slug": "clair-obscur-expedition-33",
-    "title": "光与影：33号远征队",
-    "year": 2025,
+    "slug": "celeste",
+    "title": "蔚蓝",
+    "year": 2018,
+    "score": 92
+  },
+  {
+    "slug": "against-the-storm",
+    "title": "风暴之城",
+    "year": 2023,
     "score": 91
   },
   {
-    "slug": "hollow-knight-silksong",
-    "title": "空洞骑士：丝之歌",
-    "year": 2025,
+    "slug": "balatro",
+    "title": "小丑牌",
+    "year": 2024,
+    "score": 90
+  },
+  {
+    "slug": "big-walk",
+    "title": "Big Walk",
+    "year": 2026,
     "score": 91
-  },
-  {
-    "slug": "final-fantasy-vii-rebirth",
-    "title": "最终幻想7 重生",
-    "year": 2025,
-    "score": 90
-  },
-  {
-    "slug": "split-fiction",
-    "title": "双影奇境",
-    "year": 2025,
-    "score": 90
   }
 ]

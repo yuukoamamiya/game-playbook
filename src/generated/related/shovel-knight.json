@@ -1,26 +1,26 @@
 [
   {
-    "slug": "mario-kart-8-deluxe",
-    "title": "马力欧卡丁车8 豪华版",
-    "year": 2017,
-    "score": 92
+    "slug": "inside",
+    "title": "囚禁",
+    "year": 2018,
+    "score": 91
   },
   {
-    "slug": "divinity-original-sin-ii",
-    "title": "神界：原罪2",
-    "year": 2017,
-    "score": 93
+    "slug": "sonic-mania",
+    "title": "索尼克 狂欢",
+    "year": 2018,
+    "score": 91
   },
   {
-    "slug": "super-mario-odyssey",
-    "title": "超级马力欧 奥德赛",
-    "year": 2017,
-    "score": 97
+    "slug": "spelunky-2",
+    "title": "洞穴探险2",
+    "year": 2020,
+    "score": 91
   },
   {
-    "slug": "the-legend-of-zelda-breath-of-the-wild",
-    "title": "塞尔达传说：旷野之息",
-    "year": 2017,
-    "score": 97
+    "slug": "yoshis-island-super-mario-advance-3",
+    "title": "超级马力欧A3 耀西岛",
+    "year": 2002,
+    "score": 91
   }
 ]

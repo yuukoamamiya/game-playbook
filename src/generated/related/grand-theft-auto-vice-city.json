@@ -1,26 +1,26 @@
 [
   {
-    "slug": "star-wars-knights-of-the-old-republic",
-    "title": "星球大战：旧共和国武士",
-    "year": 2003,
-    "score": 93
-  },
-  {
-    "slug": "call-of-duty",
-    "title": "使命召唤",
-    "year": 2003,
-    "score": 91
-  },
-  {
-    "slug": "tom-clancys-splinter-cell",
-    "title": "汤姆·克兰西的细胞分裂",
-    "year": 2003,
-    "score": 91
-  },
-  {
     "slug": "grand-theft-auto-iii",
     "title": "侠盗猎车手 III",
     "year": 2002,
+    "score": 93
+  },
+  {
+    "slug": "grand-theft-auto-san-andreas",
+    "title": "侠盗猎车手：圣安地列斯",
+    "year": 2005,
+    "score": 93
+  },
+  {
+    "slug": "grand-theft-auto-iv",
+    "title": "侠盗猎车手 IV",
+    "year": 2008,
+    "score": 90
+  },
+  {
+    "slug": "grand-theft-auto-chinatown-wars",
+    "title": "侠盗猎车手 血战唐人街",
+    "year": 2009,
     "score": 93
   }
 ]

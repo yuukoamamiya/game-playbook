@@ -1,26 +1,26 @@
 [
   {
-    "slug": "batman-arkham-asylum",
-    "title": "蝙蝠侠：阿卡姆疯人院",
-    "year": 2009,
+    "slug": "baldurs-gate",
+    "title": "博德之门",
+    "year": 1998,
     "score": 91
   },
   {
-    "slug": "street-fighter-iv",
-    "title": "街头霸王4",
-    "year": 2009,
+    "slug": "disco-elysium",
+    "title": "极乐迪斯科",
+    "year": 2019,
     "score": 91
-  },
-  {
-    "slug": "empire-total-war",
-    "title": "帝国：全面战争",
-    "year": 2009,
-    "score": 90
   },
   {
     "slug": "fallout-3",
     "title": "辐射3",
     "year": 2008,
+    "score": 91
+  },
+  {
+    "slug": "neverwinter-nights",
+    "title": "无冬之夜",
+    "year": 2002,
     "score": 91
   }
 ]

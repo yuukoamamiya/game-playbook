@@ -1,26 +1,26 @@
 [
   {
-    "slug": "mario-and-luigi-superstar-saga",
-    "title": "马力欧与路易吉RPG",
-    "year": 2003,
-    "score": 90
-  },
-  {
-    "slug": "super-mario-advance-4-super-mario-bros-3",
-    "title": "超级马力欧A4 超级马力欧兄弟3",
-    "year": 2003,
-    "score": 94
-  },
-  {
-    "slug": "yoshis-island-super-mario-advance-3",
-    "title": "超级马力欧A3 耀西岛",
-    "year": 2002,
+    "slug": "castlevania-circle-of-the-moon",
+    "title": "恶魔城 月轮",
+    "year": 2001,
     "score": 91
   },
   {
-    "slug": "metroid-fusion",
-    "title": "银河战士 融合",
-    "year": 2002,
-    "score": 92
+    "slug": "hollow-knight-silksong",
+    "title": "空洞骑士：丝之歌",
+    "year": 2025,
+    "score": 91
+  },
+  {
+    "slug": "animal-well",
+    "title": "动物井",
+    "year": 2024,
+    "score": 90
+  },
+  {
+    "slug": "hollow-knight",
+    "title": "空洞骑士",
+    "year": 2018,
+    "score": 90
   }
 ]

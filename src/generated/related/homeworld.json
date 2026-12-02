@@ -1,25 +1,13 @@
 [
   {
+    "slug": "starcraft-ii-wings-of-liberty",
+    "title": "星际争霸II：自由之翼",
+    "year": 2010,
+    "score": 93
+  },
+  {
     "slug": "age-of-empires-ii-the-age-of-kings",
     "title": "帝国时代2：帝王时代",
-    "year": 1999,
-    "score": 92
-  },
-  {
-    "slug": "sid-meiers-alpha-centauri",
-    "title": "席德·梅尔的半人马座阿尔法星",
-    "year": 1999,
-    "score": 92
-  },
-  {
-    "slug": "system-shock-2",
-    "title": "网络奇兵2",
-    "year": 1999,
-    "score": 92
-  },
-  {
-    "slug": "unreal-tournament-1999",
-    "title": "虚幻竞技场",
     "year": 1999,
     "score": 92
   }

@@ -1,26 +1,14 @@
 [
   {
-    "slug": "castlevania-circle-of-the-moon",
-    "title": "恶魔城 月轮",
-    "year": 2001,
+    "slug": "tony-hawks-pro-skater-4",
+    "title": "托尼·霍克职业滑板4",
+    "year": 2002,
     "score": 91
   },
   {
-    "slug": "golden-sun",
-    "title": "黄金太阳",
-    "year": 2001,
-    "score": 91
-  },
-  {
-    "slug": "advance-wars",
-    "title": "高级战争",
-    "year": 2001,
-    "score": 92
-  },
-  {
-    "slug": "black-and-white",
-    "title": "黑与白",
-    "year": 2001,
-    "score": 90
+    "slug": "tony-hawks-pro-skater-2",
+    "title": "托尼·霍克职业滑板2",
+    "year": 2000,
+    "score": 95
   }
 ]

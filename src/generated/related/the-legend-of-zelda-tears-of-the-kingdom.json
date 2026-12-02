@@ -1,26 +1,26 @@
 [
   {
-    "slug": "super-mario-bros-wonder",
-    "title": "超级马力欧兄弟 惊奇",
-    "year": 2023,
-    "score": 92
+    "slug": "the-legend-of-zelda-echoes-of-wisdom",
+    "title": "塞尔达传说 智慧的再现",
+    "year": 2024,
+    "score": 85
   },
   {
-    "slug": "persona-4-golden",
-    "title": "女神异闻录4 黄金版",
-    "year": 2023,
-    "score": 90
+    "slug": "the-legend-of-zelda-ocarina-of-time-2026",
+    "title": "塞尔达传说 时之笛",
+    "year": 2026,
+    "score": 95
   },
   {
-    "slug": "sea-of-stars",
-    "title": "星之海",
-    "year": 2023,
-    "score": 90
+    "slug": "the-legend-of-zelda-links-awakening",
+    "title": "塞尔达传说 织梦岛",
+    "year": 2019,
+    "score": 87
   },
   {
-    "slug": "elden-ring",
-    "title": "艾尔登法环",
-    "year": 2022,
-    "score": 94
+    "slug": "the-legend-of-zelda-breath-of-the-wild",
+    "title": "塞尔达传说：旷野之息",
+    "year": 2017,
+    "score": 97
   }
 ]

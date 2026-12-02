@@ -1,26 +1,26 @@
 [
   {
-    "slug": "blue-prince",
-    "title": "Blue Prince",
-    "year": 2025,
+    "slug": "hades",
+    "title": "哈迪斯",
+    "year": 2020,
+    "score": 93
+  },
+  {
+    "slug": "elden-ring",
+    "title": "艾尔登法环",
+    "year": 2022,
+    "score": 94
+  },
+  {
+    "slug": "the-witcher-3-wild-hunt",
+    "title": "巫师3：狂猎",
+    "year": 2015,
+    "score": 93
+  },
+  {
+    "slug": "elden-ring-shadow-of-the-erdtree",
+    "title": "艾尔登法环：黄金树幽影",
+    "year": 2024,
     "score": 92
-  },
-  {
-    "slug": "clair-obscur-expedition-33",
-    "title": "光与影：33号远征队",
-    "year": 2025,
-    "score": 91
-  },
-  {
-    "slug": "donkey-kong-bananza",
-    "title": "咚奇刚 蕉力全开",
-    "year": 2025,
-    "score": 91
-  },
-  {
-    "slug": "hollow-knight-silksong",
-    "title": "空洞骑士：丝之歌",
-    "year": 2025,
-    "score": 91
   }
 ]

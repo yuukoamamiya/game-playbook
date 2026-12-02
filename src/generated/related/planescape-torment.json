@@ -1,26 +1,26 @@
 [
   {
-    "slug": "freespace-2",
-    "title": "自由空间2",
-    "year": 1999,
+    "slug": "baldurs-gate",
+    "title": "博德之门",
+    "year": 1998,
     "score": 91
   },
   {
-    "slug": "age-of-empires-ii-the-age-of-kings",
-    "title": "帝国时代2：帝王时代",
-    "year": 1999,
-    "score": 92
+    "slug": "disco-elysium",
+    "title": "极乐迪斯科",
+    "year": 2019,
+    "score": 91
   },
   {
-    "slug": "sid-meiers-alpha-centauri",
-    "title": "席德·梅尔的半人马座阿尔法星",
-    "year": 1999,
-    "score": 92
+    "slug": "dragon-age-origins",
+    "title": "龙腾世纪：起源",
+    "year": 2009,
+    "score": 91
   },
   {
-    "slug": "system-shock-2",
-    "title": "网络奇兵2",
-    "year": 1999,
-    "score": 92
+    "slug": "fallout-3",
+    "title": "辐射3",
+    "year": 2008,
+    "score": 91
   }
 ]

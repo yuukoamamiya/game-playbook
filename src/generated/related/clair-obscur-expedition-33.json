@@ -1,26 +1,26 @@
 [
   {
-    "slug": "hollow-knight-silksong",
-    "title": "空洞骑士：丝之歌",
-    "year": 2025,
+    "slug": "dragon-quest-xi",
+    "title": "勇者斗恶龙XI",
+    "year": 2019,
     "score": 91
   },
   {
-    "slug": "blue-prince",
-    "title": "Blue Prince",
-    "year": 2025,
+    "slug": "golden-sun",
+    "title": "黄金太阳",
+    "year": 2001,
+    "score": 91
+  },
+  {
+    "slug": "chained-echoes",
+    "title": "锁链回声",
+    "year": 2022,
+    "score": 90
+  },
+  {
+    "slug": "chrono-trigger",
+    "title": "时空之轮",
+    "year": 2008,
     "score": 92
-  },
-  {
-    "slug": "final-fantasy-vii-rebirth",
-    "title": "最终幻想7 重生",
-    "year": 2025,
-    "score": 90
-  },
-  {
-    "slug": "split-fiction",
-    "title": "双影奇境",
-    "year": 2025,
-    "score": 90
   }
 ]

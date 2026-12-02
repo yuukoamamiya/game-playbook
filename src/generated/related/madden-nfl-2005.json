@@ -1,26 +1,26 @@
 [
   {
-    "slug": "pikmin-2",
-    "title": "皮克敏2",
-    "year": 2004,
+    "slug": "madden-nfl-2004",
+    "title": "麦登橄榄球2004",
+    "year": 2003,
+    "score": 94
+  },
+  {
+    "slug": "nfl-2k3",
+    "title": "NFL 2K3",
+    "year": 2002,
+    "score": 92
+  },
+  {
+    "slug": "forza-horizon-6",
+    "title": "极限竞速：地平线 6",
+    "year": 2026,
     "score": 90
   },
   {
-    "slug": "metroid-prime-2-echoes",
-    "title": "银河战士 Prime 2：回声",
-    "year": 2004,
-    "score": 92
-  },
-  {
-    "slug": "prince-of-persia-the-sands-of-time",
-    "title": "波斯王子：时之沙",
-    "year": 2003,
-    "score": 92
-  },
-  {
-    "slug": "ssx-3",
-    "title": "SSX 3",
-    "year": 2003,
-    "score": 92
+    "slug": "gtr-2",
+    "title": "GTR 2",
+    "year": 2006,
+    "score": 90
   }
 ]

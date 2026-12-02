@@ -1,26 +1,8 @@
 [
   {
-    "slug": "final-fantasy-vi",
-    "title": "最终幻想VI",
-    "year": 2007,
-    "score": 92
-  },
-  {
-    "slug": "mario-and-luigi-superstar-saga",
-    "title": "马力欧与路易吉RPG",
-    "year": 2003,
-    "score": 90
-  },
-  {
-    "slug": "castlevania-aria-of-sorrow",
-    "title": "恶魔城 晓月圆舞曲",
-    "year": 2003,
+    "slug": "mother-2",
+    "title": "地球冒险2",
+    "year": 2013,
     "score": 91
-  },
-  {
-    "slug": "super-mario-advance-4-super-mario-bros-3",
-    "title": "超级马力欧A4 超级马力欧兄弟3",
-    "year": 2003,
-    "score": 94
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "slug": "resident-evil-requiem",
-    "title": "生化危机：安魂曲",
-    "year": 2026,
+    "slug": "chrono-trigger",
+    "title": "时空之轮",
+    "year": 2008,
     "score": 92
   },
   {
-    "slug": "big-walk",
-    "title": "Big Walk",
-    "year": 2026,
-    "score": 91
+    "slug": "final-fantasy-vi",
+    "title": "最终幻想VI",
+    "year": 2007,
+    "score": 92
   },
   {
-    "slug": "death-stranding-2-on-the-beach",
-    "title": "死亡搁浅2：冥滩之上",
-    "year": 2026,
-    "score": 91
+    "slug": "metaphor-refantazio",
+    "title": "暗喻幻想：ReFantazio",
+    "year": 2024,
+    "score": 92
   },
   {
-    "slug": "queens-domain",
-    "title": "女王魔域",
-    "year": 2026,
-    "score": 91
+    "slug": "undertale",
+    "title": "传说之下",
+    "year": 2015,
+    "score": 92
   }
 ]

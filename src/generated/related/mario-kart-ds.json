@@ -1,26 +1,26 @@
 [
   {
-    "slug": "advance-wars-dual-strike",
-    "title": "高级战争 双重打击",
-    "year": 2005,
-    "score": 90
+    "slug": "mario-kart-super-circuit",
+    "title": "马力欧卡丁车 超级赛道",
+    "year": 2001,
+    "score": 93
   },
   {
-    "slug": "mario-and-luigi-partners-in-time",
-    "title": "马力欧与路易吉RPG2",
-    "year": 2005,
-    "score": 86
-  },
-  {
-    "slug": "the-legend-of-zelda-phantom-hourglass",
-    "title": "塞尔达传说 幻影沙漏",
-    "year": 2007,
-    "score": 90
-  },
-  {
-    "slug": "chrono-trigger",
-    "title": "时空之轮",
-    "year": 2008,
+    "slug": "mario-kart-8-deluxe",
+    "title": "马力欧卡丁车8 豪华版",
+    "year": 2017,
     "score": 92
+  },
+  {
+    "slug": "forza-horizon-5",
+    "title": "极限竞速：地平线 5",
+    "year": 2021,
+    "score": 91
+  },
+  {
+    "slug": "forza-horizon-6",
+    "title": "极限竞速：地平线 6",
+    "year": 2026,
+    "score": 90
   }
 ]

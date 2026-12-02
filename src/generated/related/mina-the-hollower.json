@@ -1,8 +1,14 @@
 [
   {
-    "slug": "forza-horizon-6",
-    "title": "极限竞速：地平线 6",
-    "year": 2026,
+    "slug": "balatro",
+    "title": "小丑牌",
+    "year": 2024,
+    "score": 90
+  },
+  {
+    "slug": "dave-the-diver",
+    "title": "潜水员戴夫",
+    "year": 2023,
     "score": 90
   },
   {
@@ -12,15 +18,9 @@
     "score": 90
   },
   {
-    "slug": "valheim",
-    "title": "英灵神殿",
-    "year": 2026,
-    "score": 90
-  },
-  {
-    "slug": "big-walk",
-    "title": "Big Walk",
-    "year": 2026,
+    "slug": "tekken-8",
+    "title": "铁拳8",
+    "year": 2024,
     "score": 91
   }
 ]

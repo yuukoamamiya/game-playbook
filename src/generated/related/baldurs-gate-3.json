@@ -1,26 +1,26 @@
 [
   {
-    "slug": "street-fighter-6",
-    "title": "街头霸王6",
-    "year": 2023,
-    "score": 92
+    "slug": "baldurs-gate-ii-shadows-of-amn",
+    "title": "博德之门2：安姆的阴影",
+    "year": 2000,
+    "score": 95
   },
   {
-    "slug": "against-the-storm",
-    "title": "风暴之城",
-    "year": 2023,
+    "slug": "baldurs-gate",
+    "title": "博德之门",
+    "year": 1998,
     "score": 91
   },
   {
-    "slug": "resident-evil-4",
-    "title": "生化危机 4",
-    "year": 2023,
-    "score": 91
+    "slug": "mass-effect-2",
+    "title": "质量效应2",
+    "year": 2010,
+    "score": 94
   },
   {
-    "slug": "dave-the-diver",
-    "title": "潜水员戴夫",
-    "year": 2023,
-    "score": 90
+    "slug": "the-elder-scrolls-iv-oblivion",
+    "title": "上古卷轴4：湮没",
+    "year": 2006,
+    "score": 94
   }
 ]

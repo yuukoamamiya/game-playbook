@@ -1,26 +1,26 @@
 [
   {
-    "slug": "crysis",
-    "title": "孤岛危机",
-    "year": 2007,
-    "score": 91
-  },
-  {
-    "slug": "world-of-warcraft-the-burning-crusade",
-    "title": "魔兽世界：燃烧的远征",
-    "year": 2007,
-    "score": 91
-  },
-  {
-    "slug": "call-of-duty-4-modern-warfare",
-    "title": "使命召唤4：现代战争",
-    "year": 2007,
+    "slug": "galactic-civilizations-ii-twilight-of-the-arnor",
+    "title": "银河文明 II：阿诺的黄昏",
+    "year": 2008,
     "score": 92
   },
   {
-    "slug": "half-life-2-episode-two",
-    "title": "半条命2：第二章",
-    "year": 2007,
+    "slug": "sid-meiers-alpha-centauri",
+    "title": "席德·梅尔的半人马座阿尔法星",
+    "year": 1999,
+    "score": 92
+  },
+  {
+    "slug": "sid-meiers-civilization-iii",
+    "title": "文明III",
+    "year": 2001,
+    "score": 90
+  },
+  {
+    "slug": "sid-meiers-civilization-v",
+    "title": "文明V",
+    "year": 2010,
     "score": 90
   }
 ]

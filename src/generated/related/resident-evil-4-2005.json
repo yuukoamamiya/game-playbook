@@ -1,26 +1,26 @@
 [
   {
-    "slug": "the-legend-of-zelda-twilight-princess",
-    "title": "塞尔达传说 黄昏公主",
-    "year": 2006,
-    "score": 96
+    "slug": "resident-evil-remake",
+    "title": "生化危机（2002）",
+    "year": 2002,
+    "score": 91
   },
   {
-    "slug": "metroid-prime-2-echoes",
-    "title": "银河战士 Prime 2：回声",
-    "year": 2004,
+    "slug": "resident-evil-4",
+    "title": "生化危机 4",
+    "year": 2023,
+    "score": 91
+  },
+  {
+    "slug": "resident-evil-2-deluxe-edition",
+    "title": "生化危机2 豪华版",
+    "year": 2026,
+    "score": 93
+  },
+  {
+    "slug": "resident-evil-requiem",
+    "title": "生化危机：安魂曲",
+    "year": 2026,
     "score": 92
-  },
-  {
-    "slug": "madden-nfl-2005",
-    "title": "麦登橄榄球2005",
-    "year": 2004,
-    "score": 90
-  },
-  {
-    "slug": "pikmin-2",
-    "title": "皮克敏2",
-    "year": 2004,
-    "score": 90
   }
 ]

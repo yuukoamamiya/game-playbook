@@ -1,26 +1,26 @@
 [
   {
-    "slug": "divinity-original-sin-ii",
-    "title": "神界：原罪2",
-    "year": 2017,
-    "score": 93
-  },
-  {
-    "slug": "shovel-knight",
-    "title": "铲子骑士",
-    "year": 2017,
+    "slug": "mario-kart-ds",
+    "title": "马力欧卡丁车DS",
+    "year": 2005,
     "score": 91
   },
   {
-    "slug": "super-mario-odyssey",
-    "title": "超级马力欧 奥德赛",
-    "year": 2017,
-    "score": 97
+    "slug": "mario-kart-super-circuit",
+    "title": "马力欧卡丁车 超级赛道",
+    "year": 2001,
+    "score": 93
   },
   {
-    "slug": "the-legend-of-zelda-breath-of-the-wild",
-    "title": "塞尔达传说：旷野之息",
-    "year": 2017,
-    "score": 97
+    "slug": "forza-horizon-5",
+    "title": "极限竞速：地平线 5",
+    "year": 2021,
+    "score": 91
+  },
+  {
+    "slug": "forza-horizon-6",
+    "title": "极限竞速：地平线 6",
+    "year": 2026,
+    "score": 90
   }
 ]

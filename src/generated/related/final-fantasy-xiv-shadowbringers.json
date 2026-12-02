@@ -1,26 +1,26 @@
 [
   {
-    "slug": "disco-elysium",
-    "title": "极乐迪斯科",
-    "year": 2019,
-    "score": 91
+    "slug": "final-fantasy-xiv-endwalker",
+    "title": "最终幻想14：晓月之终途",
+    "year": 2021,
+    "score": 92
   },
   {
-    "slug": "red-dead-redemption-2",
-    "title": "荒野大镖客：救赎 2",
-    "year": 2019,
-    "score": 93
-  },
-  {
-    "slug": "into-the-breach",
-    "title": "陷阵之志",
-    "year": 2018,
+    "slug": "final-fantasy-vii-rebirth",
+    "title": "最终幻想7 重生",
+    "year": 2025,
     "score": 90
   },
   {
-    "slug": "crusader-kings-iii",
-    "title": "十字军之王3",
-    "year": 2020,
-    "score": 91
+    "slug": "final-fantasy-vi",
+    "title": "最终幻想VI",
+    "year": 2007,
+    "score": 92
+  },
+  {
+    "slug": "guild-wars-2",
+    "title": "激战 2",
+    "year": 2012,
+    "score": 90
   }
 ]

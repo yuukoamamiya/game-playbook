@@ -1,26 +1,26 @@
 [
   {
-    "slug": "the-orange-box",
-    "title": "橙盒",
-    "year": 2007,
-    "score": 96
+    "slug": "bioshock-infinite",
+    "title": "生化奇兵：无限",
+    "year": 2013,
+    "score": 94
   },
   {
-    "slug": "call-of-duty-4-modern-warfare",
-    "title": "使命召唤4：现代战争",
-    "year": 2007,
-    "score": 92
+    "slug": "the-legend-of-zelda-breath-of-the-wild",
+    "title": "塞尔达传说：旷野之息",
+    "year": 2017,
+    "score": 97
   },
   {
-    "slug": "team-fortress-2",
-    "title": "军团要塞2",
-    "year": 2007,
-    "score": 92
+    "slug": "elden-ring",
+    "title": "艾尔登法环",
+    "year": 2022,
+    "score": 94
   },
   {
-    "slug": "crysis",
-    "title": "孤岛危机",
-    "year": 2007,
-    "score": 91
+    "slug": "mass-effect-2",
+    "title": "质量效应2",
+    "year": 2010,
+    "score": 94
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "slug": "minecraft",
-    "title": "我的世界",
-    "year": 2011,
+    "slug": "the-elder-scrolls-iv-oblivion",
+    "title": "上古卷轴4：湮没",
+    "year": 2006,
+    "score": 94
+  },
+  {
+    "slug": "elden-ring",
+    "title": "艾尔登法环",
+    "year": 2022,
+    "score": 94
+  },
+  {
+    "slug": "mass-effect-2",
+    "title": "质量效应2",
+    "year": 2010,
+    "score": 94
+  },
+  {
+    "slug": "grand-theft-auto-iii",
+    "title": "侠盗猎车手 III",
+    "year": 2002,
     "score": 93
-  },
-  {
-    "slug": "portal-2",
-    "title": "传送门2",
-    "year": 2011,
-    "score": 95
-  },
-  {
-    "slug": "batman-arkham-city",
-    "title": "蝙蝠侠：阿卡姆之城",
-    "year": 2011,
-    "score": 91
-  },
-  {
-    "slug": "deus-ex-human-revolution",
-    "title": "杀出重围：人类革命",
-    "year": 2011,
-    "score": 90
   }
 ]

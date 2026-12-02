@@ -1,26 +1,26 @@
 [
   {
-    "slug": "chrono-trigger",
-    "title": "时空之轮",
-    "year": 2008,
-    "score": 92
+    "slug": "the-legend-of-zelda-twilight-princess",
+    "title": "塞尔达传说 黄昏公主",
+    "year": 2006,
+    "score": 96
   },
   {
-    "slug": "advance-wars-dual-strike",
-    "title": "高级战争 双重打击",
-    "year": 2005,
-    "score": 90
+    "slug": "the-legend-of-zelda-skyward-sword",
+    "title": "塞尔达传说 御天之剑",
+    "year": 2011,
+    "score": 93
   },
   {
-    "slug": "mario-and-luigi-bowsers-inside-story",
-    "title": "马力欧与路易吉RPG3!!!",
-    "year": 2009,
-    "score": 90
+    "slug": "the-legend-of-zelda-ocarina-of-time-3d",
+    "title": "塞尔达传说 时之笛 3D",
+    "year": 2011,
+    "score": 94
   },
   {
-    "slug": "mario-kart-ds",
-    "title": "马力欧卡丁车DS",
-    "year": 2005,
-    "score": 91
+    "slug": "the-legend-of-zelda-the-wind-waker",
+    "title": "塞尔达传说 风之杖",
+    "year": 2003,
+    "score": 96
   }
 ]

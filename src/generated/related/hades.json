@@ -1,26 +1,26 @@
 [
   {
-    "slug": "half-life-alyx",
-    "title": "半条命：爱莉克斯",
-    "year": 2020,
+    "slug": "hades-ii",
+    "title": "哈迪斯 II",
+    "year": 2025,
+    "score": 95
+  },
+  {
+    "slug": "the-witcher-3-wild-hunt",
+    "title": "巫师3：狂猎",
+    "year": 2015,
     "score": 93
   },
   {
-    "slug": "ori-and-the-will-of-the-wisps",
-    "title": "奥日与精灵意志",
-    "year": 2020,
-    "score": 93
+    "slug": "elden-ring",
+    "title": "艾尔登法环",
+    "year": 2022,
+    "score": 94
   },
   {
-    "slug": "crusader-kings-iii",
-    "title": "十字军之王3",
-    "year": 2020,
-    "score": 91
-  },
-  {
-    "slug": "microsoft-flight-simulator",
-    "title": "微软飞行模拟",
-    "year": 2020,
-    "score": 91
+    "slug": "elden-ring-shadow-of-the-erdtree",
+    "title": "艾尔登法环：黄金树幽影",
+    "year": 2024,
+    "score": 92
   }
 ]

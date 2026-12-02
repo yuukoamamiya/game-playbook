@@ -1,26 +1,26 @@
 [
   {
-    "slug": "crusader-kings-iii",
-    "title": "十字军之王3",
-    "year": 2020,
+    "slug": "ace-combat-8-wings-of-theve",
+    "title": "空战奇兵8 希孚之翼",
+    "year": 2026,
+    "score": 87
+  },
+  {
+    "slug": "forza-horizon-5",
+    "title": "极限竞速：地平线 5",
+    "year": 2021,
     "score": 91
   },
   {
-    "slug": "spelunky-2",
-    "title": "洞穴探险2",
-    "year": 2020,
+    "slug": "freespace-2",
+    "title": "自由空间2",
+    "year": 1999,
     "score": 91
   },
   {
-    "slug": "hades",
-    "title": "哈迪斯",
-    "year": 2020,
-    "score": 93
-  },
-  {
-    "slug": "half-life-alyx",
-    "title": "半条命：爱莉克斯",
-    "year": 2020,
-    "score": 93
+    "slug": "tiger-woods-pga-tour-2005",
+    "title": "泰格·伍兹 PGA 巡回赛 2005",
+    "year": 2004,
+    "score": 91
   }
 ]

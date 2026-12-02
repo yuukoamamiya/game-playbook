@@ -1,26 +1,26 @@
 [
   {
-    "slug": "crusader-kings-iii",
-    "title": "十字军之王3",
-    "year": 2020,
+    "slug": "inside",
+    "title": "囚禁",
+    "year": 2018,
     "score": 91
   },
   {
-    "slug": "microsoft-flight-simulator",
-    "title": "微软飞行模拟",
-    "year": 2020,
+    "slug": "shovel-knight",
+    "title": "铲子骑士",
+    "year": 2017,
     "score": 91
   },
   {
-    "slug": "hades",
-    "title": "哈迪斯",
-    "year": 2020,
-    "score": 93
+    "slug": "sonic-mania",
+    "title": "索尼克 狂欢",
+    "year": 2018,
+    "score": 91
   },
   {
-    "slug": "half-life-alyx",
-    "title": "半条命：爱莉克斯",
-    "year": 2020,
-    "score": 93
+    "slug": "yoshis-island-super-mario-advance-3",
+    "title": "超级马力欧A3 耀西岛",
+    "year": 2002,
+    "score": 91
   }
 ]

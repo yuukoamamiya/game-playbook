@@ -1,26 +1,26 @@
 [
   {
-    "slug": "madden-nfl-2004",
-    "title": "麦登橄榄球2004",
-    "year": 2003,
+    "slug": "the-legend-of-zelda-a-link-to-the-past-four-swords",
+    "title": "塞尔达传说 众神的三角力量与四支剑",
+    "year": 2002,
+    "score": 95
+  },
+  {
+    "slug": "the-legend-of-zelda-twilight-princess",
+    "title": "塞尔达传说 黄昏公主",
+    "year": 2006,
+    "score": 96
+  },
+  {
+    "slug": "the-legend-of-zelda-phantom-hourglass",
+    "title": "塞尔达传说 幻影沙漏",
+    "year": 2007,
+    "score": 90
+  },
+  {
+    "slug": "the-legend-of-zelda-ocarina-of-time-3d",
+    "title": "塞尔达传说 时之笛 3D",
+    "year": 2011,
     "score": 94
-  },
-  {
-    "slug": "soulcalibur-ii",
-    "title": "灵魂能力II",
-    "year": 2003,
-    "score": 93
-  },
-  {
-    "slug": "viewtiful-joe",
-    "title": "红侠乔伊",
-    "year": 2003,
-    "score": 93
-  },
-  {
-    "slug": "prince-of-persia-the-sands-of-time",
-    "title": "波斯王子：时之沙",
-    "year": 2003,
-    "score": 92
   }
 ]

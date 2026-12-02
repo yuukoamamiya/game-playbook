@@ -1,26 +1,26 @@
 [
   {
-    "slug": "thief-the-dark-project",
-    "title": "神偷：暗黑计划",
-    "year": 1998,
-    "score": 92
+    "slug": "baldurs-gate-ii-shadows-of-amn",
+    "title": "博德之门2：安姆的阴影",
+    "year": 2000,
+    "score": 95
   },
   {
-    "slug": "grim-fandango",
-    "title": "冥界狂想曲",
-    "year": 1998,
-    "score": 94
-  },
-  {
-    "slug": "half-life",
-    "title": "半条命",
-    "year": 1998,
+    "slug": "baldurs-gate-3",
+    "title": "博德之门3",
+    "year": 2023,
     "score": 96
   },
   {
-    "slug": "freespace-2",
-    "title": "自由空间2",
-    "year": 1999,
+    "slug": "disco-elysium",
+    "title": "极乐迪斯科",
+    "year": 2019,
+    "score": 91
+  },
+  {
+    "slug": "dragon-age-origins",
+    "title": "龙腾世纪：起源",
+    "year": 2009,
     "score": 91
   }
 ]

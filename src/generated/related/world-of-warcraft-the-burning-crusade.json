@@ -1,26 +1,26 @@
 [
   {
-    "slug": "crysis",
-    "title": "孤岛危机",
-    "year": 2007,
+    "slug": "world-of-warcraft-wrath-of-the-lich-king",
+    "title": "魔兽世界：巫妖王之怒",
+    "year": 2008,
     "score": 91
   },
   {
-    "slug": "galactic-civilizations-ii-dark-avatar",
-    "title": "银河文明 II：黑暗化身",
-    "year": 2007,
-    "score": 91
-  },
-  {
-    "slug": "call-of-duty-4-modern-warfare",
-    "title": "使命召唤4：现代战争",
-    "year": 2007,
-    "score": 92
-  },
-  {
-    "slug": "half-life-2-episode-two",
-    "title": "半条命2：第二章",
-    "year": 2007,
+    "slug": "world-of-warcraft-cataclysm",
+    "title": "魔兽世界：大地的裂变",
+    "year": 2010,
     "score": 90
+  },
+  {
+    "slug": "world-of-warcraft",
+    "title": "魔兽世界",
+    "year": 2004,
+    "score": 93
+  },
+  {
+    "slug": "final-fantasy-xiv-endwalker",
+    "title": "最终幻想14：晓月之终途",
+    "year": 2021,
+    "score": 92
   }
 ]

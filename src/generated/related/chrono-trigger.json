@@ -1,26 +1,26 @@
 [
   {
-    "slug": "grand-theft-auto-chinatown-wars",
-    "title": "侠盗猎车手 血战唐人街",
-    "year": 2009,
-    "score": 93
-  },
-  {
-    "slug": "mario-and-luigi-bowsers-inside-story",
-    "title": "马力欧与路易吉RPG3!!!",
-    "year": 2009,
-    "score": 90
-  },
-  {
-    "slug": "the-legend-of-zelda-phantom-hourglass",
-    "title": "塞尔达传说 幻影沙漏",
+    "slug": "final-fantasy-vi",
+    "title": "最终幻想VI",
     "year": 2007,
-    "score": 90
+    "score": 92
   },
   {
-    "slug": "dragon-quest-v-hand-of-the-heavenly-bride",
-    "title": "勇者斗恶龙V 天空的新娘",
-    "year": 2009,
-    "score": 84
+    "slug": "metaphor-refantazio",
+    "title": "暗喻幻想：ReFantazio",
+    "year": 2024,
+    "score": 92
+  },
+  {
+    "slug": "trails-in-the-sky-2nd-chapter",
+    "title": "英雄传说 空之轨迹SC",
+    "year": 2026,
+    "score": 92
+  },
+  {
+    "slug": "undertale",
+    "title": "传说之下",
+    "year": 2015,
+    "score": 92
   }
 ]

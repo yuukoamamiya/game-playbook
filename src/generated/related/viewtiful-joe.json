@@ -1,26 +1,26 @@
 [
   {
-    "slug": "soulcalibur-ii",
-    "title": "灵魂能力II",
-    "year": 2003,
+    "slug": "vampire-survivors",
+    "title": "吸血鬼幸存者",
+    "year": 2022,
+    "score": 86
+  },
+  {
+    "slug": "ball-x-pit",
+    "title": "BALL x PIT",
+    "year": 2025,
+    "score": 84
+  },
+  {
+    "slug": "super-smash-bros-brawl",
+    "title": "任天堂明星大乱斗X",
+    "year": 2008,
     "score": 93
   },
   {
-    "slug": "madden-nfl-2004",
-    "title": "麦登橄榄球2004",
-    "year": 2003,
-    "score": 94
-  },
-  {
-    "slug": "prince-of-persia-the-sands-of-time",
-    "title": "波斯王子：时之沙",
-    "year": 2003,
-    "score": 92
-  },
-  {
-    "slug": "ssx-3",
-    "title": "SSX 3",
-    "year": 2003,
-    "score": 92
+    "slug": "super-smash-bros-ultimate",
+    "title": "任天堂明星大乱斗 特别版",
+    "year": 2018,
+    "score": 93
   }
 ]

@@ -44,7 +44,7 @@ static/img/reviews-webp/         游戏页面使用的头图
 static/img/og/                   评分最高的 50 个页面的 1200×630 OG 裁剪图（其余页面回退到头图）
 static/robots.txt                AI 检索爬虫策略与 sitemap 声明
 scripts/                         数据校验、生成和仍在使用的采集脚本
-scripts/lib/                     采集公共库：csv、fetch（含代理/超时重试）、images、concurrency、site
+scripts/lib/                     公共库：csv、fetch（含代理/超时重试）、images、concurrency、site、game-series/related-games（相关游戏排序）
 scripts/archive/                 已完成的一次性迁移/批处理脚本，仅作历史参考，不再运行（check:scripts 会跳过）
 .github/workflows/ci.yml         持续集成：data-check（校验+生成+类型+语法+测试）与 site-build（构建+生成物漂移检查）
 DESIGN.md                        网站视觉和内容规则
@@ -82,7 +82,7 @@ docs/agent-history.md            历史决策记录，不作为当前待办清�
 | `page_slug` | 该记录并入别的共用页面时，指向那个页面的 slug（见下） |
 | `metacritic_url` | 只有 `manually-added` 记录允许为空 |
 | `content_status` | 来源溯源，仅元数据，不参与前台逻辑 |
-| `genre` | 保留字段，通常为空，暂未采集 |
+| `genre` | Metacritic 类型标签（如 `Action RPG`），只用于相关游戏排序，前台不展示；用 `collect-metacritic-genres.mjs` 补齐 |
 | `notes` | 人可读的收录说明（Metacritic 来源页码等） |
 | `sources` | 媒体文章入口数组 |
 
@@ -114,6 +114,10 @@ docs/agent-history.md            历史决策记录，不作为当前待办清�
 `src/generated/games.json`、`media-labels.json`、`catalog.json` 都是生成文件，改完主数据或英文源后运行 `npm run generate-data`，不要直接编辑。`games.json` 只输出前台真正读取的字段；`catalog.json` 是按页面 slug 合并后的目录（含英文名、描述和可选导语），供 `/docs/games/` 索引页和 `llms.txt` 使用。生成时还会输出按 slug 拆分的 `src/generated/versions/<slug>.json`（版本表）、`reviews/<slug>.json`（该页译文标签清单）、`seo/<slug>.json`（description、Open Graph 与 JSON-LD）和 `related/<slug>.json`（相关游戏），避免文档页全量引入大 JSON。
 
 英文来源放在 `content/reviews/en/`，只用于翻译、摘要和核对；公开内容放在对应的 `docs/games/<slug>.mdx`。命名约定：新记录统一存为 `content/reviews/en/<slug>/<site>.md`；早期记录的主来源（基本是 IGN）是扁平的 `content/reviews/en/<slug>.md`，保留现状、不要搬迁。同一媒体有多篇时文件名要能区分文章，中文页 frontmatter 的 `source_file` 指向该页实际使用的那份，校验会检查它存在。一个游戏只有一个公开页，多个媒体通过 `ReviewTabs` / `ReviewTab` 切换，同一媒体多篇时为每个标签设唯一 `id`。
+
+### 相关游戏与类型
+
+每页末尾的「相关游戏」由 `scripts/lib/related-games.mjs` 排序：同系列 → 共同的批评语境 → 同类型；没有说得清的关系就不列，不再按同一年份或相近评分凑数。系列由 `scripts/lib/game-series.mjs` 根据英文标题的启发式判断（共享前缀、去掉版本/合集后缀、人名冠名不算系列），标题误判时改那里的规则并补回归测试；「共同批评语境」只认专题/研究文章，并按媒体稀有度加权。`genre` 用来兜底「同类型」，用 `node scripts/collect-metacritic-genres.mjs` 从 Metacritic 详情页的 JSON-LD 补齐（需本地代理），只影响站内排序。
 
 ### SEO 与 GEO
 
@@ -200,6 +204,7 @@ GameSpot 正文插图放在 `content/reviews/en/<slug>/images/`，统一压成 W
 采集脚本（按需运行，行为各不相同，运行前先看脚本顶部注释确认读什么来源、默认是否写入）。图片脚本依赖 PATH 中的 `ffmpeg`：
 
 - `collect-metacritic-intersection.mjs`：重新扫描 Metacritic Must-Play 列表，需本地代理。
+- `collect-metacritic-genres.mjs [--force] [--slug=a,b] [--concurrency=N]`：补全 `genre`（相关游戏的同类型排序用），需本地代理。
 - `collect-ign-links.mjs`、`collect-gamespot-links.mjs`：从站点找评测入口，加 `--write` 才写入。
 - `collect-review-links.mjs [start] [limit] [--dry-run]`、`collect-additional-review-links.mjs [start] [limit] [sites] [--dry-run]`：批量补通用媒体入口；flag 不再占用位置参数。
 - `collect-4gamer-links.mjs [--dry-run] [--slug=...]`：单一媒体的入口补充（串行，改完末尾写一次）。

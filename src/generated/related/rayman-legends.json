@@ -1,26 +1,26 @@
 [
   {
-    "slug": "mother-2",
-    "title": "地球冒险2",
-    "year": 2013,
-    "score": 91
-  },
-  {
-    "slug": "super-mario-3d-world",
-    "title": "超级马力欧 3D世界",
-    "year": 2013,
-    "score": 93
-  },
-  {
-    "slug": "the-legend-of-zelda-the-wind-waker-hd",
-    "title": "塞尔达传说 风之杖HD",
-    "year": 2013,
-    "score": 90
-  },
-  {
-    "slug": "bayonetta-2",
-    "title": "猎天使魔女2",
-    "year": 2014,
+    "slug": "celeste",
+    "title": "蔚蓝",
+    "year": 2018,
     "score": 92
+  },
+  {
+    "slug": "super-mario-bros-wonder",
+    "title": "超级马力欧兄弟 惊奇",
+    "year": 2023,
+    "score": 92
+  },
+  {
+    "slug": "super-mario-world-super-mario-advance-2",
+    "title": "超级马力欧A2 超级马力欧世界",
+    "year": 2002,
+    "score": 92
+  },
+  {
+    "slug": "inside",
+    "title": "囚禁",
+    "year": 2018,
+    "score": 91
   }
 ]

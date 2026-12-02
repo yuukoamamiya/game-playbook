@@ -1,26 +1,26 @@
 [
   {
-    "slug": "mina-the-hollower",
-    "title": "挖掘者米娜",
-    "year": 2026,
-    "score": 90
-  },
-  {
-    "slug": "valheim",
-    "title": "英灵神殿",
-    "year": 2026,
-    "score": 90
-  },
-  {
-    "slug": "big-walk",
-    "title": "Big Walk",
-    "year": 2026,
+    "slug": "forza-horizon-5",
+    "title": "极限竞速：地平线 5",
+    "year": 2021,
     "score": 91
   },
   {
-    "slug": "death-stranding-2-on-the-beach",
-    "title": "死亡搁浅2：冥滩之上",
-    "year": 2026,
+    "slug": "gtr-2",
+    "title": "GTR 2",
+    "year": 2006,
+    "score": 90
+  },
+  {
+    "slug": "mario-kart-ds",
+    "title": "马力欧卡丁车DS",
+    "year": 2005,
     "score": 91
+  },
+  {
+    "slug": "mario-kart-8-deluxe",
+    "title": "马力欧卡丁车8 豪华版",
+    "year": 2017,
+    "score": 92
   }
 ]

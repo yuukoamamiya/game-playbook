@@ -1,26 +1,26 @@
 [
   {
-    "slug": "mother-3",
-    "title": "地球冒险3",
-    "year": 2006,
-    "score": null
-  },
-  {
-    "slug": "castlevania-aria-of-sorrow",
-    "title": "恶魔城 晓月圆舞曲",
-    "year": 2003,
-    "score": 91
-  },
-  {
-    "slug": "mario-and-luigi-superstar-saga",
-    "title": "马力欧与路易吉RPG",
-    "year": 2003,
+    "slug": "final-fantasy-xiv-shadowbringers",
+    "title": "最终幻想14：暗影之逆焰",
+    "year": 2019,
     "score": 90
   },
   {
-    "slug": "super-mario-advance-4-super-mario-bros-3",
-    "title": "超级马力欧A4 超级马力欧兄弟3",
-    "year": 2003,
-    "score": 94
+    "slug": "final-fantasy-xiv-endwalker",
+    "title": "最终幻想14：晓月之终途",
+    "year": 2021,
+    "score": 92
+  },
+  {
+    "slug": "final-fantasy-vii-rebirth",
+    "title": "最终幻想7 重生",
+    "year": 2025,
+    "score": 90
+  },
+  {
+    "slug": "chrono-trigger",
+    "title": "时空之轮",
+    "year": 2008,
+    "score": 92
   }
 ]

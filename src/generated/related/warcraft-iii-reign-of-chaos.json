@@ -1,26 +1,26 @@
 [
   {
-    "slug": "grand-theft-auto-iii",
-    "title": "侠盗猎车手 III",
-    "year": 2002,
+    "slug": "rome-total-war",
+    "title": "罗马：全面战争",
+    "year": 2004,
+    "score": 92
+  },
+  {
+    "slug": "company-of-heroes",
+    "title": "英雄连",
+    "year": 2006,
     "score": 93
   },
   {
-    "slug": "medal-of-honor-allied-assault",
-    "title": "荣誉勋章：联合袭击",
-    "year": 2002,
+    "slug": "crusader-kings-iii",
+    "title": "十字军之王3",
+    "year": 2020,
     "score": 91
   },
   {
-    "slug": "neverwinter-nights",
-    "title": "无冬之夜",
-    "year": 2002,
-    "score": 91
-  },
-  {
-    "slug": "no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way",
-    "title": "无人永生2：挡在 H.A.R.M. 路上的间谍",
-    "year": 2002,
-    "score": 91
+    "slug": "black-and-white",
+    "title": "黑与白",
+    "year": 2001,
+    "score": 90
   }
 ]

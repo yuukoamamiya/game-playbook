@@ -1,26 +1,26 @@
 [
   {
-    "slug": "pushmo",
-    "title": "推拉方块",
-    "year": 2011,
-    "score": 90
+    "slug": "super-mario-galaxy-2",
+    "title": "超级马力欧 银河2",
+    "year": 2010,
+    "score": 98
   },
   {
-    "slug": "the-legend-of-zelda-ocarina-of-time-3d",
-    "title": "塞尔达传说 时之笛 3D",
-    "year": 2011,
-    "score": 94
-  },
-  {
-    "slug": "mario-and-luigi-bowsers-inside-story",
-    "title": "马力欧与路易吉RPG3!!!",
-    "year": 2009,
-    "score": 90
-  },
-  {
-    "slug": "the-legend-of-zelda-a-link-between-worlds",
-    "title": "塞尔达传说 众神的三角力量2",
+    "slug": "super-mario-3d-world",
+    "title": "超级马力欧 3D世界",
     "year": 2013,
-    "score": 91
+    "score": 93
+  },
+  {
+    "slug": "super-mario-galaxy",
+    "title": "超级马力欧 银河",
+    "year": 2007,
+    "score": 97
+  },
+  {
+    "slug": "super-mario-odyssey",
+    "title": "超级马力欧 奥德赛",
+    "year": 2017,
+    "score": 97
   }
 ]

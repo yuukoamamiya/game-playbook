@@ -1,26 +1,26 @@
 [
   {
-    "slug": "overwatch-2016",
-    "title": "守望先锋",
-    "year": 2016,
-    "score": 91
-  },
-  {
-    "slug": "undertale",
-    "title": "传说之下",
-    "year": 2015,
-    "score": 92
-  },
-  {
-    "slug": "divinity-original-sin-ii",
-    "title": "神界：原罪2",
-    "year": 2017,
-    "score": 93
-  },
-  {
     "slug": "the-witcher-3-wild-hunt",
     "title": "巫师3：狂猎",
     "year": 2015,
     "score": 93
+  },
+  {
+    "slug": "elden-ring-shadow-of-the-erdtree",
+    "title": "艾尔登法环：黄金树幽影",
+    "year": 2024,
+    "score": 92
+  },
+  {
+    "slug": "xenoblade-chronicles",
+    "title": "异度神剑",
+    "year": 2010,
+    "score": 92
+  },
+  {
+    "slug": "dark-souls-ii",
+    "title": "黑暗之魂2",
+    "year": 2014,
+    "score": 91
   }
 ]

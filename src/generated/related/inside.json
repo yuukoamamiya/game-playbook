@@ -1,26 +1,26 @@
 [
   {
+    "slug": "shovel-knight",
+    "title": "铲子骑士",
+    "year": 2017,
+    "score": 91
+  },
+  {
     "slug": "sonic-mania",
     "title": "索尼克 狂欢",
     "year": 2018,
     "score": 91
   },
   {
-    "slug": "celeste",
-    "title": "蔚蓝",
-    "year": 2018,
-    "score": 92
+    "slug": "spelunky-2",
+    "title": "洞穴探险2",
+    "year": 2020,
+    "score": 91
   },
   {
-    "slug": "hollow-knight",
-    "title": "空洞骑士",
-    "year": 2018,
-    "score": 90
-  },
-  {
-    "slug": "super-smash-bros-ultimate",
-    "title": "任天堂明星大乱斗 特别版",
-    "year": 2018,
-    "score": 93
+    "slug": "yoshis-island-super-mario-advance-3",
+    "title": "超级马力欧A3 耀西岛",
+    "year": 2002,
+    "score": 91
   }
 ]

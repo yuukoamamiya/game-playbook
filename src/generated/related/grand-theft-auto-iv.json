@@ -1,26 +1,26 @@
 [
   {
-    "slug": "fallout-3",
-    "title": "辐射3",
-    "year": 2008,
-    "score": 91
+    "slug": "grand-theft-auto-chinatown-wars",
+    "title": "侠盗猎车手 血战唐人街",
+    "year": 2009,
+    "score": 93
   },
   {
-    "slug": "world-of-warcraft-wrath-of-the-lich-king",
-    "title": "魔兽世界：巫妖王之怒",
-    "year": 2008,
-    "score": 91
+    "slug": "grand-theft-auto-san-andreas",
+    "title": "侠盗猎车手：圣安地列斯",
+    "year": 2005,
+    "score": 93
   },
   {
-    "slug": "galactic-civilizations-ii-twilight-of-the-arnor",
-    "title": "银河文明 II：阿诺的黄昏",
-    "year": 2008,
-    "score": 92
-  },
-  {
-    "slug": "world-of-goo",
-    "title": "粘粘世界",
-    "year": 2008,
+    "slug": "grand-theft-auto-vice-city",
+    "title": "侠盗猎车手：罪恶都市",
+    "year": 2003,
     "score": 94
+  },
+  {
+    "slug": "grand-theft-auto-iii",
+    "title": "侠盗猎车手 III",
+    "year": 2002,
+    "score": 93
   }
 ]

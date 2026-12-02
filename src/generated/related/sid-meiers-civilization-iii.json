@@ -1,26 +1,26 @@
 [
   {
-    "slug": "black-and-white",
-    "title": "黑与白",
-    "year": 2001,
+    "slug": "sid-meiers-civilization-iv",
+    "title": "席德·梅尔的文明IV",
+    "year": 2005,
+    "score": 94
+  },
+  {
+    "slug": "sid-meiers-civilization-v",
+    "title": "文明V",
+    "year": 2010,
     "score": 90
   },
   {
-    "slug": "tony-hawks-pro-skater-3",
-    "title": "托尼·霍克职业滑板3",
-    "year": 2001,
-    "score": 91
+    "slug": "sid-meiers-alpha-centauri",
+    "title": "席德·梅尔的半人马座阿尔法星",
+    "year": 1999,
+    "score": 92
   },
   {
-    "slug": "deus-ex",
-    "title": "杀出重围",
+    "slug": "the-sims",
+    "title": "模拟人生",
     "year": 2000,
-    "score": 90
-  },
-  {
-    "slug": "freedom-force",
-    "title": "自由力量",
-    "year": 2002,
-    "score": 90
+    "score": 92
   }
 ]

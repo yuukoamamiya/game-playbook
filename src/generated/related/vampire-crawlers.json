@@ -1,26 +1,14 @@
 [
   {
-    "slug": "fields-of-mistria",
-    "title": "米斯特里亚牧场",
-    "year": 2026,
-    "score": 88
+    "slug": "vampire-survivors",
+    "title": "吸血鬼幸存者",
+    "year": 2022,
+    "score": 86
   },
   {
-    "slug": "phantom-blade-zero",
-    "title": "影之刃零",
-    "year": 2026,
-    "score": 88
-  },
-  {
-    "slug": "forza-horizon-6",
-    "title": "极限竞速：地平线 6",
-    "year": 2026,
-    "score": 90
-  },
-  {
-    "slug": "mina-the-hollower",
-    "title": "挖掘者米娜",
-    "year": 2026,
+    "slug": "balatro",
+    "title": "小丑牌",
+    "year": 2024,
     "score": 90
   }
 ]

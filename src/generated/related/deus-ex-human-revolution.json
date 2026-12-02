@@ -1,26 +1,26 @@
 [
   {
-    "slug": "total-war-shogun-2",
-    "title": "全面战争：幕府将军2",
-    "year": 2011,
+    "slug": "deus-ex",
+    "title": "杀出重围",
+    "year": 2000,
     "score": 90
   },
   {
-    "slug": "batman-arkham-city",
-    "title": "蝙蝠侠：阿卡姆之城",
-    "year": 2011,
-    "score": 91
+    "slug": "bayonetta",
+    "title": "猎天使魔女",
+    "year": 2017,
+    "score": 90
   },
   {
-    "slug": "minecraft",
-    "title": "我的世界",
-    "year": 2011,
-    "score": 93
+    "slug": "dave-the-diver",
+    "title": "潜水员戴夫",
+    "year": 2023,
+    "score": 90
   },
   {
-    "slug": "the-elder-scrolls-v-skyrim",
-    "title": "上古卷轴5：天际",
-    "year": 2011,
-    "score": 94
+    "slug": "god-of-war-ragnarok",
+    "title": "战神：诸神黄昏",
+    "year": 2024,
+    "score": 90
   }
 ]

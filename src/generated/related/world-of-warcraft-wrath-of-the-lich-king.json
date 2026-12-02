@@ -1,26 +1,26 @@
 [
   {
-    "slug": "fallout-3",
-    "title": "辐射3",
-    "year": 2008,
+    "slug": "world-of-warcraft-the-burning-crusade",
+    "title": "魔兽世界：燃烧的远征",
+    "year": 2007,
     "score": 91
   },
   {
-    "slug": "galactic-civilizations-ii-twilight-of-the-arnor",
-    "title": "银河文明 II：阿诺的黄昏",
-    "year": 2008,
-    "score": 92
-  },
-  {
-    "slug": "grand-theft-auto-iv",
-    "title": "侠盗猎车手 IV",
-    "year": 2008,
+    "slug": "world-of-warcraft-cataclysm",
+    "title": "魔兽世界：大地的裂变",
+    "year": 2010,
     "score": 90
   },
   {
-    "slug": "world-of-goo",
-    "title": "粘粘世界",
-    "year": 2008,
-    "score": 94
+    "slug": "world-of-warcraft",
+    "title": "魔兽世界",
+    "year": 2004,
+    "score": 93
+  },
+  {
+    "slug": "final-fantasy-xiv-endwalker",
+    "title": "最终幻想14：晓月之终途",
+    "year": 2021,
+    "score": 92
   }
 ]

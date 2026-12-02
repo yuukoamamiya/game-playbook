@@ -1,26 +1,14 @@
 [
   {
-    "slug": "mass-effect-2",
-    "title": "质量效应2",
-    "year": 2010,
-    "score": 94
-  },
-  {
-    "slug": "sid-meiers-civilization-v",
-    "title": "文明V",
-    "year": 2010,
-    "score": 90
-  },
-  {
-    "slug": "world-of-warcraft-cataclysm",
-    "title": "魔兽世界：大地的裂变",
-    "year": 2010,
-    "score": 90
-  },
-  {
-    "slug": "minecraft",
-    "title": "我的世界",
-    "year": 2011,
+    "slug": "homeworld",
+    "title": "家园",
+    "year": 1999,
     "score": 93
+  },
+  {
+    "slug": "age-of-empires-ii-the-age-of-kings",
+    "title": "帝国时代2：帝王时代",
+    "year": 1999,
+    "score": 92
   }
 ]

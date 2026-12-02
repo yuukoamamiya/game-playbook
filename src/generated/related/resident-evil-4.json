@@ -1,26 +1,26 @@
 [
   {
-    "slug": "against-the-storm",
-    "title": "风暴之城",
-    "year": 2023,
+    "slug": "resident-evil-requiem",
+    "title": "生化危机：安魂曲",
+    "year": 2026,
+    "score": 92
+  },
+  {
+    "slug": "resident-evil-2-deluxe-edition",
+    "title": "生化危机2 豪华版",
+    "year": 2026,
+    "score": 93
+  },
+  {
+    "slug": "resident-evil-4-2005",
+    "title": "生化危机4（2005）",
+    "year": 2005,
+    "score": 96
+  },
+  {
+    "slug": "resident-evil-remake",
+    "title": "生化危机（2002）",
+    "year": 2002,
     "score": 91
-  },
-  {
-    "slug": "dave-the-diver",
-    "title": "潜水员戴夫",
-    "year": 2023,
-    "score": 90
-  },
-  {
-    "slug": "hi-fi-rush",
-    "title": "完美音浪",
-    "year": 2023,
-    "score": 90
-  },
-  {
-    "slug": "slay-the-princess",
-    "title": "杀死公主",
-    "year": 2023,
-    "score": 90
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "slug": "divinity-original-sin",
-    "title": "神界：原罪",
-    "year": 2014,
-    "score": 87
+    "slug": "queens-domain",
+    "title": "女王魔域",
+    "year": 2026,
+    "score": 91
   },
   {
-    "slug": "dota-2",
-    "title": "Dota 2",
-    "year": 2013,
-    "score": 90
-  },
-  {
-    "slug": "undertale",
-    "title": "传说之下",
-    "year": 2015,
+    "slug": "elden-ring-shadow-of-the-erdtree",
+    "title": "艾尔登法环：黄金树幽影",
+    "year": 2024,
     "score": 92
   },
   {
-    "slug": "the-witcher-3-wild-hunt",
-    "title": "巫师3：狂猎",
-    "year": 2015,
-    "score": 93
+    "slug": "final-fantasy-vii-rebirth",
+    "title": "最终幻想7 重生",
+    "year": 2025,
+    "score": 90
+  },
+  {
+    "slug": "the-witcher-3-wild-hunt-blood-and-wine",
+    "title": "巫师3：狂猎－血与酒",
+    "year": 2016,
+    "score": 92
   }
 ]

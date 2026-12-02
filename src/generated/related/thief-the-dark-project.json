@@ -1,26 +1,26 @@
 [
   {
-    "slug": "baldurs-gate",
-    "title": "博德之门",
-    "year": 1998,
-    "score": 91
-  },
-  {
-    "slug": "grim-fandango",
-    "title": "冥界狂想曲",
-    "year": 1998,
-    "score": 94
-  },
-  {
-    "slug": "half-life",
-    "title": "半条命",
-    "year": 1998,
-    "score": 96
-  },
-  {
-    "slug": "age-of-empires-ii-the-age-of-kings",
-    "title": "帝国时代2：帝王时代",
-    "year": 1999,
+    "slug": "bayonetta-2",
+    "title": "猎天使魔女2",
+    "year": 2014,
     "score": 92
+  },
+  {
+    "slug": "prince-of-persia-the-sands-of-time",
+    "title": "波斯王子：时之沙",
+    "year": 2003,
+    "score": 92
+  },
+  {
+    "slug": "tom-clancys-splinter-cell-chaos-theory",
+    "title": "汤姆·克兰西的细胞分裂：混沌理论",
+    "year": 2005,
+    "score": 92
+  },
+  {
+    "slug": "batman-arkham-asylum",
+    "title": "蝙蝠侠：阿卡姆疯人院",
+    "year": 2009,
+    "score": 91
   }
 ]

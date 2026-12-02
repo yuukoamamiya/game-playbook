@@ -1,26 +1,26 @@
 [
   {
-    "slug": "dark-souls-ii",
-    "title": "黑暗之魂2",
-    "year": 2014,
+    "slug": "divinity-original-sin-ii",
+    "title": "神界：原罪2",
+    "year": 2017,
+    "score": 93
+  },
+  {
+    "slug": "baldurs-gate",
+    "title": "博德之门",
+    "year": 1998,
     "score": 91
   },
   {
-    "slug": "dota-2",
-    "title": "Dota 2",
-    "year": 2013,
-    "score": 90
+    "slug": "disco-elysium",
+    "title": "极乐迪斯科",
+    "year": 2019,
+    "score": 91
   },
   {
-    "slug": "undertale",
-    "title": "传说之下",
-    "year": 2015,
-    "score": 92
-  },
-  {
-    "slug": "the-witcher-3-wild-hunt",
-    "title": "巫师3：狂猎",
-    "year": 2015,
-    "score": 93
+    "slug": "dragon-age-origins",
+    "title": "龙腾世纪：起源",
+    "year": 2009,
+    "score": 91
   }
 ]

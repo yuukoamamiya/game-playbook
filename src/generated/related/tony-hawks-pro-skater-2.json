@@ -1,26 +1,14 @@
 [
   {
-    "slug": "baldurs-gate-ii-shadows-of-amn",
-    "title": "博德之门2：安姆的阴影",
-    "year": 2000,
-    "score": 95
-  },
-  {
-    "slug": "the-sims",
-    "title": "模拟人生",
-    "year": 2000,
-    "score": 92
-  },
-  {
-    "slug": "the-longest-journey",
-    "title": "最长的旅程",
-    "year": 2000,
+    "slug": "tony-hawks-pro-skater-3",
+    "title": "托尼·霍克职业滑板3",
+    "year": 2001,
     "score": 91
   },
   {
-    "slug": "the-operative-no-one-lives-forever",
-    "title": "无人永生",
-    "year": 2000,
+    "slug": "tony-hawks-pro-skater-4",
+    "title": "托尼·霍克职业滑板4",
+    "year": 2002,
     "score": 91
   }
 ]
