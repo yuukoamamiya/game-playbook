@@ -1,5 +1,6 @@
 import React from 'react';
 import Head from '@docusaurus/Head';
+import {escapeJsonLd} from '../lib/jsonLd';
 
 type SeoMetaProps = {
   title: string;
@@ -56,7 +57,7 @@ export default function SeoMeta({
       <meta name="twitter:description" content={description} />
       {image && <meta name="twitter:image" content={image} />}
       {image && <meta name="twitter:image:alt" content={title} />}
-      {schema && <script type="application/ld+json">{schema}</script>}
+      {schema && <script type="application/ld+json">{escapeJsonLd(schema)}</script>}
     </Head>
   );
 }

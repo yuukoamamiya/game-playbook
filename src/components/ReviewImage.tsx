@@ -12,22 +12,24 @@ type LightboxItem = {
   alt: string;
 };
 
+function escapeAttributeSelector(value: string): string {
+  if (typeof CSS !== 'undefined' && typeof CSS.escape === 'function') {
+    return CSS.escape(value);
+  }
+  return value.replace(/["\\]/g, '\\$&');
+}
+
 export default function ReviewImage({src, alt = '', group}: ReviewImageProps): React.ReactElement {
   const [items, setItems] = useState<LightboxItem[]>([]);
   const [index, setIndex] = useState(0);
-  const [portalHost, setPortalHost] = useState<HTMLElement | null>(null);
   const triggerRef = useRef<HTMLButtonElement | null>(null);
   const dialogRef = useRef<HTMLDivElement | null>(null);
   const closeButtonRef = useRef<HTMLButtonElement | null>(null);
 
-  // SSR/SSG 阶段没有 document，挂载后再拿 body 作为 portal 容器。
-  useEffect(() => {
-    setPortalHost(document.body);
-  }, []);
-
   const open = useCallback(() => {
+    const escapedGroup = escapeAttributeSelector(group);
     const nodes = Array.from(
-      document.querySelectorAll<HTMLImageElement>(`img[data-review-group="${group}"]`),
+      document.querySelectorAll<HTMLImageElement>(`img[data-review-group="${escapedGroup}"]`),
     );
     if (nodes.length === 0) return;
     const list = nodes.map((node) => ({
@@ -54,8 +56,12 @@ export default function ReviewImage({src, alt = '', group}: ReviewImageProps): R
 
   useEffect(() => {
     if (items.length === 0) return undefined;
-    // Move focus into the dialog so keyboard users are not left tabbing through
-    // the page behind the lightbox.
+    // Move focus into the dialog and mark the page root inert so keyboard and
+    // screen-reader users stay inside the lightbox.
+    const appRoot = document.getElementById('__docusaurus') as (HTMLElement & {inert?: boolean}) | null;
+    const previousInert = appRoot?.inert ?? false;
+    if (appRoot) appRoot.inert = true;
+
     closeButtonRef.current?.focus();
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') close();
@@ -83,6 +89,7 @@ export default function ReviewImage({src, alt = '', group}: ReviewImageProps): R
     return () => {
       window.removeEventListener('keydown', onKeyDown);
       document.body.style.overflow = previousOverflow;
+      if (appRoot) appRoot.inert = previousInert;
     };
   }, [close, items.length, step]);
 
@@ -107,7 +114,7 @@ export default function ReviewImage({src, alt = '', group}: ReviewImageProps): R
           className="review-image"
         />
       </button>
-      {current && portalHost && createPortal(
+      {current && typeof document !== 'undefined' && createPortal(
         <div
           ref={dialogRef}
           className="review-lightbox"
@@ -121,7 +128,10 @@ export default function ReviewImage({src, alt = '', group}: ReviewImageProps): R
             type="button"
             className="review-lightbox__close"
             aria-label="关闭"
-            onClick={close}
+            onClick={(event) => {
+              event.stopPropagation();
+              close();
+            }}
           >
             ×
           </button>
@@ -159,7 +169,7 @@ export default function ReviewImage({src, alt = '', group}: ReviewImageProps): R
             </button>
           )}
         </div>,
-        portalHost,
+        document.body,
       )}
     </>
   );

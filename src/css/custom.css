@@ -45,7 +45,6 @@ html, body { background: var(--ifm-background-color); }
 .navbar { border-bottom: 1px solid var(--ifm-color-emphasis-200); }
 .navbar__title { font-family: var(--ifm-font-family-monospace); font-size: 13px; letter-spacing: .04em; }
 .navbar__link { font-size: 13px; }
-.navbar__item--quiet { color: var(--ifm-color-emphasis-500); font: 500 10px var(--ifm-font-family-monospace); letter-spacing: .12em; }
 .footer { padding: 42px 0; }
 .footer__title, .footer__item { font-size: 13px; }
 [data-theme='dark'] {

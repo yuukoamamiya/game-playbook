@@ -1,8 +1,11 @@
 import React from 'react';
 import Head from '@docusaurus/Head';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {useBreadcrumbsStructuredData} from '@docusaurus/plugin-content-docs/client';
 import type {Props} from '@theme/DocBreadcrumbs/StructuredData';
+import {serializeJsonLd} from '../../../lib/jsonLd';
+import {GAMES_INDEX_LABEL, GAMES_INDEX_PATH, isGameDocBreadcrumbs} from '../shared';
 
 type ListItem = {
   '@type': 'ListItem';
@@ -19,6 +22,7 @@ type ListItem = {
 export default function DocBreadcrumbsStructuredData({breadcrumbs}: Props): React.ReactElement {
   const {siteConfig} = useDocusaurusContext();
   const base = `${siteConfig.url}${siteConfig.baseUrl}`.replace(/\/+$/, '');
+  const gamesIndexPath = useBaseUrl(GAMES_INDEX_PATH);
   const structuredData = useBreadcrumbsStructuredData({breadcrumbs});
   const current = structuredData.itemListElement as ListItem[];
 
@@ -29,16 +33,12 @@ export default function DocBreadcrumbsStructuredData({breadcrumbs}: Props): Reac
     item: `${base}/`,
   }];
 
-  const isGamePage = breadcrumbs.some((breadcrumb) => (
-    breadcrumb.href?.startsWith('/docs/games/')
-    && breadcrumb.href !== '/docs/games/'
-  ));
-  if (isGamePage) {
+  if (isGameDocBreadcrumbs(breadcrumbs, gamesIndexPath)) {
     items.push({
       '@type': 'ListItem',
       position: 2,
-      name: '游戏文档库',
-      item: `${base}/docs/games/`,
+      name: GAMES_INDEX_LABEL,
+      item: `${siteConfig.url.replace(/\/+$/, '')}${gamesIndexPath}`,
     });
   }
   items.push(...current);
@@ -46,7 +46,7 @@ export default function DocBreadcrumbsStructuredData({breadcrumbs}: Props): Reac
   return (
     <Head>
       <script type="application/ld+json">
-        {JSON.stringify({
+        {serializeJsonLd({
           ...structuredData,
           itemListElement: items.map((item, index) => ({...item, position: index + 1})),
         })}

@@ -1,10 +1,11 @@
-import React, {useMemo, useState} from 'react';
+import React, {useEffect, useMemo, useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import gamesData from '../generated/games.json';
 import mediaLabelsData from '../generated/media-labels.json';
+import {serializeJsonLd} from '../lib/jsonLd';
 import {mergeGames, type GameRecord, type MediaSource, type MergedGame} from '../lib/mergeGames';
 import styles from './index.module.css';
 
@@ -93,11 +94,29 @@ export default function Home(): React.ReactNode {
   const [platform, setPlatform] = useState(ALL_PLATFORMS);
   const [mediaSelection, setMediaSelection] = useState(ALL_MEDIA);
   const [sortOrder, setSortOrder] = useState<SortOrder>('score');
+  const hydratedRef = useRef(false);
 
   const platforms = useMemo(
     () => [ALL_PLATFORMS, ...Array.from(new Set(games.map((game) => game.platform))).sort(compareText)],
     [],
   );
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const initialPlatform = params.get('platform');
+    const initialMedia = params.get('media');
+    const initialSort = params.get('sort');
+    if (initialPlatform && platforms.includes(initialPlatform)) {
+      setPlatform(initialPlatform);
+    }
+    if (initialMedia && initialMedia !== ALL_MEDIA) {
+      setMediaSelection(initialMedia);
+    }
+    if (initialSort && isSortOrder(initialSort)) {
+      setSortOrder(initialSort);
+    }
+    hydratedRef.current = true;
+  }, [platforms]);
 
   const {catalogGames, translatedCount} = useMemo(() => {
     const merged = mergeGames(games);
@@ -113,6 +132,7 @@ export default function Home(): React.ReactNode {
       .sort((left, right) => (
         (right.score ?? -1) - (left.score ?? -1)
         || (left.releaseYear ?? 0) - (right.releaseYear ?? 0)
+        || compareText(left.slug, right.slug)
       ))
       .slice(0, 20);
 
@@ -164,16 +184,39 @@ export default function Home(): React.ReactNode {
   // 一次不存在的选项再重置（那会造成选中项闪烁）。
   const media = mediaOptions.includes(mediaSelection) ? mediaSelection : ALL_MEDIA;
 
-  const visibleGames = useMemo(() => mergeGames(platformGames.filter(
-    (game) => media === ALL_MEDIA || game.sources.some((source) => mediaFilterKey(source) === media),
-  )).sort((left, right) => {
-    // mergeGames 返回新数组，这里的 sort 不会改动静态数据。
+  useEffect(() => {
+    if (!hydratedRef.current) return;
+    const params = new URLSearchParams();
+    if (platform !== ALL_PLATFORMS) params.set('platform', platform);
+    if (media !== ALL_MEDIA) params.set('media', media);
+    if (sortOrder !== 'score') params.set('sort', sortOrder);
+    const query = params.toString();
+    const nextUrl = `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash}`;
+    const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+    if (nextUrl !== currentUrl) {
+      window.history.replaceState(null, '', nextUrl);
+    }
+  }, [media, platform, sortOrder]);
+
+  // 合并与排序拆成两段 memo：仅切换排序时不重建 MergedGame 对象，保证
+  // React.memo(GameCard) 在排序切换时真正复用卡片实例。
+  const filteredGames = useMemo(
+    () => mergeGames(platformGames.filter(
+      (game) => media === ALL_MEDIA || game.sources.some((source) => mediaFilterKey(source) === media),
+    )),
+    [media, platformGames],
+  );
+
+  const visibleGames = useMemo(() => [...filteredGames].sort((left, right) => {
     if (sortOrder === 'year') {
       return (right.releaseYear ?? 0) - (left.releaseYear ?? 0)
-        || (right.score ?? -1) - (left.score ?? -1);
+        || (right.score ?? -1) - (left.score ?? -1)
+        || compareText(left.slug, right.slug);
     }
-    return (right.score ?? -1) - (left.score ?? -1) || (right.releaseYear ?? 0) - (left.releaseYear ?? 0);
-  }), [media, platformGames, sortOrder]);
+    return (right.score ?? -1) - (left.score ?? -1)
+      || (right.releaseYear ?? 0) - (left.releaseYear ?? 0)
+      || compareText(left.slug, right.slug);
+  }), [filteredGames, sortOrder]);
 
   return (
     <Layout
@@ -181,7 +224,7 @@ export default function Home(): React.ReactNode {
       description={homeDescription}
     >
       <Head>
-        <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
+        <script type="application/ld+json">{serializeJsonLd(structuredData)}</script>
       </Head>
       <main className={styles.shelf}>
         <header className={styles.header}>

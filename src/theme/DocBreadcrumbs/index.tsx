@@ -5,8 +5,10 @@ import {useSidebarBreadcrumbs} from '@docusaurus/plugin-content-docs/client';
 import {useHomePageRoute} from '@docusaurus/theme-common/internal';
 import Link from '@docusaurus/Link';
 import {translate} from '@docusaurus/Translate';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import HomeBreadcrumbItem from '@theme/DocBreadcrumbs/Items/Home';
 import DocBreadcrumbsStructuredData from '@theme/DocBreadcrumbs/StructuredData';
+import {GAMES_INDEX_LABEL, GAMES_INDEX_PATH, isGameDocBreadcrumbs} from './shared';
 
 import styles from './styles.module.css';
 
@@ -64,16 +66,15 @@ function BreadcrumbsItem({
 export default function DocBreadcrumbs(): ReactNode {
   const breadcrumbs = useSidebarBreadcrumbs();
   const homePageRoute = useHomePageRoute();
+  const gamesIndexPath = useBaseUrl(GAMES_INDEX_PATH);
 
   if (!breadcrumbs) {
     return null;
   }
 
-  const isGamePage = breadcrumbs.some((item) => (
-    item.href?.startsWith('/docs/games/') && item.href !== '/docs/games/'
-  ));
+  const isGamePage = isGameDocBreadcrumbs(breadcrumbs, gamesIndexPath);
   const visibleItems: VisibleItem[] = isGamePage
-    ? [{label: '游戏文档库', href: '/docs/games/', type: 'link'}, ...breadcrumbs]
+    ? [{label: GAMES_INDEX_LABEL, href: gamesIndexPath, type: 'link'}, ...breadcrumbs]
     : breadcrumbs;
 
   return (
