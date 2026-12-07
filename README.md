@@ -32,7 +32,7 @@ npm run verify
 - `static/img/og/` — 评分最高 50 个页面的 1200×630 OG 裁剪图，其余页面回退到头图；用 `npm run og-images` 生成
 - `scripts/` — 校验、生成和采集脚本，`scripts/lib/` 是采集公共库，`scripts/archive/` 里是已经用过的一次性脚本
 - `src/lib/mergeGames.ts` — 平台记录合并（最高分/最早年/最高分 URL），首页、侧边栏、SEO 生成和回归测试共用这一份
-- `src/generated/` — 构建时生成的 `games.json`、`catalog.json`，以及按页拆分的 `versions/`、`reviews/`、`seo/`、`related/`；版本表、SEO 元数据和相关游戏都从这里读取，避免文档页全量引入大 JSON
+- `src/generated/` — 构建时生成的 `games.json`、`catalog.json`，以及按页拆分的 `versions/`、`seo/`、`related/`；版本表、SEO 元数据和相关游戏都从这里读取，避免文档页全量引入大 JSON
 - `plugins/` — MDX 编译插件：SEO 元数据、版本表、来源链接、相关游戏
 - `AGENTS.md` — 字段含义、日常维护步骤和协作约定（要动这个仓库，先读它）
 - `DESIGN.md` / `TODO.md` — 视觉规则 / 待办

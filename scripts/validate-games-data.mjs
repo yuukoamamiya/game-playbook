@@ -131,9 +131,13 @@ for (const [index, game] of games.entries()) {
     if (source?.site && !(source.site in mediaLabels)) {
       error(`${prefix}: site ${source.site} has no entry in mediaLabels`);
     }
-    if (source?.filter_group !== undefined && (
-      typeof source.filter_group !== 'string' || !source.filter_group.trim()
-    )) error(`${prefix}: filter_group must be a non-empty string when present`);
+    if (source?.filter_group !== undefined) {
+      if (typeof source.filter_group !== 'string' || !source.filter_group.trim()) {
+        error(`${prefix}: filter_group must be a non-empty string when present`);
+      } else if (!(source.filter_group in mediaLabels)) {
+        error(`${prefix}: filter_group ${source.filter_group} has no entry in mediaLabels`);
+      }
+    }
     if (source?.url && !isHttpUrl(source.url)) error(`${prefix}: invalid URL`);
     if (source?.url && source?.site) {
       const sites = urlSites.get(source.url) ?? new Set();
@@ -154,12 +158,6 @@ for (const [url, sites] of urlSites) {
 // A page_slug destination must resolve directly to a document. The document
 // can intentionally represent a version-only page with no same-slug record.
 for (const message of validatePageAliases(games, documentSlugs)) error(message);
-
-for (const pageSlug of rowsBySlug.keys()) {
-  if (!documentSlugs.has(pageSlug)) {
-    error(`page ${pageSlug}: missing document`);
-  }
-}
 
 const expectedDocs = new Set([...rowsBySlug.keys()]);
 const seenDocs = new Set();
@@ -194,6 +192,25 @@ for (const document of documents) {
   if (!source.includes(imageRef)) error(`${document.file}: missing page image ${imageRef}`);
   try { await access(resolve(imagePath, `${slug}.webp`)); }
   catch { error(`${document.file}: image file does not exist for ${slug}`); }
+
+  for (const match of source.matchAll(/<ReviewImage\b[^>]*src\s*=\s*(?:"([^"]+)"|'([^']+)')/g)) {
+    const src = match[1] ?? match[2];
+    if (!src.startsWith('/img/reviews-gs/')) {
+      error(`${document.file}: ReviewImage src must point to /img/reviews-gs/: ${src}`);
+      continue;
+    }
+    const rel = src.slice('/img/reviews-gs/'.length);
+    const slash = rel.indexOf('/');
+    if (slash <= 0 || slash === rel.length - 1) {
+      error(`${document.file}: invalid ReviewImage src path: ${src}`);
+      continue;
+    }
+    const imgSlug = rel.slice(0, slash);
+    const imgFile = rel.slice(slash + 1);
+    const enImgPath = resolve(root, 'content/reviews/en', imgSlug, 'images', imgFile);
+    try { await access(enImgPath); }
+    catch { error(`${document.file}: ReviewImage source does not exist: ${src}`); }
+  }
 
   const knownSites = new Set((rowsBySlug.get(slug) ?? []).flatMap((game) => (
     game.sources.map((item) => item.site)
@@ -239,6 +256,50 @@ try {
         error(`game-intros: ${slug} must be a non-empty string`);
       } else if (intro.trim().length > 320) {
         warning(`game-intros: ${slug} is longer than 320 characters`);
+      }
+    }
+  }
+} catch (cause) {
+  if (cause.code !== 'ENOENT') throw cause;
+}
+
+// Confirmed links feed add-confirmed-links.mjs. Validate its schema and keys
+// so typos fail early instead of being skipped or rejected during a write pass.
+try {
+  const confirmed = JSON.parse(await readFile(resolve(root, 'data/confirmed-links.json'), 'utf8'));
+  if (!Array.isArray(confirmed)) {
+    error('data/confirmed-links.json must contain a JSON array');
+  } else {
+    const knownRecordSlugs = new Set(games.map((game) => game.slug));
+    for (const [entryIndex, entry] of confirmed.entries()) {
+      const prefix = `confirmed-links entry ${entryIndex + 1}`;
+      if (!entry || typeof entry !== 'object' || Array.isArray(entry)) {
+        error(`${prefix}: must be an object`);
+        continue;
+      }
+      for (const field of ['slug', 'site', 'url']) {
+        if (typeof entry[field] !== 'string' || !entry[field].trim()) {
+          error(`${prefix}: missing ${field}`);
+        }
+      }
+      if (typeof entry.slug === 'string' && entry.slug && !knownRecordSlugs.has(entry.slug)) {
+        error(`${prefix}: unknown slug ${entry.slug}`);
+      }
+      if (typeof entry.site === 'string' && entry.site && !(entry.site in mediaLabels)) {
+        error(`${prefix}: site ${entry.site} has no entry in mediaLabels`);
+      }
+      if (typeof entry.url === 'string' && entry.url && !isHttpUrl(entry.url)) {
+        error(`${prefix}: invalid URL`);
+      }
+      if (entry.kind !== undefined && !allowedKinds.has(entry.kind)) {
+        error(`${prefix}: unknown kind ${entry.kind}`);
+      }
+      if (entry.filter_group !== undefined) {
+        if (typeof entry.filter_group !== 'string' || !entry.filter_group.trim()) {
+          error(`${prefix}: filter_group must be a non-empty string when present`);
+        } else if (!(entry.filter_group in mediaLabels)) {
+          error(`${prefix}: filter_group ${entry.filter_group} has no entry in mediaLabels`);
+        }
       }
     }
   }

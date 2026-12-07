@@ -29,14 +29,14 @@
 data/metacritic-games.json       主数据：游戏 × 平台记录及 sources
 data/game-intros.json            原创中文导语（编辑性介绍；平台/评分/年份等结构化事实仍以主数据为准）
 data/confirmed-links.json        人工确认的媒体入口（add-confirmed-links 批量写入用）
-src/generated/                   由主数据和英文源生成的前台数据，不手工编辑（games、media-labels、catalog、按 slug 拆分的 versions/<slug>.json、reviews/<slug>.json、seo/<slug>.json、related/<slug>.json）
+src/generated/                   由主数据和英文源生成的前台数据，不手工编辑（games、media-labels、catalog、按 slug 拆分的 versions/<slug>.json、seo/<slug>.json、related/<slug>.json）
 src/lib/mergeGames.ts            全站唯一的平台记录合并逻辑（前台、sidebars、SEO 生成共用，回归测试直接测这份 TS）
 sidebars.ts                      左侧文档列表：读取 src/generated/games.json，按发售年份分组
 src/pages/index.tsx              首页：合并游戏记录、筛选、评分和媒体入口
 src/pages/index.module.css       首页样式
 src/components/                  可复用 React 组件：ReviewTabs、SeoMeta、GameIndex 等
 src/theme/                       Docusaurus 主题组件注册与 swizzle（MDXComponents、LastUpdated、Breadcrumbs）
-plugins/                         MDX 编译插件：SEO 元数据、版本表、来源链接、相关游戏
+plugins/                         MDX 编译插件：SEO 元数据、版本表、译文标签裁剪、来源链接、相关游戏
 content/reviews/en/              私有英文来源，不会随 docs 发布
 docs/games/                      公开的中文游戏页面，每个 slug 一页
 docs/about.md                    收录标准、数据来源与译文说明
@@ -111,7 +111,7 @@ docs/agent-history.md            历史决策记录，不作为当前待办清�
 
 ### 生成物和英文来源
 
-`src/generated/games.json`、`media-labels.json`、`catalog.json` 都是生成文件，改完主数据或英文源后运行 `npm run generate-data`，不要直接编辑。`games.json` 只输出前台真正读取的字段；`catalog.json` 是按页面 slug 合并后的目录（含英文名、描述和可选导语），供 `/docs/games/` 索引页和 `llms.txt` 使用。生成时还会输出按 slug 拆分的 `src/generated/versions/<slug>.json`（版本表）、`reviews/<slug>.json`（该页译文标签清单）、`seo/<slug>.json`（description、Open Graph 与 JSON-LD）和 `related/<slug>.json`（相关游戏），避免文档页全量引入大 JSON。
+`src/generated/games.json`、`media-labels.json`、`catalog.json` 都是生成文件，改完主数据或英文源后运行 `npm run generate-data`，不要直接编辑。`games.json` 只输出前台真正读取的字段；`catalog.json` 是按页面 slug 合并后的目录（含英文名、描述和可选导语），供 `/docs/games/` 索引页和 `llms.txt` 使用。生成时还会输出按 slug 拆分的 `src/generated/versions/<slug>.json`（版本表）、`seo/<slug>.json`（description、Open Graph 与 JSON-LD）和 `related/<slug>.json`（相关游戏），避免文档页全量引入大 JSON。未翻译的 `<ReviewTab>` 由 `plugins/remark-review-tabs.mjs` 在编译期直接裁剪，无需在客户端再动态请求列表。
 
 英文来源放在 `content/reviews/en/`，只用于翻译、摘要和核对；公开内容放在对应的 `docs/games/<slug>.mdx`。命名约定：新记录统一存为 `content/reviews/en/<slug>/<site>.md`；早期记录的主来源（基本是 IGN）是扁平的 `content/reviews/en/<slug>.md`，保留现状、不要搬迁。同一媒体有多篇时文件名要能区分文章，中文页 frontmatter 的 `source_file` 指向该页实际使用的那份，校验会检查它存在。一个游戏只有一个公开页，多个媒体通过 `ReviewTabs` / `ReviewTab` 切换，同一媒体多篇时为每个标签设唯一 `id`。
 
@@ -122,7 +122,7 @@ docs/agent-history.md            历史决策记录，不作为当前待办清�
 ### SEO 与 GEO
 
 - 游戏页的 `description`、`og:*`、`twitter:*` 和 JSON-LD 由 `plugins/remark-seo-meta.mjs` 在编译时从 `src/generated/seo/<slug>.json` 注入，不要在 238 个 MDX 里手工维护这些字段。
-- 每页末尾的「相关游戏」由 remark 插件生成；description、Open Graph 和 JSON-LD 只写入 `<head>`，不在正文里渲染。不要把这些字段复制进 MDX。
+- 每页末尾的「相关游戏」由 remark 插件生成；多版本页面的「版本信息」表格由 `plugins/remark-game-versions.mjs` 自动注入（同时兼容已有 `<GameVersions>` 标签）；description、Open Graph 和 JSON-LD 只写入 `<head>`，不在正文里渲染。不要把这些字段复制进 MDX。
 - 原创中文导语放在 `data/game-intros.json`，按 `slug` 索引，缺失时页面不额外插入导语。导语是编辑性文字，可以交代作品年代、类型或设计背景；平台、评分、年份等结构化事实仍以主数据为准，不要在这里维护一份可解析的事实表。
 - Docusaurus 主题输出单独维护在 `src/theme/`：`LastUpdated` 负责中文「最后更新于」，`DocBreadcrumbs/StructuredData` 负责给面包屑补上站点根和文档库层级，`MDXComponents` 负责把「游戏头图」标记为 LCP eager。
 - `static/robots.txt` 显式列出允许的 AI 检索爬虫；`scripts/build-llms-txt.mjs` 在构建后从 `catalog.json` 生成 `build/llms.txt`。
@@ -192,7 +192,7 @@ GameSpot 正文插图放在 `content/reviews/en/<slug>/images/`，统一压成 W
 维护流程常用的：
 
 - `validate-games-data.mjs`（`npm run validate-data`）：校验主数据和中文页。未知字段报错，`platform` 有白名单，`page_slug` 检查目标存在且禁自指，`site` 缺 `mediaLabels` 直接报错。
-- `generate-games-data.mjs`（`npm run generate-data`）：生成 `src/generated/` 下的前台数据（含 `catalog.json` 与按 slug 拆分的 `versions/`、`reviews/`、`seo/`、`related/`）。
+- `generate-games-data.mjs`（`npm run generate-data`）：生成 `src/generated/` 下的前台数据（含 `catalog.json` 与按 slug 拆分的 `versions/`、`seo/`、`related/`）。
 - `build-llms-txt.mjs`（`npm run llms-txt`）：从 `catalog.json` 生成 `build/llms.txt`，只在构建后运行。
 - `check-seo-output.mjs`（`npm run check-seo`）：构建后逐页检查 description、og:image、canonical、h1 和 JSON-LD，失败时退出码非零。
 - `generate-og-images.mjs`（`npm run og-images`）：为评分最高的 50 个页面生成 1200×630 的 WebP OG 裁剪图，写入 `static/img/og/`；`--all` 覆盖全部，`--force` 重新生成。依赖 PATH 中的 `ffmpeg`。
@@ -225,7 +225,7 @@ npm run verify
 git diff --check
 ```
 
-`npm run verify` 是 `verify:fast` 的别名，依次执行数据校验、生成前台数据、脚本语法检查、类型检查和回归测试。回归测试直接 import `src/lib/mergeGames.ts`，依赖 Node 22.6+ 的类型擦除（脚本已带 `--experimental-strip-types`）。运行后确认 `src/generated/`（含 `catalog.json` 以及 `versions/`、`reviews/`、`seo/`、`related/` 按 slug 拆分文件）没有未提交的意外改动（生成物应与主数据保持一致）。只有需要验证完整静态构建或用户明确要求时才运行 `npm run build`；构建产物 `build/` 不提交。本地只改脚本时可用 `npm run verify:fast`（与 `verify` 相同，不含构建）。`npm run build` 在 Docusaurus 构建后还会跑 Pagefind、`llms-txt` 和 `check-seo`，所以 SEO 回归会在完整构建里暴露。
+`npm run verify` 是 `verify:fast` 的别名，依次执行数据校验、生成前台数据、脚本语法检查、类型检查和回归测试。回归测试直接 import `src/lib/mergeGames.ts`，依赖 Node 22.6+ 的类型擦除（脚本已带 `--experimental-strip-types`）。运行后确认 `src/generated/`（含 `catalog.json` 以及 `versions/`、`seo/`、`related/` 按 slug 拆分文件）没有未提交的意外改动（生成物应与主数据保持一致）。只有需要验证完整静态构建或用户明确要求时才运行 `npm run build`；构建产物 `build/` 不提交。本地只改脚本时可用 `npm run verify:fast`（与 `verify` 相同，不含构建）。`npm run build` 在 Docusaurus 构建后还会跑 Pagefind、`llms-txt` 和 `check-seo`，所以 SEO 回归会在完整构建里暴露。
 
 `.github/workflows/ci.yml` 拆为两个 job：`data-check`（校验、生成、生成物漂移检查、类型、语法、测试）先行，`site-build` 跑 `npm run build:ci`（同步插图 + Docusaurus 构建 + Pagefind + llms.txt + SEO 检查，不重复 validate/generate）。漂移检查必须放在 `generate-data` 之后；`site-build` 不跑生成，在那里检查永远不会产生 diff。
 

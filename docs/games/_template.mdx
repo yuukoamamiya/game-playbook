@@ -31,8 +31,6 @@ source_file: content/reviews/en/game-slug.md
 </ReviewTabs>
 
 <!--
-组件会自动识别哪些媒体有译文：只有内容非空（且不含“待补”）的 <ReviewTab> 才会显示。
-新增媒体只需再加一个 <ReviewTab site="…" label="…">，无需改组件或脚本。
-媒体清单由 npm run generate-data 生成的 src/generated/reviews.json 决定。
+组件与编译期插件会自动识别哪些媒体有译文：只有内容足够且不含“待补”占位的 <ReviewTab> 才会保留；多平台/多版本页面的「版本信息」表也会在编译期自动注入。
 媒体来源、文章类型、语言、评分和原文链接统一维护在 data/metacritic-games.json 的 sources 数组中；同一媒体可以有多篇文章。
 -->
