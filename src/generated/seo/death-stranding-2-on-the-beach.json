@@ -1,43 +1,10 @@
 {
-  "slug": "death-stranding-2-on-the-beach",
   "title": "死亡搁浅2：冥滩之上评测与 Metacritic 评分",
-  "titleEn": "Death Stranding 2: On The Beach",
   "description": "《死亡搁浅2：冥滩之上》（Death Stranding 2: On The Beach）是 2026 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《死亡搁浅2：冥滩之上》是小岛秀夫的续作，继续用送货、地形和怪异演出讲一个关于连接与隔离的故事。它比前作更怪、更大胆，适合已经接受过初代节奏的人。",
   "image": "/img/reviews-webp/death-stranding-2-on-the-beach.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/death-stranding-2-on-the-beach/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2026,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/death-stranding-2-on-the-beach/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/death-stranding-2-on-the-beach-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 7,
-      "url": "https://www.gamespot.com/reviews/death-stranding-2-review-tied-up/1900-6418377/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/death-stranding-2-on-the-beach-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

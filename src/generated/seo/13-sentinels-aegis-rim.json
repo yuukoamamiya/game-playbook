@@ -1,59 +1,10 @@
 {
-  "slug": "13-sentinels-aegis-rim",
   "title": "十三机兵防卫圈（13 Sentinels: Aegis Rim）评测与 Metacritic 评分",
-  "titleEn": "13 Sentinels: Aegis Rim",
   "description": "《十三机兵防卫圈》（13 Sentinels: Aegis Rim）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 88 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《十三机兵防卫圈》是 Vanillaware 的叙事冒险，用十三名少年的多线视角拼出一场跨越时间的科幻谜团，并用实时战术战斗串起战场。它适合喜欢慢慢拼真相、又能接受大量文本的人。",
   "image": "/img/reviews-webp/13-sentinels-aegis-rim.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/13-sentinels-aegis-rim/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2022,
-  "score": 88,
-  "metacriticUrl": "https://www.metacritic.com/game/13-sentinels-aegis-rim/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/13-sentinels-aegis-rim-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/13-sentinels-aegis-rim-review-wow-cool-robot/1900-6417569/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/13-sentinels-aegis-rim-review-a-heady-mix-of-sci-fi-passion-and-big-ideas"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rpgsite.net/review/12611-13-sentinels-aegis-rim-switch-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://rpgamer.com/review/13-sentinels-aegis-rim-review/"
-    }
-  ],
+  "heroWidth": 1024,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

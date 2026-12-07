@@ -1,35 +1,10 @@
 {
-  "slug": "the-legend-of-zelda-the-wind-waker-hd",
   "title": "塞尔达传说 风之杖HD 评测与 Metacritic 评分",
-  "titleEn": "The Legend of Zelda: The Wind Waker HD",
   "description": "《塞尔达传说 风之杖HD》（The Legend of Zelda: The Wind Waker HD）是 2013 年 Wii U 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《塞尔达传说 风之杖HD》是 GameCube 原作的 Wii U 高清版，保留卡通渲染和航海探索，并加快航行速度、优化界面。它适合想补系列最有冒险气质的一作、或第一次接触 3D 塞尔达的人。",
   "image": "/img/reviews-webp/the-legend-of-zelda-the-wind-waker-hd.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-the-wind-waker-hd/",
-  "platforms": [
-    "Wii U"
-  ],
-  "releaseYear": 2013,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-the-wind-waker-hd/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.8,
-      "url": "https://www.ign.com/articles/2013/09/17/the-legend-of-zelda-the-wind-waker-hd-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-the-wind-waker-hd-review/1900-6414506/"
-    }
-  ],
+  "heroWidth": 500,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

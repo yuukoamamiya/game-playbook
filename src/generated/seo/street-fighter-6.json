@@ -1,51 +1,10 @@
 {
-  "slug": "street-fighter-6",
   "title": "街头霸王6（Street Fighter 6）评测与 Metacritic 评分",
-  "titleEn": "Street Fighter 6",
   "description": "《街头霸王6》（Street Fighter 6）是 2023 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《街头霸王6》是 Capcom 的格斗游戏，用 Drive 系统、现代操作模式和内容丰富的 World Tour 与 Battle Hub 降低入门门槛。它适合想认真练格斗、又想有单机内容可玩的人。",
   "image": "/img/reviews-webp/street-fighter-6.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/street-fighter-6/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2023,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/street-fighter-6/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/street-fighter-6-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/street-fighter-6-review-battle-hardened/1900-6418073/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/street-fighter-6-review-social-silly-spectacular"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/street-fighter-6-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

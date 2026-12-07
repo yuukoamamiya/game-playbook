@@ -1,35 +1,10 @@
 {
-  "slug": "super-smash-bros-melee",
   "title": "任天堂明星大乱斗DX（Super Smash Bros. Melee）评测与 Metacritic 评分",
-  "titleEn": "Super Smash Bros. Melee",
   "description": "《任天堂明星大乱斗DX》（Super Smash Bros. Melee）是 2001 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《任天堂明星大乱斗DX》是 GameCube 上的系列第二作，以极快的节奏、取消技巧和至今仍活跃的竞技社区著称。它既是一代人的聚会游戏，也是平台格斗电竞的起点之一。",
   "image": "/img/reviews-webp/super-smash-bros-melee.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-smash-bros-melee/",
-  "platforms": [
-    "GameCube"
-  ],
-  "releaseYear": 2001,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/super-smash-bros-melee/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.6,
-      "url": "https://www.ign.com/articles/2001/12/03/super-smash-bros-melee"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.9,
-      "url": "https://www.gamespot.com/reviews/super-smash-bros-melee-review/1900-2829090/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

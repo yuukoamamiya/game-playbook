@@ -1,35 +1,10 @@
 {
-  "slug": "valheim",
   "title": "英灵神殿（Valheim）评测与 Metacritic 评分",
-  "titleEn": "Valheim",
   "description": "《英灵神殿》（Valheim）是 2026 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《英灵神殿》是 Iron Gate 的维京生存建造游戏，用程序生成世界、造船航海和 Boss 推进把合作生存做成长期项目。它适合想和朋友一起砍树、盖房、出海冒险的人。",
   "image": "/img/reviews-webp/valheim.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/valheim/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2026,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/valheim/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/valheim-early-access-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/articles/valheim-succeeds-by-not-starving-you/1100-6488320"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

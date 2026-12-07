@@ -1,35 +1,10 @@
 {
-  "slug": "mario-and-luigi-dream-team",
   "title": "马力欧与路易吉RPG4 梦境冒险评测与 Metacritic 评分",
-  "titleEn": "Mario & Luigi: Dream Team",
   "description": "《马力欧与路易吉RPG4 梦境冒险》（Mario & Luigi: Dream Team）是 2013 年 3DS 平台的游戏，Metacritic 81 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《马力欧与路易吉RPG4 梦境冒险》是 AlphaDream 的 3DS 动作 RPG，把路易吉的梦境做成新舞台，并加入大量触屏和体感玩法。它适合喜欢系列幽默、又想要更放松节奏的人。",
   "image": "/img/reviews-webp/mario-and-luigi-dream-team.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-and-luigi-dream-team/",
-  "platforms": [
-    "3DS"
-  ],
-  "releaseYear": 2013,
-  "score": 81,
-  "metacriticUrl": "https://www.metacritic.com/game/mario-and-luigi-dream-team/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.ign.com/articles/2013/07/12/mario-luigi-dream-team-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/mario-and-luigi-dream-team-review/1900-6411220/"
-    }
-  ],
+  "heroWidth": 500,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

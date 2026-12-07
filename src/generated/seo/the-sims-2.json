@@ -1,35 +1,10 @@
 {
-  "slug": "the-sims-2",
   "title": "模拟人生2（The Sims 2）评测与 Metacritic 评分",
-  "titleEn": "The Sims 2",
   "description": "《模拟人生2》（The Sims 2）是 2004 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《模拟人生2》是 Maxis 的生活模拟续作，加入年龄成长、愿望系统和更完整的人生阶段。它把“观察角色自己过日子”做得更深，适合喜欢建造、布置和生成故事的人。",
   "image": "/img/reviews-webp/the-sims-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-sims-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2004,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/the-sims-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.ign.com/articles/2004/09/11/the-sims-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.9,
-      "url": "https://www.gamespot.com/reviews/the-sims-2-review/1900-6107280/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

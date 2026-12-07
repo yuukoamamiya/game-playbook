@@ -1,35 +1,10 @@
 {
-  "slug": "prince-of-persia-the-sands-of-time",
   "title": "波斯王子：时之沙评测与 Metacritic 评分",
-  "titleEn": "Prince of Persia: The Sands of Time",
   "description": "《波斯王子：时之沙》（Prince of Persia: The Sands of Time）是 2003 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《波斯王子：时之沙》是 Ubisoft 的动作平台冒险，用时之匕首倒回失误、把战斗和机关解谜串成连续动作。它把“试错”本身做成了叙事体验，适合喜欢流畅跑酷和童话氛围的人。",
   "image": "/img/reviews-webp/prince-of-persia-the-sands-of-time.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/prince-of-persia-the-sands-of-time/",
-  "platforms": [
-    "GameCube"
-  ],
-  "releaseYear": 2003,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/prince-of-persia-the-sands-of-time/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2003/12/09/prince-of-persia-review-2"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/prince-of-persia-the-sands-of-time-review/1900-6081687"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

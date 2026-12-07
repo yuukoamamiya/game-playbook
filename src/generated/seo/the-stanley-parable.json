@@ -1,43 +1,10 @@
 {
-  "slug": "the-stanley-parable",
   "title": "斯坦利的寓言评测与 Metacritic 评分",
-  "titleEn": "The Stanley Parable: Ultra Deluxe",
   "description": "《斯坦利的寓言》（The Stanley Parable: Ultra Deluxe）是 2022 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
   "intro": "《斯坦利的寓言：终极豪华版》在原作基础上加入新内容和更多“结局”，继续拿旁白、选择和玩家预期开玩笑。它适合想体验元叙事、又愿意被游戏反复戏弄的人。",
   "image": "/img/reviews-webp/the-stanley-parable.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-stanley-parable/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2022,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/the-stanley-parable-ultra-deluxe/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/the-stanley-parable-ultra-deluxe-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/the-stanley-parable-ultra-deluxe-review-a-sequel-in-all-but-name/1900-6417868/"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/the-stanley-parable-ultra-deluxe-has-a-cursed-awareness-of-its-own-weird-culty-relevance"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

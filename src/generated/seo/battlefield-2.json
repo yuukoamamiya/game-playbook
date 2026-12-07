@@ -1,35 +1,10 @@
 {
-  "slug": "battlefield-2",
   "title": "战地2（Battlefield 2）评测与 Metacritic 评分",
-  "titleEn": "Battlefield 2",
   "description": "《战地2》（Battlefield 2）是 2005 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《战地2》是 DICE 的大规模多人射击，用兵种分工、指挥官系统、载具和旗帜争夺把团队对抗做成战场。它适合想理解现代《战地》系列设计源头的人。",
   "image": "/img/reviews-webp/battlefield-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/battlefield-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2005,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/battlefield-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8.9,
-      "url": "https://www.ign.com/articles/2005/06/19/battlefield-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.3,
-      "url": "https://www.gamespot.com/reviews/battlefield-2-review/1900-6127831/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

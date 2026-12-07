@@ -1,93 +1,12 @@
 {
-  "slug": "minecraft",
   "title": "我的世界（Minecraft）评测与 Metacritic 评分",
-  "titleEn": "Minecraft",
   "description": "《我的世界》（Minecraft）是 2011 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 7 家媒体的中文评测与专题译文。",
   "intro": "《我的世界》是 Mojang 2011 年推出的沙盒生存游戏，用方块、合成和程序生成世界把“自己定目标”变成核心玩法。它既是生存游戏，也是创作工具，适合想理解开放沙盒如何长期留住玩家的人。",
   "image": "/img/og/minecraft.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/minecraft/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2011,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/minecraft/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2011/11/24/minecraft-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.5,
-      "url": "https://www.gamespot.com/reviews/minecraft-review/1900-6346734/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.eurogamer.net/minecraft-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/minecraft-review"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2024/05/03/minecraft-menagerie/"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/1901/articles/lobo"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/1802/articles/gallagher"
-    },
-    {
-      "site": "todigra",
-      "label": "ToDiGRA",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://todigra.org/index.php/todigra/article/view/1750"
-    },
-    {
-      "site": "todigra",
-      "label": "ToDiGRA",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://todigra.org/index.php/todigra/article/view/1724"
-    }
-  ],
+  "heroWidth": 800,
+  "heroHeight": 800,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

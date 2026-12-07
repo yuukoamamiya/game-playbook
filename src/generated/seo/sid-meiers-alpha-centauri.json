@@ -1,35 +1,10 @@
 {
-  "slug": "sid-meiers-alpha-centauri",
   "title": "席德·梅尔的半人马座阿尔法星评测与 Metacritic 评分",
-  "titleEn": "Sid Meier's Alpha Centauri",
   "description": "《席德·梅尔的半人马座阿尔法星》（Sid Meier's Alpha Centauri）是 1999 年 PC 平台的游戏，Metacritic 92 分。本站收录 GameSpot、Radical Philosophy 的中文评测与专题译文。",
   "intro": "《席德·梅尔的半人马座阿尔法星》把《文明》的 4X 框架搬到外星殖民地，用派系意识形态和科技树讲人类社会的分裂。它的文本和设计野心很大，适合喜欢科幻政治与长期策略的人。",
   "image": "/img/reviews-webp/sid-meiers-alpha-centauri.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sid-meiers-alpha-centauri/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 1999,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/sid-meiers-alpha-centauri/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.1,
-      "url": "https://www.gamespot.com/reviews/sid-meiers-alpha-centauri-review/1900-2533000/"
-    },
-    {
-      "site": "radicalphilosophy",
-      "label": "Radical Philosophy",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://www.radicalphilosophy.com/article/playing-the-code"
-    }
-  ],
+  "heroWidth": 409,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

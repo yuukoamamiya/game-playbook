@@ -1,59 +1,10 @@
 {
-  "slug": "elden-ring-shadow-of-the-erdtree",
   "title": "艾尔登法环：黄金树幽影评测与 Metacritic 评分",
-  "titleEn": "Elden Ring: Shadow of the Erdtree",
   "description": "《艾尔登法环：黄金树幽影》（Elden Ring: Shadow of the Erdtree）是 2024 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《艾尔登法环：黄金树幽影》是《艾尔登法环》的大型资料片，把玩家带到影之地追查米凯拉与梅瑟莫的线索。它在保留本体探索与高难度战斗的同时，把地图做得更纵向、更密集，适合已经通关本体的人。",
   "image": "/img/reviews-webp/elden-ring-shadow-of-the-erdtree.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/elden-ring-shadow-of-the-erdtree/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2024,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/elden-ring-shadow-of-the-erdtree/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/elden-ring-shadow-of-the-erdtree-dlc-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.gamespot.com/reviews/elden-ring-shadow-of-the-erdtree-dlc-review-kill-them-with-kindness/1900-6418243/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 3,
-      "url": "https://www.eurogamer.net/elden-ring-shadow-of-the-erdtree-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/elden-ring-shadow-of-the-erdtree-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.rpgsite.net/review/15971-elden-ring-shadow-of-the-erdtree-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

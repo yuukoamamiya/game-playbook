@@ -1,61 +1,12 @@
 {
-  "slug": "baldurs-gate-3",
   "title": "博德之门3（Baldur's Gate 3）评测与 Metacritic 评分",
-  "titleEn": "Baldur's Gate 3",
   "description": "《博德之门3》（Baldur's Gate 3）是 2023 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《博德之门3》是拉瑞安工作室 2023 年推出的《龙与地下城》规则 CRPG，以高自由度选择、回合制战斗和完整配音的角色群著称。它把桌面跑团的临场感搬进电子游戏，适合想找深度角色扮演体验的玩家。",
   "image": "/img/og/baldurs-gate-3.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate-3/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2023,
-  "score": 96,
-  "metacriticUrl": "https://www.metacritic.com/game/baldurs-gate-3/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/baldurs-gate-3-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.gamespot.com/reviews/baldurs-gate-3-review-let-freedom-reign/1900-6418131/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/wheres-our-baldurs-gate-3-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/baldurs-gate-3-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.rpgsite.net/review/14610-baldurs-gate-3-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

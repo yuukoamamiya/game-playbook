@@ -1,59 +1,10 @@
 {
-  "slug": "dragon-age-origins",
   "title": "龙腾世纪：起源（Dragon Age: Origins）评测与 Metacritic 评分",
-  "titleEn": "Dragon Age: Origins",
   "description": "《龙腾世纪：起源》（Dragon Age: Origins）是 2009 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 5 家媒体的中文评测与专题译文。",
   "intro": "《龙腾世纪：起源》是 BioWare 的黑暗奇幻 RPG，用不同种族与出身开场、战术暂停战斗和队友关系撑起长篇冒险。它适合想找一款能反复开局的 CRPG 的人。",
   "image": "/img/reviews-webp/dragon-age-origins.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dragon-age-origins/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2009,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/dragon-age-origins/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8.7,
-      "url": "https://www.ign.com/articles/2009/11/04/dragon-age-origins-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/dragon-age-origins-review/1900-6238628/"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/pc-gamer-dragon-age-origins-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.rpgsite.net/review/2894-dragon-age-origins-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://rpgamer.com/review/dragon-age-origins-review-pc/"
-    }
-  ],
+  "heroWidth": 650,
+  "heroHeight": 650,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

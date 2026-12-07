@@ -1,43 +1,10 @@
 {
-  "slug": "batman-arkham-asylum",
   "title": "蝙蝠侠：阿卡姆疯人院（Batman: Arkham Asylum）评测与 Metacritic 评分",
-  "titleEn": "Batman: Arkham Asylum",
   "description": "《蝙蝠侠：阿卡姆疯人院》（Batman: Arkham Asylum）是 2009 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《蝙蝠侠：阿卡姆疯人院》是 Rocksteady 的超级英雄动作游戏，用自由流动战斗、潜行和疯人院地图把蝙蝠侠的能力做成系统。它让授权游戏重新获得尊重，适合想补现代动作冒险的人。",
   "image": "/img/reviews-webp/batman-arkham-asylum.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-asylum/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2009,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/batman-arkham-asylum/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.3,
-      "url": "https://www.ign.com/articles/2009/09/11/batman-arkham-asylum-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/batman-arkham-asylum-review/1900-6215975/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/games-of-2009-batman-arkham-asylum-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

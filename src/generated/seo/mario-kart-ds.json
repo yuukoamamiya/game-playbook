@@ -1,43 +1,10 @@
 {
-  "slug": "mario-kart-ds",
   "title": "马力欧卡丁车DS（Mario Kart DS）评测与 Metacritic 评分",
-  "titleEn": "Mario Kart DS",
   "description": "《马力欧卡丁车DS》（Mario Kart DS）是 2005 年 Nintendo DS 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《马力欧卡丁车DS》是系列在 Nintendo DS 上的作品，加入首次官方在线对战、任务模式和双屏地图。它适合想补掌机竞速、或研究系列在线化第一步的人。",
   "image": "/img/reviews-webp/mario-kart-ds.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mario-kart-ds/",
-  "platforms": [
-    "Nintendo DS"
-  ],
-  "releaseYear": 2005,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/mario-kart-ds/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.2,
-      "url": "https://www.gamespot.com/reviews/mario-kart-ds-review/1900-6139765/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2005/11/12/mario-kart-ds"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/r-mariokart-ds"
-    }
-  ],
+  "heroWidth": 500,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

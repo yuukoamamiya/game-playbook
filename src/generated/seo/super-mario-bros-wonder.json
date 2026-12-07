@@ -1,43 +1,10 @@
 {
-  "slug": "super-mario-bros-wonder",
   "title": "超级马力欧兄弟 惊奇（Super Mario Bros. Wonder）评测与 Metacritic 评分",
-  "titleEn": "Super Mario Bros. Wonder",
   "description": "《超级马力欧兄弟 惊奇》（Super Mario Bros. Wonder）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧兄弟 惊奇》是 Switch 上的 2D 马力欧新作，用“惊奇花”让每关的规则突然变化，并加入大象形态等新要素。它适合想和朋友或家人同屏、又想要新鲜关卡点子的人。",
   "image": "/img/reviews-webp/super-mario-bros-wonder.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-bros-wonder/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2023,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/super-mario-bros-wonder/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/super-mario-bros-wonder-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/super-mario-bros-wonder-review-a-badge-of-honor/1900-6418136/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/super-mario-bros-wonder-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

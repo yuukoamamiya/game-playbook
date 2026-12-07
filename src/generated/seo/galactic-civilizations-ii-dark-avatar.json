@@ -1,35 +1,10 @@
 {
-  "slug": "galactic-civilizations-ii-dark-avatar",
   "title": "银河文明 II：黑暗化身评测与 Metacritic 评分",
-  "titleEn": "Galactic Civilizations II: Dark Avatar",
   "description": "《银河文明 II：黑暗化身》（Galactic Civilizations II: Dark Avatar）是 2007 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《银河文明 II：黑暗化身》是《银河文明 II》的资料片，加入新的种族、小行星带和更细的星际经营选项。它适合已经玩过本体、想继续深挖沙盒 4X 的人。",
   "image": "/img/reviews-webp/galactic-civilizations-ii-dark-avatar.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/galactic-civilizations-ii-dark-avatar/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2007,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/galactic-civilizations-ii-dark-avatar/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2007/02/12/galactic-civilizations-ii-dark-avatar-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.1,
-      "url": "https://www.gamespot.com/reviews/galactic-civilizations-ii-dark-avatar-review/1900-6166566/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

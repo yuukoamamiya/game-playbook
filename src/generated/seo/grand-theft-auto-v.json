@@ -1,45 +1,12 @@
 {
-  "slug": "grand-theft-auto-v",
   "title": "侠盗猎车手V（Grand Theft Auto V）评测与 Metacritic 评分",
-  "titleEn": "Grand Theft Auto V",
   "description": "《侠盗猎车手V》（Grand Theft Auto V）是 2015 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《侠盗猎车手V》是 Rockstar 2013 年首发的开放世界犯罪游戏，用三名主角交叉叙事和庞大的洛圣都地图把系列推向新规模。它后来登陆 PC 与多代主机，是理解现代开放世界商业大作的一个基准点。",
   "image": "/img/og/grand-theft-auto-v.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-v/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2015,
-  "score": 96,
-  "metacriticUrl": "https://www.metacritic.com/game/grand-theft-auto-v/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/2015/04/14/gta-5-pc-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/grand-theft-auto-5-ps4-xbox-one-pc-review/1900-6415959/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/grand-theft-auto-5-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

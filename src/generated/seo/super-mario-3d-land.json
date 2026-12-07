@@ -1,43 +1,10 @@
 {
-  "slug": "super-mario-3d-land",
   "title": "超级马力欧 3D乐园（Super Mario 3D Land）评测与 Metacritic 评分",
-  "titleEn": "Super Mario 3D Land",
   "description": "《超级马力欧 3D乐园》（Super Mario 3D Land）是 2011 年 3DS 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧 3D乐园》是 3DS 上的 3D 马力欧，把线性关卡、裸眼 3D 和经典道具结合起来。它适合想补掌机马力欧、或研究 3D 平台跳跃如何做轻量入门的人。",
   "image": "/img/reviews-webp/super-mario-3d-land.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-land/",
-  "platforms": [
-    "3DS"
-  ],
-  "releaseYear": 2011,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/super-mario-3d-land/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2011/11/09/super-mario-3d-land-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/super-mario-3d-land-review/1900-6344529/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/super-mario-3d-land-review"
-    }
-  ],
+  "heroWidth": 500,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

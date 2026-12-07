@@ -1,53 +1,12 @@
 {
-  "slug": "half-life-2",
   "title": "半条命2（Half-Life 2）评测与 Metacritic 评分",
-  "titleEn": "Half-Life 2",
   "description": "《半条命2》（Half-Life 2）是 2004 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《半条命2》是 Valve 2004 年在 PC 上推出的第一人称射击游戏，借助 Source 引擎的物理系统和连贯场景，把叙事与玩法绑得更紧。它和《半条命》一起构成理解 Valve 设计方法的核心文本。",
   "image": "/img/og/half-life-2.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/half-life-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2004,
-  "score": 96,
-  "metacriticUrl": "https://www.metacritic.com/game/half-life-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.7,
-      "url": "https://www.ign.com/articles/2004/11/15/half-life-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.2,
-      "url": "https://www.gamespot.com/reviews/half-life-2-review/1900-6113062/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/half-life-2-episode-two-review"
-    },
-    {
-      "site": "jesperjuul",
-      "label": "Jesper Juul",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://www.jesperjuul.net/ludologist/2004/11/27/half-life-2-the-good-and-the-bad/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

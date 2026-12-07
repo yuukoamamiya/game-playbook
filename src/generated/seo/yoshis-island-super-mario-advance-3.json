@@ -1,43 +1,10 @@
 {
-  "slug": "yoshis-island-super-mario-advance-3",
   "title": "超级马力欧A3 耀西岛评测与 Metacritic 评分",
-  "titleEn": "Yoshi's Island: Super Mario Advance 3",
   "description": "《超级马力欧A3 耀西岛》（Yoshi's Island: Super Mario Advance 3）是 2002 年 Game Boy Advance 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧A3 耀西岛》是 GBA 上的《耀西岛》移植版，保留手绘蜡笔画面、投蛋和婴儿马力欧的护送玩法。它适合想在掌机上补这款 2D 平台跳跃异类的人。",
   "image": "/img/reviews-webp/yoshis-island-super-mario-advance-3.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/yoshis-island-super-mario-advance-3/",
-  "platforms": [
-    "Game Boy Advance"
-  ],
-  "releaseYear": 2002,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/yoshis-island-super-mario-advance-3/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.2,
-      "url": "https://www.gamespot.com/reviews/yoshis-island-super-mario-advance-3-review/1900-2882007/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.ign.com/articles/2002/09/24/yoshis-island-super-mario-advance-3"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/r-yoshisisland-gba"
-    }
-  ],
+  "heroWidth": 300,
+  "heroHeight": 299,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

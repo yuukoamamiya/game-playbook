@@ -1,43 +1,10 @@
 {
-  "slug": "divinity-original-sin",
   "title": "神界：原罪（Divinity: Original Sin）评测与 Metacritic 评分",
-  "titleEn": "Divinity: Original Sin",
   "description": "《神界：原罪》（Divinity: Original Sin）是 2014 年 PC 平台的游戏，Metacritic 87 分。本站收录 IGN、Eurogamer、RPGamer 的中文评测与专题译文。",
   "intro": "《神界：原罪》是拉瑞安的回合制 CRPG，用元素互动、双主角对话和环境解谜撑起自由度。它适合喜欢慢节奏战术、又想在对话里玩出花样的人。",
   "image": "/img/reviews-webp/divinity-original-sin.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/divinity-original-sin/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2014,
-  "score": 87,
-  "metacriticUrl": "https://www.metacritic.com/game/divinity-original-sin/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2014/07/15/divinity-original-sin-review"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/divinity-original-sin-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://rpgamer.com/review/divinity-original-sin-review/"
-    }
-  ],
+  "heroWidth": 460,
+  "heroHeight": 215,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

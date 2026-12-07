@@ -1,51 +1,10 @@
 {
-  "slug": "xenoblade-chronicles-2",
   "title": "异度神剑2（Xenoblade Chronicles 2）评测与 Metacritic 评分",
-  "titleEn": "Xenoblade Chronicles 2",
   "description": "《异度神剑2》（Xenoblade Chronicles 2）是 2017 年 Nintendo Switch 平台的游戏，Metacritic 83 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《异度神剑2》是 Monolith Soft 的开放世界 JRPG，故事发生在巨神兽背上的世界，以“异刃”收集和连携战斗为核心。它适合想投入一款体量大、世界观浓的日式 RPG 的人。",
   "image": "/img/reviews-webp/xenoblade-chronicles-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles-2/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2017,
-  "score": 83,
-  "metacriticUrl": "https://www.metacritic.com/game/xenoblade-chronicles-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2017/11/30/xenoblade-chronicles-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/xenoblade-chronicles-2-review/1900-6416821/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/xenoblade-chronicles-2-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://rpgamer.com/review/xenoblade-chronicles-2-review/"
-    }
-  ],
+  "heroWidth": 1200,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

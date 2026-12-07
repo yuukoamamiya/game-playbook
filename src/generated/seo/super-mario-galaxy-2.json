@@ -1,37 +1,12 @@
 {
-  "slug": "super-mario-galaxy-2",
   "title": "超级马力欧 银河2（Super Mario Galaxy 2）评测与 Metacritic 评分",
-  "titleEn": "Super Mario Galaxy 2",
   "description": "《超级马力欧 银河2》（Super Mario Galaxy 2）是 2010 年 Wii 平台的游戏，Metacritic 98 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧 银河2》是任天堂 2010 年在 Wii 上推出的 3D 平台跳跃续作，沿用前作的星球重力玩法，并把关卡密度和创意再往上推了一档。它常被当作“续作全面超越前作”的范例，适合想补课 3D 马力欧设计演进的人。",
   "image": "/img/og/super-mario-galaxy-2.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-galaxy-2/",
-  "platforms": [
-    "Wii"
-  ],
-  "releaseYear": 2010,
-  "score": 98,
-  "metacriticUrl": "https://www.metacritic.com/game/super-mario-galaxy-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2010/05/21/super-mario-galaxy-2-review"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/super-mario-galaxy-2-review"
-    }
-  ],
+  "heroWidth": 500,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

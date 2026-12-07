@@ -1,35 +1,10 @@
 {
-  "slug": "paper-mario-the-thousand-year-door",
   "title": "纸片马力欧RPG 千年之门评测与 Metacritic 评分",
-  "titleEn": "Paper Mario: The Thousand-Year Door",
   "description": "《纸片马力欧RPG 千年之门》（Paper Mario: The Thousand-Year Door）是 2024 年 Nintendo Switch 平台的游戏，Metacritic 88 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《纸片马力欧RPG 千年之门》是 GameCube 经典的 Switch 重制，用手绘纸片世界、时机按键和伙伴系统讲一场寻宝冒险。它适合想补系列最受好评的回合制纸片马力欧的人。",
   "image": "/img/reviews-webp/paper-mario-the-thousand-year-door.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/paper-mario-the-thousand-year-door/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2024,
-  "score": 88,
-  "metacriticUrl": "https://www.metacritic.com/game/paper-mario-the-thousand-year-door/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/paper-mario-the-thousand-year-door-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/paper-mario-the-thousand-year-door-review-step-inside-the-plumber-rpgs-back/1900-6418230/"
-    }
-  ],
+  "heroWidth": 1125,
+  "heroHeight": 633,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

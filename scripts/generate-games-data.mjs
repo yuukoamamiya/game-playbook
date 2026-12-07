@@ -6,8 +6,10 @@ import {fileURLToPath} from 'node:url';
 import {numberValue} from './data-store.mjs';
 import {getSources, mediaLabels} from './media-sources.mjs';
 import {readGameDocuments, translatedTabs} from './content-manifest.mjs';
+import {pool} from './lib/concurrency.mjs';
 import {compareText} from './lib/csv.mjs';
 import {assignSeries} from './lib/game-series.mjs';
+import {readWebpDimensions} from './lib/images.mjs';
 import {buildRelatedContext, relatedGames} from './lib/related-games.mjs';
 import {siteUrl, siteLanguage, siteTitle} from './lib/site.mjs';
 // The merge implementation lives in src/lib so the site, sidebars and tests all
@@ -21,7 +23,6 @@ const outputPath = resolve(root, 'src/generated/games.json');
 const mediaLabelsPath = resolve(root, 'src/generated/media-labels.json');
 const catalogPath = resolve(root, 'src/generated/catalog.json');
 const versionsDir = resolve(root, 'src/generated/versions');
-const pageReviewsDir = resolve(root, 'src/generated/reviews');
 const seoDir = resolve(root, 'src/generated/seo');
 const relatedDir = resolve(root, 'src/generated/related');
 const imageDir = resolve(root, 'static/img/reviews-webp');
@@ -29,7 +30,6 @@ const imageDir = resolve(root, 'static/img/reviews-webp');
 async function readTranslations() {
   const documents = await readGameDocuments();
   const translations = new Map();
-  const media = new Map();
 
   for (const document of documents) {
     const {frontmatter, slug} = document;
@@ -38,10 +38,9 @@ async function readTranslations() {
       title: frontmatter.display_title || frontmatter.title || '',
       hasTranslation: entries.length > 0,
     });
-    if (entries.length) media.set(slug, entries);
   }
 
-  return {translations, media};
+  return translations;
 }
 
 async function readIntros() {
@@ -141,7 +140,7 @@ function buildSchema(game, {url, title, description}) {
 
 const rows = JSON.parse(await readFile(dataPath, 'utf8'));
 const intros = await readIntros();
-const {translations, media} = await readTranslations();
+const translations = await readTranslations();
 const games = rows
   // validate-games-data enforces a boolean, so no string fallback is needed.
   .filter((row) => row.must_play === true)
@@ -170,11 +169,14 @@ const games = rows
 // Sort by score, then by the ASCII slug so the output is identical on every
 // platform (localeCompare on CJK titles differs between Windows and Linux).
 games.sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || compareText(a.slug, b.slug));
-// Only ship fields the front end reads. sourceSlug/versionTitle/genre stay in
-// memory for the version table and the related-game ranking, but are not
-// duplicated into games.json.
+// Only ship fields the front end reads. sourceSlug/versionTitle/genre and
+// source kind/language stay in memory for the version table and related-game
+// ranking, and are stripped from games.json.
 const frontEndGames = games.map(
-  ({sourceSlug: _sourceSlug, versionTitle: _versionTitle, genre: _genre, ...game}) => game,
+  ({sourceSlug: _sourceSlug, versionTitle: _versionTitle, genre: _genre, sources, ...game}) => ({
+    ...game,
+    sources: sources.map(({kind: _kind, language: _language, ...source}) => source),
+  }),
 );
 await writeFile(outputPath, `${JSON.stringify(frontEndGames, null, 2)}\n`, 'utf8');
 
@@ -196,13 +198,13 @@ const relatedContext = buildRelatedContext(
   genreBySlug,
 );
 
-// Per-page slices so the front end can dynamically import one page's data
-// instead of the full catalog. Contract: src/generated/<kind>/<pageSlug>.json
-// always contains a JSON array (or object for seo).
-await Promise.all([versionsDir, pageReviewsDir, seoDir, relatedDir].map(
+// Per-page slices so the build plugins only load one page's data instead of
+// the full catalog. Contract: src/generated/<kind>/<pageSlug>.json always
+// contains a JSON array (or object for seo).
+await Promise.all([versionsDir, seoDir, relatedDir].map(
   (directory) => rm(directory, {recursive: true, force: true}),
 ));
-await Promise.all([versionsDir, pageReviewsDir, seoDir, relatedDir].map(
+await Promise.all([versionsDir, seoDir, relatedDir].map(
   (directory) => mkdir(directory, {recursive: true}),
 ));
 
@@ -220,13 +222,14 @@ for (const game of games) {
   versionsBySlug.set(game.slug, versions);
 }
 
-for (const game of pages) {
+await pool(pages, async (game) => {
   const heroPath = resolve(imageDir, `${game.slug}.webp`);
   const ogPath = resolve(root, 'static/img/og', `${game.slug}.webp`);
-  const hasOg = await fileExists(ogPath);
+  const [hasOg, hasHero] = await Promise.all([fileExists(ogPath), fileExists(heroPath)]);
+  const heroDims = hasHero ? await readWebpDimensions(heroPath) : null;
   const image = hasOg
     ? `/img/og/${game.slug}.webp`
-    : (await fileExists(heroPath)) ? `/img/reviews-webp/${game.slug}.webp` : null;
+    : hasHero ? `/img/reviews-webp/${game.slug}.webp` : null;
   const intro = typeof intros[game.slug] === 'string' ? intros[game.slug].trim() : '';
   // mergeGames() keeps the first record's versionTitle, and games.json is
   // sorted by score, so this is the highest-scoring version's English title.
@@ -246,54 +249,36 @@ for (const game of pages) {
     intro,
   });
 
-  await writeFile(
-    resolve(seoDir, `${game.slug}.json`),
-    `${JSON.stringify({
-      slug: game.slug,
-      title,
-      titleEn,
-      description,
-      intro,
-      image,
-      ...(hasOg ? {imageWidth: 1200, imageHeight: 630} : {}),
-      url,
-      platforms: game.platforms,
-      releaseYear: game.releaseYear,
-      score: game.score,
-      metacriticUrl: game.metacriticUrl,
-      sources: game.sources.map((source) => ({
-        site: source.site,
-        label: mediaLabels[source.site] ?? source.site,
-        kind: source.kind,
-        language: source.language,
-        score: source.score,
-        url: source.url,
-      })),
-      schema: buildSchema({...game, titleEn}, {url, title, description}),
-    }, null, 2)}\n`,
-    'utf8',
-  );
+  await Promise.all([
+    writeFile(
+      resolve(seoDir, `${game.slug}.json`),
+      `${JSON.stringify({
+        title,
+        description,
+        intro,
+        image,
+        ...(hasOg ? {imageWidth: 1200, imageHeight: 630} : {}),
+        ...(heroDims ? {heroWidth: heroDims.width, heroHeight: heroDims.height} : {}),
+        schema: buildSchema({...game, titleEn}, {url, title, description}),
+      }, null, 2)}\n`,
+      'utf8',
+    ),
+    writeFile(
+      resolve(relatedDir, `${game.slug}.json`),
+      `${JSON.stringify(relatedGames(game, pages, relatedContext), null, 2)}\n`,
+      'utf8',
+    ),
+  ]);
+}, {concurrency: 16});
 
-  await writeFile(
-    resolve(relatedDir, `${game.slug}.json`),
-    `${JSON.stringify(relatedGames(game, pages, relatedContext), null, 2)}\n`,
-    'utf8',
-  );
-}
-
-for (const [slug, versions] of versionsBySlug) {
-  if (!translations.has(slug)) continue;
+const versionEntries = [...versionsBySlug.entries()].filter(([slug]) => translations.has(slug));
+await pool(versionEntries, async ([slug, versions]) => {
   await writeFile(
     resolve(versionsDir, `${slug}.json`),
     `${JSON.stringify(versions, null, 2)}\n`,
     'utf8',
   );
-  await writeFile(
-    resolve(pageReviewsDir, `${slug}.json`),
-    `${JSON.stringify(media.get(slug) ?? [], null, 2)}\n`,
-    'utf8',
-  );
-}
+}, {concurrency: 16});
 
 pageEntries.sort((a, b) => (
   (b.year ?? 0) - (a.year ?? 0)

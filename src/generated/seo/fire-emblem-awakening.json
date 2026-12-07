@@ -1,59 +1,10 @@
 {
-  "slug": "fire-emblem-awakening",
   "title": "火焰之纹章 觉醒（Fire Emblem: Awakening）评测与 Metacritic 评分",
-  "titleEn": "Fire Emblem: Awakening",
   "description": "《火焰之纹章 觉醒》（Fire Emblem: Awakening）是 2013 年 3DS 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPGamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《火焰之纹章 觉醒》是 3DS 上的战术 RPG，用角色配对、支援对话和可关闭的永久死亡把系列门槛降了下来。它常被视为系列走向更广受众的一作，适合第一次接触火纹的人。",
   "image": "/img/reviews-webp/fire-emblem-awakening.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/fire-emblem-awakening/",
-  "platforms": [
-    "3DS"
-  ],
-  "releaseYear": 2013,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/fire-emblem-awakening/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.6,
-      "url": "https://www.ign.com/articles/2013/01/30/fire-emblem-awakening-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.5,
-      "url": "https://www.gamespot.com/reviews/fire-emblem-awakening-review/1900-6403250/"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4.5,
-      "url": "https://rpgamer.com/review/fire-emblem-awakening-review/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.eurogamer.net/fire-emblem-awakening-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.rpgsite.net/review/3124-fire-emblem-awakening-and-the-spirit-of-the-classics"
-    }
-  ],
+  "heroWidth": 500,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

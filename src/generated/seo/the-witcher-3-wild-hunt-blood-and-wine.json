@@ -1,35 +1,10 @@
 {
-  "slug": "the-witcher-3-wild-hunt-blood-and-wine",
   "title": "巫师3：狂猎－血与酒评测与 Metacritic 评分",
-  "titleEn": "The Witcher 3: Wild Hunt - Blood and Wine",
   "description": "《巫师3：狂猎－血与酒》（The Witcher 3: Wild Hunt - Blood and Wine）是 2016 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《巫师3：狂猎－血与酒》是《巫师3》的大型资料片，把杰洛特带到阳光充足的陶森特，处理一桩与吸血鬼有关的案件。它常被视为系列最好的收尾之一，适合已经通关本体的人。",
   "image": "/img/reviews-webp/the-witcher-3-wild-hunt-blood-and-wine.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-witcher-3-wild-hunt-blood-and-wine/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2016,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/the-witcher-3-wild-hunt-blood-and-wine/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2016/05/25/the-witcher-3-wild-hunt-blood-and-wine-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/the-witcher-3-wild-hunt-blood-and-wine-review/1900-6416443/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

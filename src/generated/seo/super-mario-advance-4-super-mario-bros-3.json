@@ -1,37 +1,12 @@
 {
-  "slug": "super-mario-advance-4-super-mario-bros-3",
   "title": "超级马力欧A4 超级马力欧兄弟3 评测与 Metacritic 评分",
-  "titleEn": "Super Mario Advance 4: Super Mario Bros. 3",
   "description": "《超级马力欧A4 超级马力欧兄弟3》（Super Mario Advance 4: Super Mario Bros. 3）是 2003 年 Game Boy Advance 平台的游戏，Metacritic 94 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《超级马力欧A4 超级马力欧兄弟3》是 GBA 上的《超级马力欧兄弟3》移植版，保留原作关卡并支持 e-Reader 追加内容。它适合想在掌机上补 2D 马力欧经典、或研究任天堂早期复刻策略的读者。",
   "image": "/img/og/super-mario-advance-4-super-mario-bros-3.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-advance-4-super-mario-bros-3/",
-  "platforms": [
-    "Game Boy Advance"
-  ],
-  "releaseYear": 2003,
-  "score": 94,
-  "metacriticUrl": "https://www.metacritic.com/game/super-mario-advance-4-super-mario-bros-3/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.9,
-      "url": "https://www.gamespot.com/reviews/super-mario-advance-4-super-mario-bros-3/1900-6077002/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2003/10/15/super-mario-bros-3-super-mario-advance-4"
-    }
-  ],
+  "heroWidth": 300,
+  "heroHeight": 299,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

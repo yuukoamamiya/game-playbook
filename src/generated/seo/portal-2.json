@@ -1,53 +1,12 @@
 {
-  "slug": "portal-2",
   "title": "传送门2（Portal 2）评测与 Metacritic 评分",
-  "titleEn": "Portal 2",
   "description": "《传送门2》（Portal 2）是 2011 年 PC 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《传送门2》是 Valve 2011 年推出的第一人称物理解谜游戏，在初代基础上加入完整剧情、配音角色和双人合作战役。它把空间解谜和黑色幽默结合得很紧，是少数续作全面超越前作的例子。",
   "image": "/img/og/portal-2.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2011,
-  "score": 95,
-  "metacriticUrl": "https://www.metacritic.com/game/portal-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2011/04/19/portal-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/portal-2-review/1900-6309133/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.eurogamer.net/portal-2-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/review-portal-2"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

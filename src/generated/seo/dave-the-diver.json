@@ -1,35 +1,10 @@
 {
-  "slug": "dave-the-diver",
   "title": "潜水员戴夫（DAVE THE DIVER）评测与 Metacritic 评分",
-  "titleEn": "DAVE THE DIVER",
   "description": "《潜水员戴夫》（DAVE THE DIVER）是 2023 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、4Gamer.net 的中文评测与专题译文。",
   "intro": "《潜水员戴夫》把白天潜水捕鱼、晚上经营寿司店和一堆小游戏串成一条循环，用荒诞角色和稳定成长让人停不下来。它适合想找一款轻松、内容密度又高的经营冒险游戏的人。",
   "image": "/img/reviews-webp/dave-the-diver.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dave-the-diver/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2023,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/dave-the-diver/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/dave-the-diver-review"
-    },
-    {
-      "site": "4gamer",
-      "label": "4Gamer.net",
-      "kind": "feature",
-      "language": "ja",
-      "score": null,
-      "url": "https://www.4gamer.net/games/635/G063598/20221118052/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

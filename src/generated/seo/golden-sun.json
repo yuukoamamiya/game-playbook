@@ -1,43 +1,10 @@
 {
-  "slug": "golden-sun",
   "title": "黄金太阳（Golden Sun）评测与 Metacritic 评分",
-  "titleEn": "Golden Sun",
   "description": "《黄金太阳》（Golden Sun）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《黄金太阳》是 Camelot 在 GBA 上的原创 JRPG，以精灵搭配、元素异能和解谜式迷宫著称。它的画面和战斗系统在掌机上很突出，适合想补 GBA 时代日式 RPG 的人。",
   "image": "/img/reviews-webp/golden-sun.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/golden-sun/",
-  "platforms": [
-    "Game Boy Advance"
-  ],
-  "releaseYear": 2001,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/golden-sun/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.6,
-      "url": "https://www.gamespot.com/reviews/golden-sun-review/1900-2824028/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.7,
-      "url": "https://www.ign.com/articles/2001/11/10/golden-sun"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/r-goldensun-gba"
-    }
-  ],
+  "heroWidth": 300,
+  "heroHeight": 301,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

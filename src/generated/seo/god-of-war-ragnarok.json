@@ -1,51 +1,10 @@
 {
-  "slug": "god-of-war-ragnarok",
   "title": "战神：诸神黄昏（God of War: Ragnarok）评测与 Metacritic 评分",
-  "titleEn": "God of War: Ragnarok",
   "description": "《战神：诸神黄昏》（God of War: Ragnarok）是 2024 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《战神：诸神黄昏》是圣莫尼卡工作室的北欧篇续作，继续讲奎托斯与阿特柔斯在诸神黄昏前的选择。它把前作的战斗、探索和父子叙事都做得更完整，适合已经玩过 2018 版的人。",
   "image": "/img/reviews-webp/god-of-war-ragnarok.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war-ragnarok/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2024,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/god-of-war-ragnarok/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/god-of-war-ragnarok-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/god-of-war-ragnarok-review-blood-sweat-and-tyrs/1900-6417993/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/god-of-war-ragnarok-review-glorious-excess-makes-a-triumphant-return"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/god-of-war-ragnarok-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

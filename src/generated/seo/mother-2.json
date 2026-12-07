@@ -1,35 +1,10 @@
 {
-  "slug": "mother-2",
   "title": "地球冒险2（MOTHER 2）评测与 Metacritic 评分",
-  "titleEn": "MOTHER 2",
   "description": "《地球冒险2》（MOTHER 2）是 2013 年 Wii U 平台的游戏，Metacritic 91 分。本站收录 IGN、RPGFan 的中文评测与专题译文。",
   "intro": "《地球冒险2》是糸井重里的现代背景 JRPG，用日常物件、怪诞幽默和突然的黑暗讲一场少年冒险。它常被视为最不像传统 JRPG 的经典之一，适合想看不按套路出牌的人。",
   "image": "/img/reviews-webp/mother-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/mother-2/",
-  "platforms": [
-    "Wii U"
-  ],
-  "releaseYear": 2013,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/earthbound/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2013/07/24/earthbound-review"
-    },
-    {
-      "site": "rpgfan",
-      "label": "RPGFan",
-      "kind": "review",
-      "language": "en",
-      "score": 8.8,
-      "url": "https://www.rpgfan.com/review/earthbound/"
-    }
-  ],
+  "heroWidth": 1200,
+  "heroHeight": 878,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

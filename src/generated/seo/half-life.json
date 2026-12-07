@@ -1,37 +1,12 @@
 {
-  "slug": "half-life",
   "title": "半条命（Half-Life）评测与 Metacritic 评分",
-  "titleEn": "Half-Life",
   "description": "《半条命》（Half-Life）是 1998 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《半条命》是 Valve 1998 年在 PC 上推出的第一人称射击游戏，用无缝关卡和第一人称叙事改变了 FPS 的讲法。它没有过场动画，故事几乎都发生在玩家视角里，适合想追溯现代叙事射击源头的人。",
   "image": "/img/og/half-life.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/half-life/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 1998,
-  "score": 96,
-  "metacriticUrl": "https://www.metacritic.com/game/half-life/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/1998/11/26/half-life-5"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.gamespot.com/reviews/half-life-review/1900-2537398/"
-    }
-  ],
+  "heroWidth": 800,
+  "heroHeight": 800,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

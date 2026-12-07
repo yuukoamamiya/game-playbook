@@ -1,59 +1,10 @@
 {
-  "slug": "tekken-8",
   "title": "铁拳8（Tekken 8）评测与 Metacritic 评分",
-  "titleEn": "Tekken 8",
   "description": "《铁拳8》（Tekken 8）是 2024 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《铁拳8》是系列的 3D 格斗新作，用 Heat 系统、破坏场景和更完整的训练工具推动进攻节奏。它适合想认真练格斗、又想看剧情模式的人。",
   "image": "/img/reviews-webp/tekken-8.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/tekken-8/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2024,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/tekken-8/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/tekken-8-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/tekken-8-review-the-heat-of-battle/1900-6418169/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/tekken-8-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/tekken-8-review"
-    },
-    {
-      "site": "4gamer",
-      "label": "4Gamer.net",
-      "kind": "feature",
-      "language": "ja",
-      "score": null,
-      "url": "https://www.4gamer.net/games/657/G065722/20260518050/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

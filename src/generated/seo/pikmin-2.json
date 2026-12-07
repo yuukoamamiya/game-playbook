@@ -1,35 +1,10 @@
 {
-  "slug": "pikmin-2",
   "title": "皮克敏2（Pikmin 2）评测与 Metacritic 评分",
-  "titleEn": "Pikmin 2",
   "description": "《皮克敏2》（Pikmin 2）是 2004 年 GameCube 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《皮克敏2》是任天堂的皮克敏续作，加入两位队长、地下洞穴和可收集的宝物，把实时指挥与解谜做得更完整。它适合喜欢慢节奏策略、又想要一点怪趣生态的人。",
   "image": "/img/reviews-webp/pikmin-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/pikmin-2/",
-  "platforms": [
-    "GameCube"
-  ],
-  "releaseYear": 2004,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/pikmin-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2004/08/20/pikmin-2"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/pikmin-2-review/1900-6106208/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

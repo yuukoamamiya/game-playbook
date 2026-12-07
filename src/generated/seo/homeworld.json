@@ -1,37 +1,12 @@
 {
-  "slug": "homeworld",
   "title": "家园（Homeworld）评测与 Metacritic 评分",
-  "titleEn": "Homeworld",
   "description": "《家园》（Homeworld）是 1999 年 PC 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《家园》是 Relic 1999 年推出的 3D 太空即时战略游戏，以全 3D 移动、舰队编队和带宗教气质的叙事著称。它在 RTS 类型里独树一帜，适合想补九十年代 PC 策略游戏的人。",
   "image": "/img/og/homeworld.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/homeworld/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 1999,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/homeworld/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/homeworld-review/1900-2537718/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/1999/10/01/homeworld"
-    }
-  ],
+  "heroWidth": 1200,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

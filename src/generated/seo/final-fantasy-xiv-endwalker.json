@@ -1,43 +1,10 @@
 {
-  "slug": "final-fantasy-xiv-endwalker",
   "title": "最终幻想14：晓月之终途评测与 Metacritic 评分",
-  "titleEn": "Final Fantasy XIV: Endwalker",
   "description": "《最终幻想14：晓月之终途》（Final Fantasy XIV: Endwalker）是 2021 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、RPG Site 的中文评测与专题译文。",
   "intro": "《最终幻想14：晓月之终途》是 FFXIV 的资料片，收束海德林与佐迪亚克的长线剧情，并加入新职业与地区。它适合已经投入 FFXIV 主线、想看完这段故事的玩家。",
   "image": "/img/reviews-webp/final-fantasy-xiv-endwalker.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-endwalker/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2021,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/final-fantasy-xiv-endwalker/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/final-fantasy-xiv-endwalker-review-ffxiv"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/final-fantasy-xiv-endwalker-review-that-i-cant-deny/1900-6417806/"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.rpgsite.net/review/12179-final-fantasy-xiv-endwalker-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

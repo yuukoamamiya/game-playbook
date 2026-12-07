@@ -1,68 +1,10 @@
 {
-  "slug": "hades",
   "title": "哈迪斯（Hades）评测与 Metacritic 评分",
-  "titleEn": "Hades",
   "description": "《哈迪斯》（Hades）是 2020 年 Nintendo Switch / PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《哈迪斯》是 Supergiant 的动作 roguelite，把每次逃出冥界都写成推进角色关系的一段对话。它用高速战斗、神力组合和会记住你的 NPC 把“重复闯关”变成了叙事本身，适合喜欢动作和希腊神话的人。",
   "image": "/img/reviews-webp/hades.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades/",
-  "platforms": [
-    "Nintendo Switch",
-    "PC"
-  ],
-  "releaseYear": 2020,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/hades/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/hades-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/hades-review-the-long-hard-road-out-of-hell/1900-6417568/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/hades-review-of-myth-and-mayhem"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.rpgsite.net/review/10265-hades-review"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2020/09/01/hades/"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/early-access-review-hades"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

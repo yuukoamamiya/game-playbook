@@ -1,51 +1,10 @@
 {
-  "slug": "forza-horizon-6",
   "title": "极限竞速：地平线 6（Forza Horizon 6）评测与 Metacritic 评分",
-  "titleEn": "Forza Horizon 6",
   "description": "《极限竞速：地平线 6》（Forza Horizon 6）是 2026 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《极限竞速：地平线6》把开放世界竞速带到日本，用更密集的城市、山路和汽车文化做舞台。它适合想找一款能随便开车逛、也能认真跑赛事的竞速游戏的人。",
   "image": "/img/reviews-webp/forza-horizon-6.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/forza-horizon-6/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2026,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/forza-horizon-6/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/forza-horizon-6-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/forza-horizon-6-review-dopamine-highway/1900-6418489/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/forza-horizon-6-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/forza-horizon-6-review-the-king-is-dead-long-live-the-drift-king"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

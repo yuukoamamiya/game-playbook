@@ -1,61 +1,12 @@
 {
-  "slug": "world-of-warcraft",
   "title": "魔兽世界（World of Warcraft）评测与 Metacritic 评分",
-  "titleEn": "World of Warcraft",
   "description": "《魔兽世界》（World of Warcraft）是 2004 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Game Studies 等 4 家媒体的中文评测与专题译文。",
   "intro": "《魔兽世界》是暴雪 2004 年推出的 MMORPG，把艾泽拉斯、阵营对立和团队副本做成了持续运营多年的在线世界。它影响了此后几乎所有 MMO 的设计，也是理解网游社交与长期运营的经典样本。",
   "image": "/img/og/world-of-warcraft.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2004,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/world-of-warcraft/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.1,
-      "url": "https://www.ign.com/articles/2004/12/10/world-of-warcraft-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.gamespot.com/reviews/world-of-warcraft-review/1900-6114072/"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/1201/articles/gibbs_martin"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/0801/articles/karlsen"
-    },
-    {
-      "site": "ctheory",
-      "label": "CTheory",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://journals.uvic.ca/index.php/ctheory/article/view/14501"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

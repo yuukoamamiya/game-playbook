@@ -1,59 +1,10 @@
 {
-  "slug": "red-dead-redemption-2",
   "title": "荒野大镖客：救赎 2（Red Dead Redemption 2）评测与 Metacritic 评分",
-  "titleEn": "Red Dead Redemption 2",
   "description": "《荒野大镖客：救赎 2》（Red Dead Redemption 2）是 2019 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《荒野大镖客：救赎2》是 Rockstar 的开放世界西部题材作品，用亚瑟·摩根和范德林德帮的衰落讲忠诚、暴力与文明推进。它的世界细节和慢节奏叙事都很突出，适合想沉进去而不是赶流程的人。",
   "image": "/img/reviews-webp/red-dead-redemption-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/red-dead-redemption-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2019,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/red-dead-redemption-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/2018/10/25/red-dead-redemption-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/red-dead-redemption-2-review-wild-wild-west/1900-6417019/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/red-dead-redemption-2-review-9"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2020/06/25/wrestling-giants-morality-and-player-character-relationships-in-red-dead-redemption-2/"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/2403/articles/bello"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

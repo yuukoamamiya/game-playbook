@@ -1,59 +1,10 @@
 {
-  "slug": "dragon-quest-xi",
   "title": "勇者斗恶龙XI 评测与 Metacritic 评分",
-  "titleEn": "Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition",
   "description": "《勇者斗恶龙XI》（Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition）是 2019 年 Nintendo Switch 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《勇者斗恶龙XI》是系列回归单机正统的回合制 JRPG，用经典叙事、精心调校的数值和长篇旅程讲勇者故事。S 版加入新内容和更完整的配音，适合想补传统日式 RPG 的人。",
   "image": "/img/reviews-webp/dragon-quest-xi.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dragon-quest-xi/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2019,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/dragon-quest-xi-s-echoes-of-an-elusive-age/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8.8,
-      "url": "https://www.ign.com/articles/2018/08/28/dragon-quest-xi-11-echoes-of-an-elusive-age-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/dragon-quest-xi-review-nintendo-switch-definitive/1900-6416969/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 3,
-      "url": "https://www.eurogamer.net/dragon-quest-11-echoes-of-an-elusive-age-review-a-staunchly-traditional-return-for-the-stately-rpg-series"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.rpgsite.net/review/7652-dragon-quest-xi-echoes-of-an-elusive-age-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://rpgamer.com/review/dragon-quest-xi-s-echoes-of-an-elusive-age-ps4-review/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

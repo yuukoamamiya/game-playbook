@@ -1,35 +1,10 @@
 {
-  "slug": "final-fantasy-xiv-shadowbringers",
   "title": "最终幻想14：暗影之逆焰评测与 Metacritic 评分",
-  "titleEn": "Final Fantasy XIV: Shadowbringers",
   "description": "《最终幻想14：暗影之逆焰》（Final Fantasy XIV: Shadowbringers）是 2019 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《最终幻想14：暗影之逆焰》是 FFXIV 的资料片，把玩家带到诺弗兰特，用“光之战士”身份反转讲一段更私人的故事。它常被视为 FFXIV 剧情的高峰，适合已经玩到 5.0 的玩家。",
   "image": "/img/reviews-webp/final-fantasy-xiv-shadowbringers.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-xiv-shadowbringers/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2019,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/final-fantasy-xiv-shadowbringers/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2019/07/12/ffxiv-shadowbringers-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/final-fantasy-xiv-shadowbringers-review-dancer-in/1900-6417212/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

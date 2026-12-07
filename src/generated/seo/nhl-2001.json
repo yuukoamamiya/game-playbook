@@ -1,35 +1,10 @@
 {
-  "slug": "nhl-2001",
   "title": "NHL 2001 评测与 Metacritic 评分",
-  "titleEn": "NHL 2001",
   "description": "《NHL 2001》是 2000 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《NHL 2001》是 EA 的冰球模拟游戏，在当年以更真实的滑行、传切和赛季模式著称。它适合想补 2000 年代体育模拟、或找一款节奏紧凑的冰球游戏的人。",
   "image": "/img/reviews-webp/nhl-2001.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/nhl-2001/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2000,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/nhl-2001/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2000/10/05/nhl-2001-3"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.8,
-      "url": "https://www.gamespot.com/reviews/nhl-2001-review/1900-2634754/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

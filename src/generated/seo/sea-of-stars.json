@@ -1,67 +1,10 @@
 {
-  "slug": "sea-of-stars",
   "title": "星之海（Sea of Stars）评测与 Metacritic 评分",
-  "titleEn": "Sea of Stars",
   "description": "《星之海》（Sea of Stars）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《星之海》是 Sabotage Studio 的复古 JRPG，用像素画面、时机按键和双主角航海冒险致敬 16 位时代。它适合想找一款节奏明快、系统不复杂的现代经典风 RPG 的人。",
   "image": "/img/reviews-webp/sea-of-stars.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/sea-of-stars/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2023,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/sea-of-stars/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.ign.com/articles/sea-of-stars-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/sea-of-stars-review-playing-with-power/1900-6418113/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/sea-of-stars-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/sea-of-stars-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.rpgsite.net/review/14764-sea-of-stars-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://rpgamer.com/review/sea-of-stars-review/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

@@ -1,51 +1,10 @@
 {
-  "slug": "into-the-breach",
   "title": "陷阵之志（Into the Breach）评测与 Metacritic 评分",
-  "titleEn": "Into the Breach",
   "description": "《陷阵之志》（Into the Breach）是 2018 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《陷阵之志》是 Subset Games 的回合制战术游戏，在 8×8 网格上用机甲阻止巨型怪兽摧毁城市。它把信息透明和有限步数做成核心，适合喜欢精算而不是刷数值的人。",
   "image": "/img/reviews-webp/into-the-breach.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/into-the-breach/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2018,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/into-the-breach/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2018/02/27/into-the-breach-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.gamespot.com/reviews/into-the-breach-advanced-edition-review-a-mechanized-masterpiece/1900-6416865/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/into-the-breach-review-tactical-greatness-in-glorious-miniature"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/into-the-breach-ftl-sequel-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

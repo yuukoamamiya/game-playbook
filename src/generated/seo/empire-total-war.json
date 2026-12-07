@@ -1,51 +1,10 @@
 {
-  "slug": "empire-total-war",
   "title": "帝国：全面战争（Empire: Total War）评测与 Metacritic 评分",
-  "titleEn": "Empire: Total War",
   "description": "《帝国：全面战争》（Empire: Total War）是 2009 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《帝国：全面战争》是 Creative Assembly 把全面战争带到 18 世纪的作品，加入海战、火炮和全球贸易。它适合想同时玩大地图经营与线列步兵战场的人。",
   "image": "/img/reviews-webp/empire-total-war.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/empire-total-war/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2009,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/empire-total-war/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2009/03/06/empire-total-war-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.5,
-      "url": "https://www.gamespot.com/reviews/empire-total-war-review/1900-6205809/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/empire-total-war-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/eurokerthunked-empire-total-war-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

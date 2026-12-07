@@ -1,59 +1,10 @@
 {
-  "slug": "god-of-war",
   "title": "战神（God of War）评测与 Metacritic 评分",
-  "titleEn": "God of War",
   "description": "《战神》（God of War）是 2022 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《战神》是圣莫尼卡工作室把系列带到北欧神话的重启作，围绕奎托斯与阿特柔斯的父子关系展开。它用一镜到底的叙事、利维坦之斧的战斗和半开放地图重新定义了系列，适合新老玩家。",
   "image": "/img/reviews-webp/god-of-war.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/god-of-war/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2022,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/god-of-war/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/2018/04/12/god-of-war-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/god-of-war-review-out-with-the-old-in-with-the-new/1900-6416893/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/god-of-war-review-astonishing-technological-craft-in-the-service-of-simple-pleasures"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/god-of-war-pc-review"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2018/05/02/the-meaninglessness-of-maturity-in-god-of-war/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

@@ -1,54 +1,12 @@
 {
-  "slug": "world-of-goo",
   "title": "粘粘世界（World of Goo）评测与 Metacritic 评分",
-  "titleEn": "World of Goo",
   "description": "《粘粘世界》（World of Goo）是 2008 年 Wii / PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《粘粘世界》是 2D Boy 2008 年推出的物理益智游戏，玩家用可粘合的粘粘球搭桥、造塔、解机关。它把简单的物理规则和怪诞幽默结合得很完整，适合想找一款短小但有设计感的独立游戏的人。",
   "image": "/img/og/world-of-goo.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-goo/",
-  "platforms": [
-    "Wii",
-    "PC"
-  ],
-  "releaseYear": 2008,
-  "score": 94,
-  "metacriticUrl": "https://www.metacritic.com/game/world-of-goo/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2008/10/20/world-of-goo-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/world-of-goo-review/1900-6200436/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/world-of-goo-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/world-exclusive-world-of-goo-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

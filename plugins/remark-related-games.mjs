@@ -5,8 +5,6 @@ import {fileURLToPath} from 'node:url';
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const relatedDirectory = resolve(projectRoot, 'src/generated/related');
 
-const cache = new Map();
-
 function text(value) {
   return {type: 'text', value: String(value)};
 }
@@ -20,16 +18,11 @@ function fileSlug(file) {
 }
 
 async function loadRelated(slug) {
-  if (cache.has(slug)) return cache.get(slug);
   try {
     const value = JSON.parse(await readFile(resolve(relatedDirectory, `${slug}.json`), 'utf8'));
-    cache.set(slug, Array.isArray(value) ? value : []);
     return Array.isArray(value) ? value : [];
   } catch (error) {
-    if (error.code === 'ENOENT') {
-      cache.set(slug, []);
-      return [];
-    }
+    if (error.code === 'ENOENT') return [];
     throw error;
   }
 }

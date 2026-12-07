@@ -1,43 +1,10 @@
 {
-  "slug": "dota-2",
   "title": "Dota 2 评测与 Metacritic 评分",
-  "titleEn": "Dota 2",
   "description": "《Dota 2》是 2013 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《Dota 2》是 Valve 的 MOBA，用极高的英雄深度、装备体系和团队配合撑起长期竞技。它入门门槛很高，但一旦跨过去，就是最紧张的多人体验之一。",
   "image": "/img/reviews-webp/dota-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dota-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2013,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/dota-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.ign.com/articles/2013/07/24/dota-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/dota-2-review/1900-6411615/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/valve-responds-to-chinese-players-review-bombing-dota-2-after-racist-taunts"
-    }
-  ],
+  "heroWidth": 959,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

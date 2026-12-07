@@ -1,59 +1,10 @@
 {
-  "slug": "unicorn-overlord",
   "title": "圣兽之王（Unicorn Overlord）评测与 Metacritic 评分",
-  "titleEn": "Unicorn Overlord",
   "description": "《圣兽之王》（Unicorn Overlord）是 2024 年 Nintendo Switch 平台的游戏，Metacritic 89 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《圣兽之王》是 Vanillaware 的战术 RPG，用编队、自动战斗和大地图解放把奇幻战争做成可规划的棋局。它适合喜欢《火焰之纹章》式策略、又想看 Vanillaware 美术的人。",
   "image": "/img/reviews-webp/unicorn-overlord.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/unicorn-overlord/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2024,
-  "score": 89,
-  "metacriticUrl": "https://www.metacritic.com/game/unicorn-overlord/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/unicorn-overlord-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/unicorn-overlord-review-a-rare-beast/1900-6418196/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/unicorn-overlord-review-endless-options-propel-this-strategy-rpg-to-epic-heights"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rpgsite.net/review/15687-unicorn-overlord-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://rpgamer.com/review/unicorn-overlord-review/"
-    }
-  ],
+  "heroWidth": 644,
+  "heroHeight": 361,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

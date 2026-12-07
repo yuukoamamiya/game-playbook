@@ -1,35 +1,10 @@
 {
-  "slug": "madden-nfl-2005",
   "title": "麦登橄榄球2005（Madden NFL 2005）评测与 Metacritic 评分",
-  "titleEn": "Madden NFL 2005",
   "description": "《麦登橄榄球2005》（Madden NFL 2005）是 2004 年 GameCube 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《麦登橄榄球2005》是 EA 的美式足球模拟，重点改进了防守 AI、撞击和路线平衡。它适合想了解 Madden 在 PS2 时代如何打磨场上手感的人。",
   "image": "/img/reviews-webp/madden-nfl-2005.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/madden-nfl-2005/",
-  "platforms": [
-    "GameCube"
-  ],
-  "releaseYear": 2004,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/madden-nfl-2005/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2004/09/29/madden-nfl-2005-3"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/madden-nfl-2005-review/1900-6104310/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

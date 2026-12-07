@@ -1,43 +1,10 @@
 {
-  "slug": "call-of-duty-4-modern-warfare",
   "title": "使命召唤4：现代战争评测与 Metacritic 评分",
-  "titleEn": "Call of Duty 4: Modern Warfare",
   "description": "《使命召唤4：现代战争》（Call of Duty 4: Modern Warfare）是 2007 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《使命召唤4：现代战争》是 Infinity Ward 把系列从二战带到现代战场的转折点，以电影化关卡和多人成长系统著称。它影响了此后大量军事射击的节奏与演出，适合想追溯现代 FPS 关卡设计的人。",
   "image": "/img/reviews-webp/call-of-duty-4-modern-warfare.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/call-of-duty-4-modern-warfare/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2007,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/call-of-duty-4-modern-warfare/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.ign.com/articles/2007/11/07/call-of-duty-4-modern-warfare-au-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/call-of-duty-4-modern-warfare-review/1900-6182402/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/call-of-duty-4-modern-warfare-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

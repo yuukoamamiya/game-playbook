@@ -1,67 +1,10 @@
 {
-  "slug": "undertale",
   "title": "传说之下（Undertale）评测与 Metacritic 评分",
-  "titleEn": "Undertale",
   "description": "《传说之下》（Undertale）是 2015 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《传说之下》是 Toby Fox 的独立 RPG，用弹幕战斗、对话选择和“是否战斗”本身来讲故事。它把玩家对 RPG 的习惯变成叙事机关，适合想看不按常理出牌的独立作品的人。",
   "image": "/img/reviews-webp/undertale.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/undertale/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2015,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/undertale/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/2018/09/18/undertale-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/undertale-review-nintendo-switch-update/1900-6416315/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/undertale-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/undertale-review"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2015/12/22/how-undertale-broke-the-internet/"
-    },
-    {
-      "site": "gamesandculture",
-      "label": "Games and Culture",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://journals.sagepub.com/doi/10.1177/15554120221105464"
-    }
-  ],
+  "heroWidth": 924,
+  "heroHeight": 520,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

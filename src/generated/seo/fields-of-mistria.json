@@ -1,35 +1,10 @@
 {
-  "slug": "fields-of-mistria",
   "title": "米斯特里亚牧场（Fields of Mistria）评测与 Metacritic 评分",
-  "titleEn": "Fields of Mistria",
   "description": "《米斯特里亚牧场》（Fields of Mistria）是 2026 年 PC 平台的游戏，Metacritic 88 分。本站收录 IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《米斯特里亚牧场》是像素风农场生活模拟，玩家种田、养殖、下矿、和镇上的人建立关系。它适合想找一款《牧场物语》式慢生活、又想要现代便利设计的人。",
   "image": "/img/reviews-webp/fields-of-mistria.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/fields-of-mistria/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2026,
-  "score": 88,
-  "metacriticUrl": "https://www.metacritic.com/game/fields-of-mistria/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/fields-of-mistria-review"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/fields-of-mistria-review"
-    }
-  ],
+  "heroWidth": 460,
+  "heroHeight": 215,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

@@ -1,35 +1,10 @@
 {
-  "slug": "pushmo",
   "title": "推拉方块（Pushmo）评测与 Metacritic 评分",
-  "titleEn": "Pushmo",
   "description": "《推拉方块》（Pushmo）是 2011 年 3DS 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《推拉方块》是 3DS 上的益智游戏，玩家推拉彩色方块搭出路径救出小孩。它规则简单、关卡量大，适合想找一款随时能玩几关的掌机解谜游戏。",
   "image": "/img/reviews-webp/pushmo.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/pushmo/",
-  "platforms": [
-    "3DS"
-  ],
-  "releaseYear": 2011,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/pushmo/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2011/12/08/pushmo-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.5,
-      "url": "https://www.gamespot.com/reviews/pushmo-review/1900-6348267/"
-    }
-  ],
+  "heroWidth": 300,
+  "heroHeight": 253,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

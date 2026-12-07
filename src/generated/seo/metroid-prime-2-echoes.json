@@ -1,35 +1,10 @@
 {
-  "slug": "metroid-prime-2-echoes",
   "title": "银河战士 Prime 2：回声评测与 Metacritic 评分",
-  "titleEn": "Metroid Prime 2: Echoes",
   "description": "《银河战士 Prime 2：回声》（Metroid Prime 2: Echoes）是 2004 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《银河战士 Prime 2：回声》是 Retro 的 GameCube 续作，用光/暗两个平行世界和更紧张的资源管理扩展初代的 3D 探索。它比前作更阴暗、更偏向生存压力，适合已经玩过初代的人。",
   "image": "/img/reviews-webp/metroid-prime-2-echoes.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-2-echoes/",
-  "platforms": [
-    "GameCube"
-  ],
-  "releaseYear": 2004,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/metroid-prime-2-echoes/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2004/11/12/metroid-prime-2-echoes-2"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/metroid-prime-2-echoes-review/1900-6112996/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

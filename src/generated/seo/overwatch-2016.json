@@ -1,51 +1,10 @@
 {
-  "slug": "overwatch-2016",
   "title": "守望先锋（Overwatch (2016)）评测与 Metacritic 评分",
-  "titleEn": "Overwatch (2016)",
   "description": "《守望先锋》（Overwatch (2016)）是 2016 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
   "intro": "《守望先锋》是暴雪的英雄射击游戏，用 6v6、职责分工和目标争夺把团队配合变成核心。它适合想找一款节奏快、角色差异大的多人射击的人。",
   "image": "/img/reviews-webp/overwatch-2016.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/overwatch-2016/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2016,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/overwatch-2016/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.ign.com/articles/2016/05/28/overwatch-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/overwatch-review/1900-6416439/"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/2203/articles/valisalo_ruotsalainen"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/2501/articles/chaz_evans"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

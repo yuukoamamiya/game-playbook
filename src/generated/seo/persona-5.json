@@ -1,77 +1,12 @@
 {
-  "slug": "persona-5",
   "title": "女神异闻录5（Persona 5 Royal）评测与 Metacritic 评分",
-  "titleEn": "Persona 5 Royal",
   "description": "《女神异闻录5》（Persona 5 Royal）是 2022 年 Nintendo Switch 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《女神异闻录5》是 Atlus 的回合制 JRPG，以东京高中生生活、迷宫探索和社交羁绊为核心；本页覆盖的是内容更完整的《皇家版》。它适合喜欢长线角色养成、风格化 UI 和都市怪谈题材的玩家。",
   "image": "/img/og/persona-5.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-5/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2022,
-  "score": 94,
-  "metacriticUrl": "https://www.metacritic.com/game/persona-5-royal/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/persona-5-royal-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.gamespot.com/reviews/persona-5-royal-review-hearts-of-gold/1900-6417444/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 3,
-      "url": "https://www.eurogamer.net/persona-5-royal-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.rpgsite.net/review/9556-persona-5-royal-review"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2020/07/07/the-120-hour-goodbye-persona-5-royal/"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://rpgamer.com/2022/10/persona-5-royal-switch-impression/"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://rpgamer.com/2020/06/jrpg-study-time-persona-5-royal-is-a-tower-of-mechanics-that-never-topples/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

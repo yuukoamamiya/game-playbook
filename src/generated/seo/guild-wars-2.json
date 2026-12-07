@@ -1,51 +1,10 @@
 {
-  "slug": "guild-wars-2",
   "title": "激战 2（Guild Wars 2）评测与 Metacritic 评分",
-  "titleEn": "Guild Wars 2",
   "description": "《激战 2》（Guild Wars 2）是 2012 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《激战 2》是 ArenaNet 的 MMORPG，用动态事件、无月费和更偏动作的战斗把开放世界探索做成主要乐趣。它适合想找一款不逼你每天打卡的在线 RPG 的人。",
   "image": "/img/reviews-webp/guild-wars-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/guild-wars-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2012,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/guild-wars-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2012/09/12/guild-wars-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/guild-wars-2-review/1900-6396275/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/guild-wars-2-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.rpgsite.net/review/3154-guild-wars-2-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

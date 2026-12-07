@@ -1,35 +1,10 @@
 {
-  "slug": "planescape-torment",
   "title": "异域镇魂曲（Planescape: Torment）评测与 Metacritic 评分",
-  "titleEn": "Planescape: Torment",
   "description": "《异域镇魂曲》（Planescape: Torment）是 1999 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《异域镇魂曲》是 Black Isle 的异度风景 CRPG，用无名者的不死旅程追问记忆、罪与身份。它的文本密度和哲学气质在 RPG 里极少见，适合喜欢读故事而不是刷数值的人。",
   "image": "/img/reviews-webp/planescape-torment.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/planescape-torment/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 1999,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/planescape-torment/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/planescape-torment-review/1900-2535119/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/1999/12/18/planescape-torment"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 565,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

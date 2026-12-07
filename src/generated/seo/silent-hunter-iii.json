@@ -1,35 +1,10 @@
 {
-  "slug": "silent-hunter-iii",
   "title": "猎杀潜航3（Silent Hunter III）评测与 Metacritic 评分",
-  "titleEn": "Silent Hunter III",
   "description": "《猎杀潜航3》（Silent Hunter III）是 2005 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《猎杀潜航3》是 Ubisoft 的二战潜艇模拟，玩家要在北大西洋里管理 U 艇、规避驱逐舰并寻找船队。它适合想找一款硬核、慢节奏的军事模拟的人。",
   "image": "/img/reviews-webp/silent-hunter-iii.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/silent-hunter-iii/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2005,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/silent-hunter-iii/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.9,
-      "url": "https://www.gamespot.com/reviews/silent-hunter-iii-review/1900-6121268/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2005/03/18/silent-hunter-iii"
-    }
-  ],
+  "heroWidth": 460,
+  "heroHeight": 215,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

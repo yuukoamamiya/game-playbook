@@ -1,59 +1,10 @@
 {
-  "slug": "deus-ex-human-revolution",
   "title": "杀出重围：人类革命（Deus Ex: Human Revolution）评测与 Metacritic 评分",
-  "titleEn": "Deus Ex: Human Revolution",
   "description": "《杀出重围：人类革命》（Deus Ex: Human Revolution）是 2011 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《杀出重围：人类革命》是 Eidos Montreal 的前传，用亚当·詹森、赛博朋克城市和多种潜行或战斗路线重启系列。它适合想找一部有选择、有气氛的沉浸式模拟的人。",
   "image": "/img/reviews-webp/deus-ex-human-revolution.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex-human-revolution/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2011,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/deus-ex-human-revolution/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2011/08/22/deus-ex-human-revolution-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.5,
-      "url": "https://www.gamespot.com/reviews/deus-ex-human-revolution-review/1900-6330172/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "feature",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/deus-ex-human-revolution-directors-cut-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/review-deus-ex-human-revolution"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "feature",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.rpgsite.net/review/3252-deus-ex-human-revolution-directors-cut-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

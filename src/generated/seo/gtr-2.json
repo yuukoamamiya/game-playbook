@@ -1,35 +1,10 @@
 {
-  "slug": "gtr-2",
   "title": "GTR 2 评测与 Metacritic 评分",
-  "titleEn": "GTR 2",
   "description": "《GTR 2》是 2006 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《GTR 2》是 SimBin 的 GT 赛车模拟，以真实的车辆物理、赛道和长距离比赛著称。它适合想认真练走线、又喜欢耐力赛氛围的人。",
   "image": "/img/reviews-webp/gtr-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/gtr-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2006,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/gtr-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.2,
-      "url": "https://www.ign.com/articles/2006/10/18/gtr-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/gtr-2-review/1900-6159524/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

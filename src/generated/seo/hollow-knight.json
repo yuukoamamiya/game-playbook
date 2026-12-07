@@ -1,59 +1,10 @@
 {
-  "slug": "hollow-knight",
   "title": "空洞骑士（Hollow Knight）评测与 Metacritic 评分",
-  "titleEn": "Hollow Knight",
   "description": "《空洞骑士》（Hollow Knight）是 2018 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 4 家媒体的中文评测与专题译文。",
   "intro": "《空洞骑士》是 Team Cherry 的类银河恶魔城，用圣巢的地图、护符搭配和高难 Boss 战撑起一段漫长探索。它适合喜欢手绘世界、碎片叙事和硬派动作的人。",
   "image": "/img/reviews-webp/hollow-knight.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hollow-knight/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2018,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/hollow-knight/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.ign.com/articles/2018/06/22/hollow-knight-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/hollow-knight-review-an-exceptional-adventure/1900-6416972/"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/hollow-knight-review"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2017/10/25/the-ecstatic-solitude-of-hollow-knight/"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2017/06/29/cartography-is-hollow-knights-greatest-reward/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

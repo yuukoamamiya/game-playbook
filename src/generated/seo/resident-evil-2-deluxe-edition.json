@@ -1,35 +1,10 @@
 {
-  "slug": "resident-evil-2-deluxe-edition",
   "title": "生化危机2 豪华版评测与 Metacritic 评分",
-  "titleEn": "Resident Evil 2: Deluxe Edition",
   "description": "《生化危机2 豪华版》（Resident Evil 2: Deluxe Edition）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《生化危机2 豪华版》是 2019 年重制版在 Switch 2 上的版本，保留越肩射击、资源管理和警局探索的核心。它适合想在现代画面下补完里昂与克莱尔两条路线的玩家。",
   "image": "/img/reviews-webp/resident-evil-2-deluxe-edition.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/resident-evil-2-deluxe-edition/",
-  "platforms": [
-    "Nintendo Switch 2"
-  ],
-  "releaseYear": 2026,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/resident-evil-2-deluxe-edition/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2019/01/22/resident-evil-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/resident-evil-2-review-revisiting-raccoon-city/1900-6417071/"
-    }
-  ],
+  "heroWidth": 1024,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

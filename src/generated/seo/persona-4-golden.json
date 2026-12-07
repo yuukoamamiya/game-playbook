@@ -1,83 +1,10 @@
 {
-  "slug": "persona-4-golden",
   "title": "女神异闻录4 黄金版（Persona 4 Golden）评测与 Metacritic 评分",
-  "titleEn": "Persona 4 Golden",
   "description": "《女神异闻录4 黄金版》（Persona 4 Golden）是 2023 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《女神异闻录4 黄金版》是 Atlus 的回合制 JRPG，把小镇谋杀案、校园生活和电视世界里的迷宫串成一年。它比《女神异闻录5》更朴素、更贴近日常，适合喜欢长线角色关系的人。",
   "image": "/img/reviews-webp/persona-4-golden.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/persona-4-golden/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2023,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/persona-4-golden/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.3,
-      "url": "https://www.ign.com/articles/2012/11/21/persona-4-golden-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/persona-4-golden-review-stay-golden/1900-6400482/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/persona-4-golden-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/persona-4-golden-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.rpgsite.net/review/3111-persona-4-golden-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://rpgamer.com/review/persona-4-golden-ps4-review/"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4.5,
-      "url": "https://rpgamer.com/review/persona-4-golden-pc-review/"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://rpgamer.com/review/persona-4-golden-review/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

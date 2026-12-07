@@ -1,51 +1,10 @@
 {
-  "slug": "team-fortress-2",
   "title": "军团要塞2（Team Fortress 2）评测与 Metacritic 评分",
-  "titleEn": "Team Fortress 2",
   "description": "《军团要塞2》（Team Fortress 2）是 2007 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《军团要塞2》是 Valve 的职业制多人射击游戏，用九种职业、卡通美术和持续更新的地图与模式撑起长期对战。它把团队配合和轻松气质结合得很好，适合想找一款不靠写实军武的多人 FPS 的人。",
   "image": "/img/reviews-webp/team-fortress-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/team-fortress-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2007,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/team-fortress-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8.9,
-      "url": "https://www.ign.com/articles/2007/10/09/team-fortress-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/team-fortress-2-review/1900-6415650/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.eurogamer.net/team-fortress-2-re-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/team-fortress-2s-gun-mettle-review"
-    }
-  ],
+  "heroWidth": 600,
+  "heroHeight": 600,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

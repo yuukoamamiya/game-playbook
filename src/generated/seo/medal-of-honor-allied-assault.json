@@ -1,35 +1,10 @@
 {
-  "slug": "medal-of-honor-allied-assault",
   "title": "荣誉勋章：联合袭击评测与 Metacritic 评分",
-  "titleEn": "Medal of Honor: Allied Assault",
   "description": "《荣誉勋章：联合袭击》（Medal of Honor: Allied Assault）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《荣誉勋章：联合袭击》是 2015, Inc. 开发的二战第一人称射击，把《拯救大兵瑞恩》式的登陆场面和潜入任务带进 PC。它适合想追溯现代军事射击演出风格的人。",
   "image": "/img/reviews-webp/medal-of-honor-allied-assault.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/medal-of-honor-allied-assault/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2002,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/medal-of-honor-allied-assault/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.3,
-      "url": "https://www.ign.com/articles/2002/01/19/medal-of-honor-allied-assault-2"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/medal-of-honor-allied-assault-review/1900-2841761/"
-    }
-  ],
+  "heroWidth": 591,
+  "heroHeight": 591,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

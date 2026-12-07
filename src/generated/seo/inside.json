@@ -1,51 +1,10 @@
 {
-  "slug": "inside",
   "title": "囚禁（INSIDE）评测与 Metacritic 评分",
-  "titleEn": "INSIDE",
   "description": "《囚禁》（INSIDE）是 2018 年 Nintendo Switch 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《INSIDE》是 Playdead 的横版解谜平台游戏，用无对白叙事、压迫氛围和精确操作讲一个反乌托邦故事。它适合喜欢《地狱边境》式体验的人。",
   "image": "/img/reviews-webp/inside.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/inside/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2018,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/inside/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/2016/06/28/inside-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/inside-review/1900-6416458/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/inside-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/inside-review-pc"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

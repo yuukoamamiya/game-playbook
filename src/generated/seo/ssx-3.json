@@ -1,35 +1,10 @@
 {
-  "slug": "ssx-3",
   "title": "SSX 3 评测与 Metacritic 评分",
-  "titleEn": "SSX 3",
   "description": "《SSX 3》是 2003 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《SSX 3》是 EA 的滑雪游戏，把整座山做成一张连续开放的地图，并用音乐、灯光和长线赛事撑起单机体验。它常被视为极限运动游戏里手感与氛围结合得最好的一作。",
   "image": "/img/reviews-webp/ssx-3.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/ssx-3/",
-  "platforms": [
-    "GameCube"
-  ],
-  "releaseYear": 2003,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/ssx-3/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.3,
-      "url": "https://www.ign.com/articles/2003/10/18/ssx-3-2"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/ssx-3-review/1900-6077123/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

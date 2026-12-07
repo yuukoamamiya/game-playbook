@@ -3,6 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import remarkGameVersions from './plugins/remark-game-versions.mjs';
 import remarkRelatedGames from './plugins/remark-related-games.mjs';
+import remarkReviewTabs from './plugins/remark-review-tabs.mjs';
 import remarkSeoMeta from './plugins/remark-seo-meta.mjs';
 import remarkSourceLinks from './plugins/remark-source-links.mjs';
 
@@ -100,6 +101,7 @@ const config: Config = {
           beforeDefaultRemarkPlugins: [
             remarkSeoMeta,
             remarkGameVersions,
+            remarkReviewTabs,
             remarkSourceLinks,
             remarkRelatedGames,
           ],

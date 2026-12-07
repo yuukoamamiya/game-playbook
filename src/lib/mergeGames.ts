@@ -13,8 +13,8 @@
 export type MediaSource = {
   site: string;
   filter_group?: string;
-  kind: string;
-  language: string;
+  kind?: string;
+  language?: string;
   score: number | null;
   url: string;
   versionTitle?: string;

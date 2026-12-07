@@ -1,46 +1,12 @@
 {
-  "slug": "metroid-prime",
   "title": "银河战士 Prime（Metroid Prime）评测与 Metacritic 评分",
-  "titleEn": "Metroid Prime",
   "description": "《银河战士 Prime》（Metroid Prime）是 2002 年 GameCube / Nintendo Switch 平台的游戏，Metacritic 97 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《银河战士 Prime》由 Retro Studios 开发，2002 年登陆 GameCube，把 2D《银河战士》的探索与能力解锁转成第一人称 3D 冒险。它在保留系列孤独感的同时重建了空间导航，是理解任天堂如何改造自家经典 IP 的关键作品。",
   "image": "/img/og/metroid-prime.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime/",
-  "platforms": [
-    "GameCube",
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2002,
-  "score": 97,
-  "metacriticUrl": "https://www.metacritic.com/game/metroid-prime/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.8,
-      "url": "https://www.ign.com/articles/2002/11/11/metroid-prime"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.7,
-      "url": "https://www.gamespot.com/reviews/metroid-prime-review/1900-2897768/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/metroid-prime-remastered-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

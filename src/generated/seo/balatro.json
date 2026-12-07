@@ -1,67 +1,10 @@
 {
-  "slug": "balatro",
   "title": "小丑牌（Balatro）评测与 Metacritic 评分",
-  "titleEn": "Balatro",
   "description": "《小丑牌》（Balatro）是 2024 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《小丑牌》是 LocalThunk 的扑克 roguelike，用牌型、Joker 组合和不断膨胀的分数把“再来一局”做成核心。它规则简单但组合极深，适合想找一款能随时开一局、又容易上瘾的游戏的人。",
   "image": "/img/reviews-webp/balatro.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/balatro/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2024,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/balatro/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/balatro-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/balatro-review-one-more-blind/1900-6418192/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/balatro-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/balatro-review"
-    },
-    {
-      "site": "4gamer",
-      "label": "4Gamer.net",
-      "kind": "feature",
-      "language": "ja",
-      "score": null,
-      "url": "https://www.4gamer.net/games/782/G078260/20250502023/"
-    },
-    {
-      "site": "aftermath",
-      "label": "Aftermath",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://aftermath.site/the-nerve-of-balatro-for-being-this-good"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

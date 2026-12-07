@@ -1,61 +1,12 @@
 {
-  "slug": "bioshock",
   "title": "生化奇兵（BioShock）评测与 Metacritic 评分",
-  "titleEn": "BioShock",
   "description": "《生化奇兵》（BioShock）是 2007 年 PC 平台的游戏，Metacritic 96 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 5 家媒体的中文评测与专题译文。",
   "intro": "《生化奇兵》是 Irrational Games 2007 年推出的第一人称射击与沉浸式模拟游戏，故事发生在海底城市销魂城。它把射击、能力搭配和意识形态批判放进同一个空间，是讨论游戏叙事与系统如何互相支撑的常用案例。",
   "image": "/img/og/bioshock.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/bioshock/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2007,
-  "score": 96,
-  "metacriticUrl": "https://www.metacritic.com/game/bioshock/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.7,
-      "url": "https://www.ign.com/articles/2007/08/17/bioshock-review-2"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/bioshock-review/1900-6177215/"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/review-bioshock-ultra-geek-edition"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2025/11/05/forgiving-and-forgetting-bioshock/"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/1401/articles/lizardi"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

@@ -1,43 +1,10 @@
 {
-  "slug": "world-of-warcraft-the-burning-crusade",
   "title": "魔兽世界：燃烧的远征评测与 Metacritic 评分",
-  "titleEn": "World of Warcraft: The Burning Crusade",
   "description": "《魔兽世界：燃烧的远征》（World of Warcraft: The Burning Crusade）是 2007 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《魔兽世界：燃烧的远征》是 WoW 的第一部资料片，把玩家带到外域，加入血精灵、德莱尼和新的团队副本。它适合想补 WoW 早期资料片、或理解 MMO 资料片模式的人。",
   "image": "/img/reviews-webp/world-of-warcraft-the-burning-crusade.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/world-of-warcraft-the-burning-crusade/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2007,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/world-of-warcraft-the-burning-crusade/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8.8,
-      "url": "https://www.ign.com/articles/2007/01/30/world-of-warcraft-the-burning-crusade-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.2,
-      "url": "https://www.gamespot.com/reviews/world-of-warcraft-the-burning-crusade-review/1900-6165433/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.eurogamer.net/world-of-warcraft-the-burning-crusade-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

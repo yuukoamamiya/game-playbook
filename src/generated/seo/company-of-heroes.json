@@ -1,37 +1,12 @@
 {
-  "slug": "company-of-heroes",
   "title": "英雄连（Company of Heroes）评测与 Metacritic 评分",
-  "titleEn": "Company of Heroes",
   "description": "《英雄连》（Company of Heroes）是 2006 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《英雄连》是 Relic 2006 年推出的二战即时战略游戏，以小队掩体、可破坏场景和资源点控制取代传统基地建造。它把战术层面的走位和火力压制做得很细，是 RTS 设计里常被拿来分析的样本。",
   "image": "/img/og/company-of-heroes.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/company-of-heroes/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2006,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/company-of-heroes/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 7.3,
-      "url": "https://www.ign.com/articles/2007/04/26/company-of-heroes-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/company-of-heroes-review/1900-6157430/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

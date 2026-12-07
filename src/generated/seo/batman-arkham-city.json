@@ -1,43 +1,10 @@
 {
-  "slug": "batman-arkham-city",
   "title": "蝙蝠侠：阿卡姆之城（Batman: Arkham City）评测与 Metacritic 评分",
-  "titleEn": "Batman: Arkham City",
   "description": "《蝙蝠侠：阿卡姆之城》（Batman: Arkham City）是 2011 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《蝙蝠侠：阿卡姆之城》把阿卡姆疯人院扩展成一座开放城市，加入更多反派、支线和滑翔移动。它常被视为系列规模与玩法的高峰，适合已经玩过初代的人。",
   "image": "/img/reviews-webp/batman-arkham-city.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/batman-arkham-city/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2011,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/batman-arkham-city/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2011/10/14/batman-arkham-city-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/batman-arkham-city-review/1900-6339933/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "feature",
-      "language": "en",
-      "score": 7,
-      "url": "https://www.eurogamer.net/batman-arkham-city-harley-quinns-revenge-review"
-    }
-  ],
+  "heroWidth": 800,
+  "heroHeight": 800,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

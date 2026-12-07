@@ -1,59 +1,10 @@
 {
-  "slug": "celeste",
   "title": "蔚蓝（Celeste）评测与 Metacritic 评分",
-  "titleEn": "Celeste",
   "description": "《蔚蓝》（Celeste）是 2018 年 Nintendo Switch 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《蔚蓝》是 Matt Makes Games 的精准平台跳跃游戏，用数百个短关卡讲一个关于焦虑、自我怀疑和攀登的故事。它提供辅助模式，适合想挑战操作又不想被难度挡在门外的人。",
   "image": "/img/reviews-webp/celeste.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/celeste/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2018,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/celeste/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/2018/01/25/celeste-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/celeste-review-more-than-just-a-great-platformer/1900-6416843/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/celeste-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/celeste-review"
-    },
-    {
-      "site": "aftermath",
-      "label": "Aftermath",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://aftermath.site/celeste-speedrun-gdq-any-history-of-speedrunning"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

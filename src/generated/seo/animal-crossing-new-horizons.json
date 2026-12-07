@@ -1,67 +1,10 @@
 {
-  "slug": "animal-crossing-new-horizons",
   "title": "集合啦！动物森友会评测与 Metacritic 评分",
-  "titleEn": "Animal Crossing: New Horizons",
   "description": "《集合啦！动物森友会》（Animal Crossing: New Horizons）是 2020 年 Nintendo Switch 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《集合啦！动物森友会》是 Switch 上的生活模拟游戏，玩家在一座无人岛上建家、收集、布置并和邻居相处。它适合想找一款能每天慢慢玩、不被任务追着跑的游戏的人。",
   "image": "/img/reviews-webp/animal-crossing-new-horizons.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/animal-crossing-new-horizons/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2020,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/animal-crossing-new-horizons/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/animal-crossing-new-horizons-review-for-switch"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/animal-crossing-new-horizons-review-island-getaway/1900-6417431/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/animal-crossing-new-horizons-review-a-magical-vivarium-and-one-of-nintendos-best-games-yet"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2020/04/02/animal-crossing-and-queer-agency/"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2020/05/07/finding-meaning-in-animal-crossings-weird-ass-world/"
-    },
-    {
-      "site": "theatlantic",
-      "label": "The Atlantic",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://www.theatlantic.com/family/archive/2020/04/animal-crossing-isnt-escapist-its-political/610012/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

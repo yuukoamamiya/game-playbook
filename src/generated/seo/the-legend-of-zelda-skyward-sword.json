@@ -1,51 +1,10 @@
 {
-  "slug": "the-legend-of-zelda-skyward-sword",
   "title": "塞尔达传说 御天之剑评测与 Metacritic 评分",
-  "titleEn": "The Legend of Zelda: Skyward Sword",
   "description": "《塞尔达传说 御天之剑》（The Legend of Zelda: Skyward Sword）是 2011 年 Wii 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《塞尔达传说 御天之剑》是 Wii 时代为系列补上起源故事的一作，围绕天空骑士与大师剑的诞生展开。它把体感挥剑放进迷宫解谜里，节奏和关卡密度都很高，适合想理解 3D 塞尔达如何把动作与叙事绑在一起的人。",
   "image": "/img/reviews-webp/the-legend-of-zelda-skyward-sword.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-skyward-sword/",
-  "platforms": [
-    "Wii"
-  ],
-  "releaseYear": 2011,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-skyward-sword/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2011/11/11/the-legend-of-zelda-skyward-sword-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-skyward-sword-review/1900-6345839/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/review-the-legend-of-zelda-skyward-sword-hd-a-cloud-bound-romance"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-skyward-sword-hd-review-link-to-the-past/1900-6417698/"
-    }
-  ],
+  "heroWidth": 500,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

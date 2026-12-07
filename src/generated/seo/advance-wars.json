@@ -1,43 +1,10 @@
 {
-  "slug": "advance-wars",
   "title": "高级战争（Advance Wars）评测与 Metacritic 评分",
-  "titleEn": "Advance Wars",
   "description": "《高级战争》（Advance Wars）是 2001 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 GameSpot、IGN、Eurogamer 的中文评测与专题译文。",
   "intro": "《高级战争》是 Intelligent Systems 在 GBA 上的回合制战棋，用简洁的单位克制、地形和指挥官能力做出易上手但有深度的对局。它适合喜欢战棋、又不想被复杂规则挡住的人。",
   "image": "/img/reviews-webp/advance-wars.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/advance-wars/",
-  "platforms": [
-    "Game Boy Advance"
-  ],
-  "releaseYear": 2001,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/advance-wars/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.1,
-      "url": "https://www.gamespot.com/reviews/advance-wars-review/1900-2811574/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.9,
-      "url": "https://www.ign.com/articles/2001/09/10/advance-wars"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.eurogamer.net/r-advancewars"
-    }
-  ],
+  "heroWidth": 300,
+  "heroHeight": 299,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

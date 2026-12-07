@@ -1,43 +1,10 @@
 {
-  "slug": "crysis",
   "title": "孤岛危机（Crysis）评测与 Metacritic 评分",
-  "titleEn": "Crysis",
   "description": "《孤岛危机》（Crysis）是 2007 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《孤岛危机》是 Crytek 的第一人称射击，用纳米装甲的能力切换和当时极高的画面规格著称。它既是射击游戏，也是 PC 硬件时代的标志性作品，适合想补技术史的人。",
   "image": "/img/reviews-webp/crysis.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/crysis/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2007,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/crysis/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8.3,
-      "url": "https://www.ign.com/articles/2007/11/14/crysis-au-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.gamespot.com/reviews/crysis-review/1900-6182739/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/crysis-review"
-    }
-  ],
+  "heroWidth": 720,
+  "heroHeight": 720,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

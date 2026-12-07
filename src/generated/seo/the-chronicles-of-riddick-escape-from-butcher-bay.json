@@ -1,35 +1,10 @@
 {
-  "slug": "the-chronicles-of-riddick-escape-from-butcher-bay",
   "title": "星际传奇：逃离屠夫湾评测与 Metacritic 评分",
-  "titleEn": "The Chronicles of Riddick: Escape From Butcher Bay",
   "description": "《星际传奇：逃离屠夫湾》（The Chronicles of Riddick: Escape From Butcher Bay）是 2004 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《星际传奇：逃离屠夫湾》是 Starbreeze 的第一人称动作游戏，把潜行、近战和电影式演出放进一座监狱星球。它常被视为授权游戏里少有的高水准作品，适合想补 2000 年代 FPS 的人。",
   "image": "/img/reviews-webp/the-chronicles-of-riddick-escape-from-butcher-bay.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-chronicles-of-riddick-escape-from-butcher-bay/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2004,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/the-chronicles-of-riddick-escape-from-butcher-bay/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.3,
-      "url": "https://www.gamespot.com/reviews/the-chronicles-of-riddick-escape-from-butcher-bay/1900-6099643/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2004/05/29/the-chronicles-of-riddick-escape-from-butcher-bay"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

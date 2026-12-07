@@ -1,43 +1,10 @@
 {
-  "slug": "portal",
   "title": "传送门（Portal）评测与 Metacritic 评分",
-  "titleEn": "Portal",
   "description": "《传送门》（Portal）是 2007 年 PC 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
   "intro": "《传送门》是 Valve 的第一人称物理解谜游戏，用传送枪、测试室和 GLaDOS 的冷幽默把空间谜题做成一段短小精悍的体验。它适合想补现代解谜游戏原点的人。",
   "image": "/img/reviews-webp/portal.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/portal/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2007,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/portal/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8.2,
-      "url": "https://www.ign.com/articles/2007/10/09/portal-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/portal-review/1900-6190126/"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/1202/articles/the_algorithmic_experience"
-    }
-  ],
+  "heroWidth": 800,
+  "heroHeight": 800,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

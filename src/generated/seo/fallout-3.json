@@ -1,99 +1,10 @@
 {
-  "slug": "fallout-3",
   "title": "辐射3（Fallout 3）评测与 Metacritic 评分",
-  "titleEn": "Fallout 3",
   "description": "《辐射3》（Fallout 3）是 2008 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 8 家媒体的中文评测与专题译文。",
   "intro": "《辐射3》是 Bethesda 把系列带到第一人称开放世界的重启作，以首都废土、VATS 和道德选择著称。它适合想理解现代《辐射》风格从何而来的人。",
   "image": "/img/reviews-webp/fallout-3.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/fallout-3/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2008,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/fallout-3/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.5,
-      "url": "https://www.ign.com/articles/2008/10/28/fallout-3-au-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/fallout-3-review/1900-6200089/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "feature",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/fallout-3-operation-anchorage-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/attack-of-the-fallout-3-reviews"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.rpgsite.net/review/2829-fallout-3-review"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2019/11/22/fallout-3-the-outer-worlds-and-the-megaton-problem/"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4.5,
-      "url": "https://rpgamer.com/review/fallout-3-review-2/"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://rpgamer.com/review/fallout-3-review/"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/0902/articles/schulzke"
-    },
-    {
-      "site": "gamestudies",
-      "label": "Game Studies",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://gamestudies.org/1802/articles/mcclancy"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

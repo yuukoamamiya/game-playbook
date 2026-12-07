@@ -7,8 +7,6 @@ import {siteTitle, siteUrl} from '../scripts/lib/site.mjs';
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const seoDirectory = resolve(projectRoot, 'src/generated/seo');
 
-const cache = new Map();
-
 function text(value) {
   return {type: 'text', value: String(value)};
 }
@@ -30,19 +28,35 @@ function fileSlug(file) {
 }
 
 async function loadSeo(slug) {
-  if (cache.has(slug)) return cache.get(slug);
   const file = resolve(seoDirectory, `${slug}.json`);
   try {
-    const value = JSON.parse(await readFile(file, 'utf8'));
-    cache.set(slug, value);
-    return value;
+    return JSON.parse(await readFile(file, 'utf8'));
   } catch (error) {
-    if (error.code === 'ENOENT') {
-      cache.set(slug, null);
-      return null;
-    }
+    if (error.code === 'ENOENT') return null;
     throw error;
   }
+}
+
+function setHeroDimensions(tree, seo) {
+  if (!seo.heroWidth || !seo.heroHeight) return;
+  const walk = (node) => {
+    if (node.type === 'image' && (
+      (typeof node.alt === 'string' && node.alt.includes('游戏头图'))
+      || (typeof node.url === 'string' && node.url.includes('/img/reviews-webp/'))
+    )) {
+      node.data = {
+        ...node.data,
+        hProperties: {
+          ...node.data?.hProperties,
+          width: seo.heroWidth,
+          height: seo.heroHeight,
+        },
+      };
+      return true;
+    }
+    return Boolean(node.children?.some(walk));
+  };
+  walk(tree);
 }
 
 function insertIntro(tree, intro) {
@@ -91,6 +105,7 @@ export default function remarkSeoMeta() {
       attribute('jsonLd', jsonLd),
     ]));
 
+    setHeroDimensions(tree, seo);
     insertIntro(tree, seo.intro);
   };
 }

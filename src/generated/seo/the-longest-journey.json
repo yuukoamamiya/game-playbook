@@ -1,35 +1,10 @@
 {
-  "slug": "the-longest-journey",
   "title": "最长的旅程（The Longest Journey）评测与 Metacritic 评分",
-  "titleEn": "The Longest Journey",
   "description": "《最长的旅程》（The Longest Journey）是 2000 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、Unwinnable 的中文评测与专题译文。",
   "intro": "《最长的旅程》是 Funcom 的图形冒险游戏，讲 April Ryan 在科学与魔法两个世界之间穿梭的成长故事。它把经典点击式冒险和世界观构建结合得很完整，适合想补 2000 年代冒险游戏的人。",
   "image": "/img/reviews-webp/the-longest-journey.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-longest-journey/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2000,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/the-longest-journey/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.3,
-      "url": "https://www.gamespot.com/reviews/the-longest-journey-review/1900-2594178/"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2018/02/09/longest-journey/"
-    }
-  ],
+  "heroWidth": 460,
+  "heroHeight": 215,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

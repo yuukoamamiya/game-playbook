@@ -1,51 +1,10 @@
 {
-  "slug": "final-fantasy-vi",
   "title": "最终幻想VI（Final Fantasy VI）评测与 Metacritic 评分",
-  "titleEn": "Final Fantasy VI",
   "description": "《最终幻想VI》（Final Fantasy VI）是 2007 年 Game Boy Advance 平台的游戏，Metacritic 92 分。本站收录 Unwinnable、IGN、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《最终幻想VI》是系列在 16 位时代的高峰，用群像叙事、魔导科技和歌剧式场面讲一场反抗帝国的故事。GBA 版保留原作内容并做了本地化调整，适合想补经典 JRPG 的人。",
   "image": "/img/reviews-webp/final-fantasy-vi.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/final-fantasy-vi/",
-  "platforms": [
-    "Game Boy Advance"
-  ],
-  "releaseYear": 2007,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/final-fantasy-vi/",
-  "sources": [
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2020/06/04/final-fantasy-vis-nightmares-in-the-round/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2007/02/15/final-fantasy-vi-advance-review"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.eurogamer.net/final-fantasy-vi-advance-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://rpgamer.com/review/final-fantasy-vi-advance-review/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 639,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

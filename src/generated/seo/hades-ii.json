@@ -1,62 +1,12 @@
 {
-  "slug": "hades-ii",
   "title": "哈迪斯 II（Hades II）评测与 Metacritic 评分",
-  "titleEn": "Hades II",
   "description": "《哈迪斯 II》（Hades II）是 2025 年 Nintendo Switch 2 / PC 平台的游戏，Metacritic 95 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《哈迪斯 II》是 Supergiant Games 2025 年推出的动作 roguelite 续作，主角换成冥界公主墨利诺厄，延续高速战斗与逐次推进的叙事。它适合已经玩过初代、想看看这家工作室如何把“再来一次”做得更细的人。",
   "image": "/img/og/hades-ii.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/hades-ii/",
-  "platforms": [
-    "Nintendo Switch 2",
-    "PC"
-  ],
-  "releaseYear": 2025,
-  "score": 95,
-  "metacriticUrl": "https://www.metacritic.com/game/hades-ii/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/hades-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.gamespot.com/reviews/hades-2-review-witching-hours/1900-6418231/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/hades-2-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/hades-2-10-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.rpgsite.net/review/18504-hades-ii-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

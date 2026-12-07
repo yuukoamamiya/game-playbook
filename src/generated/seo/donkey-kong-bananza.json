@@ -1,43 +1,10 @@
 {
-  "slug": "donkey-kong-bananza",
   "title": "咚奇刚 蕉力全开（Donkey Kong Bananza）评测与 Metacritic 评分",
-  "titleEn": "Donkey Kong Bananza",
   "description": "《咚奇刚 蕉力全开》（Donkey Kong Bananza）是 2025 年 Nintendo Switch 2 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《咚奇刚 蕉力全开》是 Switch 2 上的 3D 平台跳跃游戏，把大范围破坏地形和香蕉收集做成了核心玩法。它适合想找一款能一路砸、一路探索的平台游戏的人。",
   "image": "/img/reviews-webp/donkey-kong-bananza.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/donkey-kong-bananza/",
-  "platforms": [
-    "Nintendo Switch 2"
-  ],
-  "releaseYear": 2025,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/donkey-kong-bananza/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/donkey-kong-bananza-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/donkey-kong-bananza-review-a-new-start-for-nintendos-first-star/1900-6418382/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/donkey-kong-bananza-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

@@ -1,7 +1,7 @@
 // Shared image download/convert/document-update helpers for the cover scripts.
 
 import {execFile} from 'node:child_process';
-import {access, readFile, unlink, writeFile} from 'node:fs/promises';
+import {access, open, readFile, unlink, writeFile} from 'node:fs/promises';
 import {dirname, resolve} from 'node:path';
 import {promisify} from 'node:util';
 
@@ -16,6 +16,50 @@ export async function exists(path) {
     return true;
   } catch {
     return false;
+  }
+}
+
+/**
+ * Parse pixel dimensions from a WebP container header (VP8X, VP8, VP8L).
+ * Returns `{width, height}` or `null` when the file is missing or not WebP.
+ */
+export function parseWebpDimensions(buffer) {
+  if (!buffer || buffer.length < 30) return null;
+  if (buffer.toString('ascii', 0, 4) !== 'RIFF' || buffer.toString('ascii', 8, 12) !== 'WEBP') {
+    return null;
+  }
+  const chunk = buffer.toString('ascii', 12, 16);
+  if (chunk === 'VP8X') {
+    const width = 1 + (buffer[24] | (buffer[25] << 8) | (buffer[26] << 16));
+    const height = 1 + (buffer[27] | (buffer[28] << 8) | (buffer[29] << 16));
+    return width > 0 && height > 0 ? {width, height} : null;
+  }
+  if (chunk === 'VP8 ') {
+    const width = buffer.readUInt16LE(26) & 0x3fff;
+    const height = buffer.readUInt16LE(28) & 0x3fff;
+    return width > 0 && height > 0 ? {width, height} : null;
+  }
+  if (chunk === 'VP8L') {
+    const bits = buffer.readUInt32LE(21);
+    const width = (bits & 0x3fff) + 1;
+    const height = ((bits >> 14) & 0x3fff) + 1;
+    return width > 0 && height > 0 ? {width, height} : null;
+  }
+  return null;
+}
+
+/** Read pixel dimensions from the first 64 bytes of a WebP file. */
+export async function readWebpDimensions(filePath) {
+  let handle;
+  try {
+    handle = await open(filePath, 'r');
+    const buffer = Buffer.alloc(64);
+    const {bytesRead} = await handle.read(buffer, 0, buffer.length, 0);
+    return parseWebpDimensions(buffer.subarray(0, bytesRead));
+  } catch {
+    return null;
+  } finally {
+    await handle?.close().catch(() => {});
   }
 }
 

@@ -1,51 +1,10 @@
 {
-  "slug": "against-the-storm",
   "title": "风暴之城（Against the Storm）评测与 Metacritic 评分",
-  "titleEn": "Against the Storm",
   "description": "《风暴之城》（Against the Storm）是 2023 年 PC 平台的游戏，Metacritic 91 分。本站收录 Eurogamer、Rock Paper Shotgun、Unwinnable 等 4 家媒体的中文评测与专题译文。",
   "intro": "《风暴之城》是 Eremite 的城市建造 roguelite，把每局建成、资源链和风暴周期放进同一套循环。它适合喜欢经营建设、又想要短局重复游玩的人。",
   "image": "/img/reviews-webp/against-the-storm.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/against-the-storm/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2023,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/against-the-storm/",
-  "sources": [
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/against-the-storm-review-a-perfectly-chaotic-city-builder"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/against-the-storm-review"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2022/11/29/against-the-storm-against-randomness-against-the-inevitable/"
-    },
-    {
-      "site": "aftermath",
-      "label": "Aftermath",
-      "kind": "feature",
-      "language": "en",
-      "score": null,
-      "url": "https://aftermath.site/against-the-storm-is-a-really-good-city-builder"
-    }
-  ],
+  "heroWidth": 1000,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

@@ -1,35 +1,10 @@
 {
-  "slug": "baldurs-gate",
   "title": "博德之门（Baldur's Gate）评测与 Metacritic 评分",
-  "titleEn": "Baldur's Gate",
   "description": "《博德之门》（Baldur's Gate）是 1998 年 PC 平台的游戏，Metacritic 91 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《博德之门》是 BioWare 把《龙与地下城》规则搬进电子游戏的奠基作，以剑湾、队友互动和实时暂停战斗著称。它适合想从源头理解现代 CRPG 的人。",
   "image": "/img/reviews-webp/baldurs-gate.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/baldurs-gate/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 1998,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/baldurs-gate/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.2,
-      "url": "https://www.gamespot.com/reviews/baldurs-gate-review/1900-2538129/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2004/10/19/baldurs-gate"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

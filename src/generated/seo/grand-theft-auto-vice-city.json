@@ -1,37 +1,12 @@
 {
-  "slug": "grand-theft-auto-vice-city",
   "title": "侠盗猎车手：罪恶都市（Grand Theft Auto: Vice City）评测与 Metacritic 评分",
-  "titleEn": "Grand Theft Auto: Vice City",
   "description": "《侠盗猎车手：罪恶都市》（Grand Theft Auto: Vice City）是 2003 年 PC 平台的游戏，Metacritic 94 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《侠盗猎车手：罪恶都市》是 2002 年的系列作品，把舞台搬到仿迈阿密的罪恶城，用 1980 年代流行文化、电台音乐和汤米·维赛迪的黑帮故事撑起整座城市。它常被视为 GTA 风格化做得最鲜明的一作。",
   "image": "/img/og/grand-theft-auto-vice-city.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/grand-theft-auto-vice-city/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2003,
-  "score": 94,
-  "metacriticUrl": "https://www.metacritic.com/game/grand-theft-auto-vice-city/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/grand-theft-auto-vice-city-the-legacy-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.6,
-      "url": "https://www.gamespot.com/reviews/grand-theft-auto-vice-city-review/1900-2895954/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

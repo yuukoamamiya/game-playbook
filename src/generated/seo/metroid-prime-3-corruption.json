@@ -1,43 +1,10 @@
 {
-  "slug": "metroid-prime-3-corruption",
   "title": "银河战士 Prime 3：堕落评测与 Metacritic 评分",
-  "titleEn": "Metroid Prime 3: Corruption",
   "description": "《银河战士 Prime 3：堕落》（Metroid Prime 3: Corruption）是 2007 年 Wii 平台的游戏，Metacritic 90 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《银河战士 Prime 3：堕落》是 Retro 的 Wii 续作，用体感瞄准、多星球穿梭和更主动的叙事扩展 Prime 系列。它适合已经玩过前两作、想看完三部曲的人。",
   "image": "/img/reviews-webp/metroid-prime-3-corruption.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metroid-prime-3-corruption/",
-  "platforms": [
-    "Wii"
-  ],
-  "releaseYear": 2007,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/metroid-prime-3-corruption/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2007/08/27/metroid-prime-3-corruption-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/metroid-prime-3-corruption-review/1900-6177714/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/metroid-prime-3-corruption-review"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

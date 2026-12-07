@@ -1,37 +1,12 @@
 {
-  "slug": "unreal-tournament-2004",
   "title": "虚幻竞技场2004（Unreal Tournament 2004）评测与 Metacritic 评分",
-  "titleEn": "Unreal Tournament 2004",
   "description": "《虚幻竞技场2004》（Unreal Tournament 2004）是 2004 年 PC 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《虚幻竞技场2004》是 Epic 2004 年推出的竞技场射击游戏，以快节奏对战、载具模式和丰富的社区地图著称。它代表了大制作 FPS 在写实军事风之外的另一条路，适合想补 PC 多人射击历史的人。",
   "image": "/img/og/unreal-tournament-2004.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/unreal-tournament-2004/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2004,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/unreal-tournament-2004/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.ign.com/articles/2004/03/12/unreal-tournament-2004-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.gamespot.com/reviews/unreal-tournament-2004-review/1900-6091581/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

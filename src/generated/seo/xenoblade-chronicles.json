@@ -1,51 +1,10 @@
 {
-  "slug": "xenoblade-chronicles",
   "title": "异度神剑（Xenoblade Chronicles）评测与 Metacritic 评分",
-  "titleEn": "Xenoblade Chronicles",
   "description": "《异度神剑》（Xenoblade Chronicles）是 2010 年 Wii 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《异度神剑》是 Monolith Soft 在 Wii 上的开放世界 JRPG，故事发生在巨神与机神两具遗体之上，以大规模地图和实时战斗著称。它适合想找一款能长期探索、又重视世界观设定的 RPG。",
   "image": "/img/reviews-webp/xenoblade-chronicles.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/xenoblade-chronicles/",
-  "platforms": [
-    "Wii"
-  ],
-  "releaseYear": 2010,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/xenoblade-chronicles/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2012/04/03/xenoblade-chronicles-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/xenoblade-chronicles-review/1900-6329918/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/xenoblade-chronicles-definitive-edition-gently-re-touched-thoughtfully-expanded-take-on-a-modern-classic"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/xenoblade-chronicles-definitive-edition-review/1900-6417470/"
-    }
-  ],
+  "heroWidth": 300,
+  "heroHeight": 266,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

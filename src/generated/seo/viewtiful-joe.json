@@ -1,37 +1,12 @@
 {
-  "slug": "viewtiful-joe",
   "title": "红侠乔伊（Viewtiful Joe）评测与 Metacritic 评分",
-  "titleEn": "Viewtiful Joe",
   "description": "《红侠乔伊》（Viewtiful Joe）是 2003 年 GameCube 平台的游戏，Metacritic 93 分。本站收录 GameSpot、IGN 的中文评测与专题译文。",
   "intro": "《红侠乔伊》是卡普空 2003 年在 GameCube 上推出的横版动作游戏，用慢动作、快进和缩放等“电影特效”能力改变战斗节奏。它把卡通渲染和动作系统结合得很有辨识度，适合喜欢高风格化 ACT 的玩家。",
   "image": "/img/og/viewtiful-joe.webp",
   "imageWidth": 1200,
   "imageHeight": 630,
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/viewtiful-joe/",
-  "platforms": [
-    "GameCube"
-  ],
-  "releaseYear": 2003,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/viewtiful-joe/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.2,
-      "url": "https://www.gamespot.com/reviews/viewtiful-joe-review/1900-6076434/"
-    },
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2003/10/03/viewtiful-joe-4"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

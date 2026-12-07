@@ -1,67 +1,10 @@
 {
-  "slug": "metaphor-refantazio",
   "title": "暗喻幻想：ReFantazio（Metaphor: ReFantazio）评测与 Metacritic 评分",
-  "titleEn": "Metaphor: ReFantazio",
   "description": "《暗喻幻想：ReFantazio》（Metaphor: ReFantazio）是 2024 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 等 6 家媒体的中文评测与专题译文。",
   "intro": "《暗喻幻想：ReFantazio》是 Atlus 的回合制奇幻 RPG，用政治选举、种族偏见和“幻想”本身作为叙事核心。它保留了 Atlus 式的日程管理与社交系统，适合喜欢《女神异闻录》结构、又想换一套世界观的人。",
   "image": "/img/reviews-webp/metaphor-refantazio.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/metaphor-refantazio/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2024,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/metaphor-refantazio/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/metaphor-refantazio-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.gamespot.com/reviews/metaphor-refantazio-review-everybody-wants-to-rule-the-world/1900-6418297/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/metaphor-refantazio-review"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/metaphor-refantazio-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.rpgsite.net/review/16407-metaphor-refantazio-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://rpgamer.com/review/metaphor-refantazio-review/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

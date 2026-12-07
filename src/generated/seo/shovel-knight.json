@@ -1,35 +1,10 @@
 {
-  "slug": "shovel-knight",
   "title": "铲子骑士（Shovel Knight: Treasure Trove）评测与 Metacritic 评分",
-  "titleEn": "Shovel Knight: Treasure Trove",
   "description": "《铲子骑士》（Shovel Knight: Treasure Trove）是 2017 年 Nintendo Switch 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《铲子骑士：宝藏合集》收录本篇和多个资料片，用 NES 式画面、铲子跳和 Boss 战做复古平台动作。它适合想补现代复古平台游戏代表作的人。",
   "image": "/img/reviews-webp/shovel-knight.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/shovel-knight/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2017,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/shovel-knight-treasure-trove/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2017/03/07/shovel-knight-treasure-trove-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 7,
-      "url": "https://www.gamespot.com/reviews/shovel-knight-review/1900-6415805/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

@@ -1,51 +1,10 @@
 {
-  "slug": "the-legend-of-zelda-links-awakening",
   "title": "塞尔达传说 织梦岛评测与 Metacritic 评分",
-  "titleEn": "The Legend of Zelda: Link's Awakening",
   "description": "《塞尔达传说 织梦岛》（The Legend of Zelda: Link's Awakening）是 2019 年 Nintendo Switch 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、RPG Site 等 4 家媒体的中文评测与专题译文。",
   "intro": "《塞尔达传说 织梦岛》是 2019 年 Switch 重制，保留 1993 年原作的俯视迷宫和梦见岛故事，并用黏土玩具风格重做画面。它适合想补经典 2D 塞尔达、又想要现代操作的人。",
   "image": "/img/reviews-webp/the-legend-of-zelda-links-awakening.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/the-legend-of-zelda-links-awakening/",
-  "platforms": [
-    "Nintendo Switch"
-  ],
-  "releaseYear": 2019,
-  "score": 87,
-  "metacriticUrl": "https://www.metacritic.com/game/the-legend-of-zelda-links-awakening/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2019/09/19/the-legend-of-zelda-links-awakening-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/the-legend-of-zelda-links-awakening-review-a-respe/1900-6417309/"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rpgsite.net/review/9012-the-legend-of-zelda-links-awakening-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://rpgamer.com/review/the-legend-of-zelda-links-awakening-review/"
-    }
-  ],
+  "heroWidth": 300,
+  "heroHeight": 287,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

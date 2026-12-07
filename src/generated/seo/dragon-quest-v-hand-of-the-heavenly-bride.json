@@ -1,51 +1,10 @@
 {
-  "slug": "dragon-quest-v-hand-of-the-heavenly-bride",
   "title": "勇者斗恶龙V 天空的新娘评测与 Metacritic 评分",
-  "titleEn": "Dragon Quest V: Hand of the Heavenly Bride",
   "description": "《勇者斗恶龙V 天空的新娘》（Dragon Quest V: Hand of the Heavenly Bride）是 2009 年 Nintendo DS 平台的游戏，Metacritic 84 分。本站收录 IGN、Eurogamer、RPG Site 等 4 家媒体的中文评测与专题译文。",
   "intro": "《勇者斗恶龙V 天空的新娘》是系列里最早用“世代”讲故事的 JRPG 之一，从主角童年一直讲到成家。它把怪物收服、家庭和选择放进同一条主线，适合想补经典日式 RPG 的人。",
   "image": "/img/reviews-webp/dragon-quest-v-hand-of-the-heavenly-bride.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dragon-quest-v-hand-of-the-heavenly-bride/",
-  "platforms": [
-    "Nintendo DS"
-  ],
-  "releaseYear": 2009,
-  "score": 84,
-  "metacriticUrl": "https://www.metacritic.com/game/dragon-quest-v-hand-of-the-heavenly-bride/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2009/02/11/dragon-quest-v-hand-of-the-heavenly-bride-review"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/dragon-quest-v-hand-of-the-heavenly-bride-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rpgsite.net/review/2834-dragon-quest-v-hand-of-the-heavenly-bride-review"
-    },
-    {
-      "site": "rpgamer",
-      "label": "RPGamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://rpgamer.com/review/dragon-quest-v-hand-of-the-heavenly-bride-review/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 574,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

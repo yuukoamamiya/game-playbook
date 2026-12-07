@@ -1,51 +1,10 @@
 {
-  "slug": "spelunky-2",
   "title": "洞穴探险2（Spelunky 2）评测与 Metacritic 评分",
-  "titleEn": "Spelunky 2",
   "description": "《洞穴探险2》（Spelunky 2）是 2020 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Eurogamer 等 4 家媒体的中文评测与专题译文。",
   "intro": "《洞穴探险2》是 Derek Yu 的 roguelike 平台跳跃续作，用更复杂的关卡、物理互动和连锁风险把“每次都不一样”做得更狠。它适合喜欢高难度、愿意反复试错的人。",
   "image": "/img/reviews-webp/spelunky-2.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/spelunky-2/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2020,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/spelunky-2/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/spelunky-2-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/spelunky-2-review-snakes-on-a-2d-plane/1900-6417567/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/spelunky-2-review-the-depths-beckon"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/spelunky-2-review-a-worthy-successor-to-a-classic"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

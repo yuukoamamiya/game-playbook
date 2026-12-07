@@ -1,43 +1,10 @@
 {
-  "slug": "dishonored",
   "title": "羞辱（Dishonored）评测与 Metacritic 评分",
-  "titleEn": "Dishonored",
   "description": "《羞辱》（Dishonored）是 2012 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Unwinnable 的中文评测与专题译文。",
   "intro": "《羞辱》是 Arkane 的沉浸式模拟，把刺杀、潜行和超能力放进一座蒸汽朋克城市，并让玩家的选择改变关卡与结局。它适合喜欢自由路线和反复重玩的人。",
   "image": "/img/reviews-webp/dishonored.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/dishonored/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2012,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/dishonored/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.2,
-      "url": "https://www.ign.com/articles/2012/10/08/dishonored-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/dishonored-review/1900-6397794/"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2017/08/01/the-tangled-mess-that-is-dishonoreds-morality/"
-    }
-  ],
+  "heroWidth": 800,
+  "heroHeight": 800,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

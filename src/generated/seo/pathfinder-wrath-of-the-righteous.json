@@ -1,35 +1,10 @@
 {
-  "slug": "pathfinder-wrath-of-the-righteous",
   "title": "开拓者：正义之怒评测与 Metacritic 评分",
-  "titleEn": "Pathfinder: Wrath of the Righteous",
   "description": "《开拓者：正义之怒》（Pathfinder: Wrath of the Righteous）是 2021 年 PC 平台的游戏，Metacritic 83 分。本站收录 IGN、RPG Site 的中文评测与专题译文。",
   "intro": "《开拓者：正义之怒》是 Owlcat 的《开拓者》规则 CRPG，用神话道途、军队管理和超长战役撑起一场对抗恶魔的战争。它适合喜欢深度构筑和长期战役的人。",
   "image": "/img/reviews-webp/pathfinder-wrath-of-the-righteous.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/pathfinder-wrath-of-the-righteous/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2021,
-  "score": 83,
-  "metacriticUrl": "https://www.metacritic.com/game/pathfinder-wrath-of-the-righteous/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/pathfinder-wrath-of-the-righteous-review"
-    },
-    {
-      "site": "rpgsite",
-      "label": "RPG Site",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rpgsite.net/review/11864-pathfinder-wrath-of-the-righteous-review"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

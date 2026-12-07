@@ -1,43 +1,10 @@
 {
-  "slug": "pokemon-pokopia",
   "title": "宝可梦 Pokopia（Pokémon Pokopia）评测与 Metacritic 评分",
-  "titleEn": "Pokémon Pokopia",
   "description": "《宝可梦 Pokopia》（Pokémon Pokopia）是 2026 年 Nintendo Switch 2 平台的游戏，Metacritic 89 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《宝可梦 Pokopia》把生活模拟和宝可梦放在一起，让玩家在岛屿上布置环境、照顾宝可梦并观察它们的生活。它适合想找一款节奏舒缓、以收集和布置为主的宝可梦衍生作的人。",
   "image": "/img/reviews-webp/pokemon-pokopia.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/pokemon-pokopia/",
-  "platforms": [
-    "Nintendo Switch 2"
-  ],
-  "releaseYear": 2026,
-  "score": 89,
-  "metacriticUrl": "https://www.metacritic.com/game/pokemon-pokopia/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/pokemon-pokopia-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.gamespot.com/reviews/pokemon-pokopia-review-the-pokemon-anniversary-gift-i-didnt-know-i-wanted/1900-6418465/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": 4,
-      "url": "https://www.eurogamer.net/pokemon-pokopia-review"
-    }
-  ],
+  "heroWidth": 1200,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

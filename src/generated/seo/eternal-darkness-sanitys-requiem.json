@@ -1,35 +1,10 @@
 {
-  "slug": "eternal-darkness-sanitys-requiem",
   "title": "永恒黑暗：理智的安魂曲评测与 Metacritic 评分",
-  "titleEn": "Eternal Darkness: Sanity's Requiem",
   "description": "《永恒黑暗：理智的安魂曲》（Eternal Darkness: Sanity's Requiem）是 2002 年 GameCube 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《永恒黑暗：理智的安魂曲》是 Silicon Knights 的 GameCube 心理恐怖游戏，用跨越数个时代的角色和“理智值”系统制造不安。它会把界面和存档也纳入幻觉，适合想看恐怖游戏如何玩弄媒介本身的人。",
   "image": "/img/reviews-webp/eternal-darkness-sanitys-requiem.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/eternal-darkness-sanitys-requiem/",
-  "platforms": [
-    "GameCube"
-  ],
-  "releaseYear": 2002,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/eternal-darkness-sanitys-requiem/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9.6,
-      "url": "https://www.ign.com/articles/2002/06/21/eternal-darkness-sanitys-requiem"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.4,
-      "url": "https://www.gamespot.com/reviews/eternal-darkness-sanitys-requiem-review/1900-2872284/"
-    }
-  ],
+  "heroWidth": 640,
+  "heroHeight": 675,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

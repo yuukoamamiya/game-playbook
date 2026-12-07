@@ -1,59 +1,10 @@
 {
-  "slug": "super-mario-3d-world",
   "title": "超级马力欧 3D世界（Super Mario 3D World）评测与 Metacritic 评分",
-  "titleEn": "Super Mario 3D World",
   "description": "《超级马力欧 3D世界》（Super Mario 3D World）是 2013 年 Wii U 平台的游戏，Metacritic 93 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《超级马力欧 3D世界》把 3D 马力欧做成关卡制的多人平台跳跃，猫咪套装和四人合作让它在系列里辨识度很高。它适合想找一款能和朋友同屏、又保留任天堂关卡设计功力的作品。",
   "image": "/img/reviews-webp/super-mario-3d-world.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/super-mario-3d-world/",
-  "platforms": [
-    "Wii U"
-  ],
-  "releaseYear": 2013,
-  "score": 93,
-  "metacriticUrl": "https://www.metacritic.com/game/super-mario-3d-world/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.ign.com/articles/2013/11/19/super-mario-3d-world-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/super-mario-3d-world-review/1900-6415544/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/super-mario-3d-world-review"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.eurogamer.net/super-mario-3d-world-bowsers-fury-review-mario-at-its-most-madcap-and-inventive"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.gamespot.com/reviews/super-mario-3d-world-bowsers-fury-review/1900-6417639/"
-    }
-  ],
+  "heroWidth": 500,
+  "heroHeight": 500,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

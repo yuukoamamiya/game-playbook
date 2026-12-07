@@ -1,35 +1,10 @@
 {
-  "slug": "deus-ex",
   "title": "杀出重围（Deus Ex）评测与 Metacritic 评分",
-  "titleEn": "Deus Ex",
   "description": "《杀出重围》（Deus Ex）是 2000 年 PC 平台的游戏，Metacritic 90 分。本站收录 GameSpot、Unwinnable 的中文评测与专题译文。",
   "intro": "《杀出重围》是 Ion Storm 的沉浸式模拟，把赛博朋克阴谋、技能选择和多种通关路线放进同一座城市。它常被视为“玩家自由”在 FPS 与 RPG 里的标杆，适合想补经典 PC 游戏的人。",
   "image": "/img/reviews-webp/deus-ex.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/deus-ex/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2000,
-  "score": 90,
-  "metacriticUrl": "https://www.metacritic.com/game/deus-ex/",
-  "sources": [
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8.2,
-      "url": "https://www.gamespot.com/reviews/deus-ex-review/1900-2595408/"
-    },
-    {
-      "site": "unwinnable",
-      "label": "Unwinnable",
-      "kind": "essay",
-      "language": "en",
-      "score": null,
-      "url": "https://unwinnable.com/2019/03/26/replaying-deus-ex-19-years-later-113/"
-    }
-  ],
+  "heroWidth": 460,
+  "heroHeight": 215,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

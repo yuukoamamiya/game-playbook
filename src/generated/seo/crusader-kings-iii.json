@@ -1,43 +1,10 @@
 {
-  "slug": "crusader-kings-iii",
   "title": "十字军之王3（Crusader Kings III）评测与 Metacritic 评分",
-  "titleEn": "Crusader Kings III",
   "description": "《十字军之王3》（Crusader Kings III）是 2020 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
   "intro": "《十字军之王3》是 Paradox 的中世纪王朝模拟，用角色关系、继承法和阴谋讲一个家族几百年的故事。它适合喜欢慢节奏沙盒、自己设定目标的人。",
   "image": "/img/reviews-webp/crusader-kings-iii.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/crusader-kings-iii/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2020,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/crusader-kings-iii/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 10,
-      "url": "https://www.ign.com/articles/crusader-kings-3-review"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 8,
-      "url": "https://www.gamespot.com/reviews/crusader-kings-3-review-pass-the-duchy/1900-6417551/"
-    },
-    {
-      "site": "rockpapershotgun",
-      "label": "Rock Paper Shotgun",
-      "kind": "review",
-      "language": "en",
-      "score": null,
-      "url": "https://www.rockpapershotgun.com/crusader-kings-3-review"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 540,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

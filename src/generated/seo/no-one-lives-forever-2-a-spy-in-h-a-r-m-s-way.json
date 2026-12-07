@@ -1,35 +1,10 @@
 {
-  "slug": "no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way",
   "title": "无人永生2：挡在 H.A.R.M. 路上的间谍评测与 Metacritic 评分",
-  "titleEn": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way",
   "description": "《无人永生2：挡在 H.A.R.M. 路上的间谍》（No One Lives Forever 2: A Spy in H.A.R.M.'s Way）是 2002 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot 的中文评测与专题译文。",
   "intro": "《无人永生2：挡在 H.A.R.M. 路上的间谍》是 Monolith 的间谍射击续作，继续用凯特·阿彻、冷幽默和潜行段落讲 1960 年代特工故事。它比初代更完整，适合喜欢有剧本的 FPS 的人。",
   "image": "/img/reviews-webp/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 2002,
-  "score": 91,
-  "metacriticUrl": "https://www.metacritic.com/game/no-one-lives-forever-2-a-spy-in-h-a-r-m-s-way/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 9,
-      "url": "https://www.ign.com/articles/2002/10/02/no-one-lives-forever-2-a-spy-in-harms-way"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.3,
-      "url": "https://www.gamespot.com/reviews/no-one-lives-forever-2-a-spy-in-harms-way/1900-2881851/"
-    }
-  ],
+  "heroWidth": 960,
+  "heroHeight": 960,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [

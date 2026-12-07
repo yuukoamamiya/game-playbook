@@ -1,43 +1,10 @@
 {
-  "slug": "age-of-empires-ii-the-age-of-kings",
   "title": "帝国时代2：帝王时代评测与 Metacritic 评分",
-  "titleEn": "Age of Empires II: The Age of Kings",
   "description": "《帝国时代2：帝王时代》（Age of Empires II: The Age of Kings）是 1999 年 PC 平台的游戏，Metacritic 92 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
   "intro": "《帝国时代2：帝王时代》是 Ensemble 的历史 RTS，以文明差异、资源运营和长线战役著称。它在保留易上手框架的同时提供了很深的对局空间，是很多人心里的即时战略入门与长期项目。",
   "image": "/img/reviews-webp/age-of-empires-ii-the-age-of-kings.webp",
-  "url": "https://game-playbook.amamiyayuuko.com/docs/games/age-of-empires-ii-the-age-of-kings/",
-  "platforms": [
-    "PC"
-  ],
-  "releaseYear": 1999,
-  "score": 92,
-  "metacriticUrl": "https://www.metacritic.com/game/age-of-empires-ii-the-age-of-kings/",
-  "sources": [
-    {
-      "site": "ign",
-      "label": "IGN",
-      "kind": "review",
-      "language": "en",
-      "score": 8.8,
-      "url": "https://www.ign.com/articles/1999/10/09/age-of-empires-ii-the-age-of-kings"
-    },
-    {
-      "site": "gamespot",
-      "label": "GameSpot",
-      "kind": "review",
-      "language": "en",
-      "score": 9.1,
-      "url": "https://www.gamespot.com/reviews/age-of-empires-ii-the-age-of-kings-review/1900-2537995/"
-    },
-    {
-      "site": "eurogamer",
-      "label": "Eurogamer",
-      "kind": "feature",
-      "language": "en",
-      "score": 5,
-      "url": "https://www.eurogamer.net/age-of-empires-2-hd-review"
-    }
-  ],
+  "heroWidth": 432,
+  "heroHeight": 432,
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
