@@ -3,7 +3,8 @@ import {resolve} from 'node:path';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 import {tmpdir} from 'node:os';
-import {dataPath, root} from './data-store.mjs';
+import {readGames, root} from './data-store.mjs';
+import {flagList, positionalArgs} from './lib/args.mjs';
 import {PROXY_URL, sleep, userAgent} from './lib/fetch.mjs';
 import {decodeHtml} from './lib/csv.mjs';
 import {createSerializer, parseConcurrency, pool} from './lib/concurrency.mjs';
@@ -113,7 +114,7 @@ async function fetchHtml(url, useProxy) {
     try {
       const args = ['-sS', '-L', '-m', '45', '-A', userAgent];
       if (useProxy) args.push('-x', PROXY);
-      args.push('-o', tmp, '-w', '%{http_code}', url);
+      args.push('-o', tmp, '-w', '%{http_code}', '--', url);
       const {stdout} = await execFileP('curl', args, {maxBuffer: 1024 * 1024});
       const status = Number(stdout.trim());
       if (status === 200) return await readFile(tmp, 'utf8');
@@ -127,12 +128,8 @@ async function fetchHtml(url, useProxy) {
 }
 
 const args = process.argv.slice(2);
-const flag = (name) => {
-  const hit = args.find((a) => a.startsWith(`--${name}=`));
-  return hit ? hit.slice(name.length + 3).split(',').map((s) => s.trim()).filter(Boolean) : [];
-};
-const onlySites = [...args.filter((a) => !a.startsWith('--')), ...flag('site')];
-const onlySlugs = flag('slug');
+const onlySites = [...positionalArgs(args), ...flagList(args, 'site')];
+const onlySlugs = flagList(args, 'slug');
 const concurrency = parseConcurrency(args, 5);
 
 async function appendPages(url, config, html, body) {
@@ -148,7 +145,7 @@ async function appendPages(url, config, html, body) {
   return body;
 }
 
-const records = JSON.parse(await readFile(dataPath, 'utf8'));
+const records = await readGames();
 const targets = [];
 const seen = new Set();
 for (const rec of records) {
@@ -185,14 +182,20 @@ async function processOne(t) {
       if (match) meta.author = decodeHtml(match[1]).trim();
     }
     const title = meta.headline || t.title;
+    const rawScore = meta.score ?? t.score ?? null;
+    const reviewScoreYaml = rawScore == null
+      ? 'null'
+      : typeof rawScore === 'number'
+        ? (Number.isFinite(rawScore) ? String(rawScore) : 'null')
+        : JSON.stringify(String(rawScore));
     const fm = [
       '---',
       `slug: ${JSON.stringify(t.slug)}`,
       `source_title: ${JSON.stringify(title)}`,
       `source_url: ${JSON.stringify(t.url)}`,
-      `source_site: ${t.site}`,
-      `review_score: ${meta.score ?? t.score ?? 'null'}`,
-      `review_score_text: ""`,
+      `source_site: ${JSON.stringify(t.site)}`,
+      `review_score: ${reviewScoreYaml}`,
+      'review_score_text: ""',
       `author: ${JSON.stringify(meta.author ?? '')}`,
       `published: ${JSON.stringify(meta.date ?? '')}`,
       '---',
@@ -200,9 +203,9 @@ async function processOne(t) {
       `# ${title} — ${t.site} Review`,
       '',
       `- Source: [${t.site}](${t.url})`,
-      meta.author ? `- Author: ${meta.author}` : '',
-      meta.date ? `- Published: ${meta.date}` : '',
-      meta.score ? `- Score: ${meta.score}` : '',
+      meta.author ? `- Author: ${meta.author}` : null,
+      meta.date ? `- Published: ${meta.date}` : null,
+      meta.score ? `- Score: ${meta.score}` : null,
       '',
       body,
       '',

@@ -1,4 +1,5 @@
 import {readGames, writeGames} from './data-store.mjs';
+import {flagValue, hasFlag} from './lib/args.mjs';
 import {addSource, hasSource} from './media-sources.mjs';
 import {fetchWithTimeout} from './lib/fetch.mjs';
 
@@ -140,9 +141,10 @@ async function search4gamer(title) {
   return candidates.map((candidate) => ({...candidate, url: new URL(candidate.url, 'https://www.4gamer.net').href}));
 }
 
+const argv = process.argv.slice(2);
 const rows = await readGames();
-const dryRun = process.argv.includes('--dry-run');
-const requestedSlug = process.argv.find((argument) => argument.startsWith('--slug='))?.slice('--slug='.length);
+const dryRun = hasFlag(argv, 'dry-run');
+const requestedSlug = flagValue(argv, 'slug');
 const selected = rows.filter((row) => !requestedSlug || row.slug === requestedSlug);
 const handled = new Set();
 const stats = {found: 0, notFound: 0, skipped: 0, noAlias: 0, error: 0};

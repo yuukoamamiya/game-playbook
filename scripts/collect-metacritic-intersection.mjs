@@ -52,6 +52,7 @@ function parseGames(html, platform, page) {
 }
 
 const existing = await readGames();
+const existingByKey = new Map(existing.map((row) => [`${row.slug}::${row.platform}`, row]));
 const existingByTitlePlatform = new Map(existing.map((row) => [`${row.title}::${row.platform}`, row]));
 const collected = [];
 
@@ -67,12 +68,15 @@ for (const platform of platforms) {
 
 const unique = new Map(collected.map((game) => [`${game.platform}:${game.slug}`, game]));
 const rows = [...unique.values()].map((game) => {
-  const old = existingByTitlePlatform.get(`${game.title}::${game.platform}`) ?? {};
+  const old = existingByKey.get(`${game.slug}::${game.platform}`)
+    ?? existingByTitlePlatform.get(`${game.title}::${game.platform}`)
+    ?? {};
   const page = game.page;
   const {page: _page, ...gameData} = game;
   const row = {
     ...old,
     ...gameData,
+    genre: old.genre || '',
     sources: getSources(old),
     content_status: old.content_status || (getSources(old).length ? 'links-collected' : 'metacritic-must-play'),
     notes: old.notes || `Metacritic Must-Play；平台：${game.platform}；来源页第${page}页`,
@@ -82,11 +86,14 @@ const rows = [...unique.values()].map((game) => {
 });
 
 // Code-point order keeps the JSON byte-identical between Windows and Linux.
-const retained = existing.filter((row) => !scannedPlatforms.has(row.platform));
+const retained = existing.filter((row) => (
+  !scannedPlatforms.has(row.platform)
+  || (row.content_status === 'manually-added' && !unique.has(`${row.platform}:${row.slug}`))
+));
 rows.push(...retained);
 rows.sort((left, right) => (
   compareText(left.platform, right.platform)
-  || right.metacritic_score - left.metacritic_score
+  || (right.metacritic_score ?? -1) - (left.metacritic_score ?? -1)
   || compareText(left.title, right.title)
 ));
 await writeGames(rows);

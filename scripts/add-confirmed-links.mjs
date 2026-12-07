@@ -2,6 +2,7 @@ import {readFile} from 'node:fs/promises';
 import {dirname, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {readGames, writeGames} from './data-store.mjs';
+import {flagList, hasFlag} from './lib/args.mjs';
 import {addSource, getSources, sourceKey} from './media-sources.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -56,6 +57,7 @@ export async function runConfirmedLinks({sites = [], dryRun = false} = {}) {
           language: entry.language ?? 'en',
           score: entry.score ?? null,
           url: entry.url,
+          ...(entry.filter_group ? {filter_group: entry.filter_group} : {}),
         });
       }
     }
@@ -77,9 +79,10 @@ export async function runConfirmedLinks({sites = [], dryRun = false} = {}) {
 
 async function main() {
   const args = process.argv.slice(2);
-  const sites = (args.find((arg) => arg.startsWith('--site='))?.slice('--site='.length) ?? '')
-    .split(',').map((site) => site.trim()).filter(Boolean);
-  await runConfirmedLinks({sites, dryRun: args.includes('--dry-run')});
+  await runConfirmedLinks({
+    sites: flagList(args, 'site'),
+    dryRun: hasFlag(args, 'dry-run'),
+  });
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

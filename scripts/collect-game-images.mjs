@@ -1,16 +1,17 @@
 import {readdir} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {readGames, root} from './data-store.mjs';
+import {flagList, hasFlag} from './lib/args.mjs';
 import {fetchWithTimeout} from './lib/fetch.mjs';
 import {exists, fetchImageSource, saveWebp, updateDocument} from './lib/images.mjs';
 import {parseConcurrency, pool} from './lib/concurrency.mjs';
 
+const argv = process.argv.slice(2);
 const docsDir = resolve(root, 'docs/games');
 const imageDir = resolve(root, 'static/img/reviews-webp');
-const force = process.argv.includes('--force');
-const concurrency = parseConcurrency(process.argv, 4);
-const onlySlugs = (process.argv.find((arg) => arg.startsWith('--slug='))?.slice('--slug='.length) ?? '')
-  .split(',').map((slug) => slug.trim()).filter(Boolean);
+const force = hasFlag(argv, 'force');
+const concurrency = parseConcurrency(argv, 4);
+const onlySlugs = new Set(flagList(argv, 'slug'));
 
 function imageCandidates(html) {
   const decoded = html
@@ -28,22 +29,32 @@ function imageCandidates(html) {
 const rows = await readGames();
 const imageNames = new Set((await readdir(imageDir)).filter((file) => file.endsWith('.webp')));
 const targets = [...new Map(rows
-  .filter((row) => row.must_play === true && (force || !imageNames.has(`${row.slug}.webp`)))
-  .filter((row) => !onlySlugs.length || onlySlugs.includes(row.slug))
-  .map((row) => [row.slug, row])).values()];
+  .filter((row) => {
+    const pageSlug = row.page_slug || row.slug;
+    return row.must_play === true
+      && Boolean(row.metacritic_url)
+      && (force || !imageNames.has(`${pageSlug}.webp`))
+      && (onlySlugs.size === 0 || onlySlugs.has(row.slug) || onlySlugs.has(pageSlug));
+  })
+  .map((row) => [row.page_slug || row.slug, row])).values()];
 
 const failures = [];
 const stats = {downloaded: 0, skipped: 0, failed: 0, docsUpdated: 0};
 
 async function processOne(row) {
-  const outputPath = resolve(imageDir, `${row.slug}.webp`);
+  const pageSlug = row.page_slug || row.slug;
+  const outputPath = resolve(imageDir, `${pageSlug}.webp`);
   if (!force && await exists(outputPath)) {
     stats.skipped += 1;
     return;
   }
 
   try {
-    const page = await fetchWithTimeout(row.metacritic_url, {headers: {'Accept-Language': 'en-US,en;q=0.9'}}, {timeoutMs: 45000});
+    const page = await fetchWithTimeout(
+      row.metacritic_url,
+      {headers: {'Accept-Language': 'en-US,en;q=0.9'}},
+      {timeoutMs: 45000, proxy: true},
+    );
     if (!page.ok) throw new Error(`Metacritic HTTP ${page.status}`);
     const html = await page.text();
     const candidates = imageCandidates(html);
@@ -53,7 +64,7 @@ async function processOne(row) {
     let image = null;
     for (const candidate of candidates.slice(0, 8)) {
       try {
-        image = await fetchImageSource(candidate);
+        image = await fetchImageSource(candidate, {proxy: true});
         source = candidate;
         break;
       } catch {
@@ -63,14 +74,14 @@ async function processOne(row) {
     if (!image) throw new Error('all image candidates failed');
 
     await saveWebp(image, outputPath);
-    const updated = await updateDocument(row.slug, {docsDir});
+    const updated = await updateDocument(pageSlug, {docsDir});
     stats.downloaded += 1;
     if (updated) stats.docsUpdated += 1;
-    console.log(`OK    ${row.slug} | ${source}`);
+    console.log(`OK    ${pageSlug} | ${source}`);
   } catch (error) {
     stats.failed += 1;
-    failures.push(`${row.slug}: ${error.message}`);
-    console.log(`FAIL  ${row.slug} | ${error.message}`);
+    failures.push(`${pageSlug}: ${error.message}`);
+    console.log(`FAIL  ${pageSlug} | ${error.message}`);
   }
 }
 

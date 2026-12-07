@@ -65,7 +65,11 @@ async function getSitemapArticleUrls(target) {
       articleUrls = [];
     }
   }
-  const unique = [...new Set(articleUrls)];
+  const unique = [...new Set(articleUrls)].map((url) => ({
+    url,
+    haystack: pathTokens(url),
+    lower: url.toLowerCase(),
+  }));
   sitemapCache.set(target.key, unique);
   console.log(`SITEMAP | ${target.label} | ${unique.length} URLs`);
   return unique;
@@ -125,17 +129,17 @@ async function getPageTitle(url) {
 }
 
 async function findReviewFromSitemap(target, title) {
-  const urls = await getSitemapArticleUrls(target);
+  const entries = await getSitemapArticleUrls(target);
   if (/[+]/.test(title)) return null;
   const tokens = normalizedTokens(title);
-  const candidates = urls.map((url, index) => {
-    const haystack = pathTokens(url);
-    const matched = tokens.filter((token) => new RegExp(`\\b${token}\\b`).test(haystack));
-    const coverage = matched.length / tokens.length;
-    const path = url.toLowerCase();
-    let score = matched.length * 3 + coverage * 7 - index * 0.00001;
-    if (reviewWords.test(path)) score += 8;
-    if (/\/(news|guide|guides|feature|interview|video|podcast|walkthrough|deals?|movies-tv|online-slots)\//i.test(path)) score -= 20;
+  if (!tokens.length) return null;
+  const tokenPatterns = tokens.map((token) => new RegExp(`\\b${token}\\b`));
+  const candidates = entries.map(({url, haystack, lower}, index) => {
+    const matchedCount = tokenPatterns.filter((pattern) => pattern.test(haystack)).length;
+    const coverage = matchedCount / tokens.length;
+    let score = matchedCount * 3 + coverage * 7 - index * 0.00001;
+    if (reviewWords.test(lower)) score += 8;
+    if (/\/(news|guide|guides|feature|interview|video|podcast|walkthrough|deals?|movies-tv|online-slots)\//i.test(lower)) score -= 20;
     return {url, score, coverage};
   }).filter((candidate) => candidate.coverage >= (tokens.length <= 2 ? 1 : 0.6))
     .sort((left, right) => right.score - left.score)
@@ -150,7 +154,8 @@ async function findReviewFromSitemap(target, title) {
     const titleText = `${candidate.url} ${pageTitle}`;
     if (!reviewWords.test(titleText)) continue;
     if (excludedWords.test(pageTitle)) continue;
-    const titleCoverage = tokens.filter((token) => new RegExp(`\\b${token}\\b`).test(pathTokens(pageTitle))).length / tokens.length;
+    const titleTokens = pathTokens(pageTitle);
+    const titleCoverage = tokenPatterns.filter((pattern) => pattern.test(titleTokens)).length / tokens.length;
     if (titleCoverage < (tokens.length <= 3 ? 1 : 0.8)
       && !(titleCoverage === 0 && candidate.coverage >= 0.9 && reviewWords.test(candidate.url))) continue;
     return {...candidate, pageTitle};
