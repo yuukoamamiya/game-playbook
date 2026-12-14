@@ -1,6 +1,6 @@
 {
   "title": "影子诡局：被诅咒的海盗评测与 Metacritic 评分",
-  "description": "《影子诡局：被诅咒的海盗》（Shadow Gambit: The Cursed Crew）是 2023 年 Xbox Series X / PC / PlayStation 5 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "description": "《影子诡局：被诅咒的海盗》（Shadow Gambit: The Cursed Crew）是 2023 年 Xbox Series X / PC / PlayStation 5 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
   "intro": "《影子诡局：被诅咒的海盗》是 Mimimi Games 2023 年的收山作，把潜行战术搬进加勒比海盗与亡灵巫术的奇幻设定。八名可招募海盗各有超自然能力，岛屿关卡可反复重访，被视为这家工作室对自身公式的集大成。",
   "image": "/img/reviews-webp/shadow-gambit-the-cursed-crew.webp",
   "heroWidth": 640,
@@ -13,7 +13,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/shadow-gambit-the-cursed-crew/#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/shadow-gambit-the-cursed-crew/",
         "name": "影子诡局：被诅咒的海盗评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《影子诡局：被诅咒的海盗》（Shadow Gambit: The Cursed Crew）是 2023 年 Xbox Series X / PC / PlayStation 5 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "description": "《影子诡局：被诅咒的海盗》（Shadow Gambit: The Cursed Crew）是 2023 年 Xbox Series X / PC / PlayStation 5 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、Eurogamer 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -31,7 +31,10 @@
         "citation": [
           "https://www.ign.com/articles/shadow-gambit-the-cursed-crew-review",
           "https://www.gamespot.com/reviews/shadow-gambit-the-cursed-crew-review-spectacul-arrrr/1900-6418103/",
-          "https://www.eurogamer.net/shadow-gambit-the-cursed-crew-review-old-school-stealth-gets-a-rip-roaring-pirate-upgrade"
+          "https://www.eurogamer.net/shadow-gambit-the-cursed-crew-review-old-school-stealth-gets-a-rip-roaring-pirate-upgrade",
+          "https://www.gamedeveloper.com/design/how-shadow-gambit-the-cursed-crew-was-able-to-make-save-scumming-a-central-mechanic",
+          "https://www.gamedeveloper.com/programming/deep-dive-creating-and-fine-tuning-the-save-system-of-_shadow-gambit_",
+          "https://strategyandwargaming.com/2023/09/09/shadow-gambit-the-cursed-crew-review/"
         ]
       },
       {

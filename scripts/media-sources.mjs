@@ -73,4 +73,10 @@ export const mediaLabels = {
   gamestudies: 'Game Studies',
   todigra: 'ToDiGRA',
   gamesandculture: 'Games and Culture',
+  gamedeveloper: 'Game Developer',
+  hardcoregaming101: 'Hardcore Gaming 101',
+  automaton: 'AUTOMATON',
+  playlab: 'PlayLab! Magazine',
+  rocznikkomparatystyczny: 'Rocznik Komparatystyczny',
+  strategyandwargaming: 'Strategy and Wargaming',
 };

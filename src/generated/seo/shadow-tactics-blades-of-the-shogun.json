@@ -1,6 +1,6 @@
 {
   "title": "影子战术：将军之刃评测与 Metacritic 评分",
-  "description": "《影子战术：将军之刃》（Shadow Tactics: Blades of the Shogun）是 2016 年 PC / PlayStation 4 / Xbox One / Nintendo Switch 2 平台的游戏，Metacritic 85 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+  "description": "《影子战术：将军之刃》（Shadow Tactics: Blades of the Shogun）是 2016 年 PC / PlayStation 4 / Xbox One / Nintendo Switch 2 平台的游戏，Metacritic 85 分。本站收录 IGN、GameSpot、Eurogamer 等 7 家媒体的中文评测与专题译文。",
   "intro": "《影子战术：将军之刃》是 Mimimi Games 2016 年的潜行战术成名作，把《盟军敢死队》式的实时小队潜入带进江户时代日本。五名各怀绝技的武士与忍者、可预排动作的「影子模式」和极低的容错，奠定了这家工作室此后的路线。",
   "image": "/img/reviews-webp/shadow-tactics-blades-of-the-shogun.webp",
   "heroWidth": 510,
@@ -13,7 +13,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/shadow-tactics-blades-of-the-shogun/#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/shadow-tactics-blades-of-the-shogun/",
         "name": "影子战术：将军之刃评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《影子战术：将军之刃》（Shadow Tactics: Blades of the Shogun）是 2016 年 PC / PlayStation 4 / Xbox One / Nintendo Switch 2 平台的游戏，Metacritic 85 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+        "description": "《影子战术：将军之刃》（Shadow Tactics: Blades of the Shogun）是 2016 年 PC / PlayStation 4 / Xbox One / Nintendo Switch 2 平台的游戏，Metacritic 85 分。本站收录 IGN、GameSpot、Eurogamer 等 7 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -31,7 +31,11 @@
         "citation": [
           "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review",
           "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/",
-          "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review"
+          "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review",
+          "https://www.gamedeveloper.com/business/postmortem-mimimi-s-i-shadow-tactics-blades-of-the-shogun-i-",
+          "https://www.hardcoregaming101.net/shadow-tactics-blade-of-the-shogun/",
+          "https://automaton-media.com/articles/interviewsjp/20170203-39324",
+          "https://blogs.tuni.fi/playlab/game-reviews/shadow-tactics-blades-of-the-shogun-game-review/"
         ]
       },
       {

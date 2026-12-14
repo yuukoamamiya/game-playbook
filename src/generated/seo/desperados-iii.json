@@ -1,6 +1,6 @@
 {
   "title": "赏金奇兵3（Desperados III）评测与 Metacritic 评分",
-  "description": "《赏金奇兵3》（Desperados III）是 2020 年 PC / Xbox One / PlayStation 4 平台的游戏，Metacritic 86 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
+  "description": "《赏金奇兵3》（Desperados III）是 2020 年 PC / Xbox One / PlayStation 4 平台的游戏，Metacritic 86 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 5 家媒体的中文评测与专题译文。",
   "intro": "《赏金奇兵3》是 Mimimi Games 2020 年重启《赏金奇兵》系列的前传，把西部亡命之徒的小队潜行与实时战术接回《盟军敢死队》传统。它靠「对决模式」与频繁存档支撑精密配合，也是《影子战术》之后最成熟的同类作品。",
   "image": "/img/reviews-webp/desperados-iii.webp",
   "heroWidth": 719,
@@ -13,7 +13,7 @@
         "@id": "https://game-playbook.amamiyayuuko.com/docs/games/desperados-iii/#webpage",
         "url": "https://game-playbook.amamiyayuuko.com/docs/games/desperados-iii/",
         "name": "赏金奇兵3（Desperados III）评测与 Metacritic 评分 | Playbook 游戏档案",
-        "description": "《赏金奇兵3》（Desperados III）是 2020 年 PC / Xbox One / PlayStation 4 平台的游戏，Metacritic 86 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
+        "description": "《赏金奇兵3》（Desperados III）是 2020 年 PC / Xbox One / PlayStation 4 平台的游戏，Metacritic 86 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 等 5 家媒体的中文评测与专题译文。",
         "inLanguage": "zh-Hans",
         "isPartOf": {
           "@type": "WebSite",
@@ -31,7 +31,9 @@
         "citation": [
           "https://www.ign.com/articles/desperados-3-review",
           "https://www.gamespot.com/reviews/desperados-3-the-quickload-and-the-dead/1900-6417500/",
-          "https://www.rockpapershotgun.com/desperados-3-review"
+          "https://www.rockpapershotgun.com/desperados-3-review",
+          "https://www.gamedeveloper.com/design/designing-the-real-time-stealth-and-combat-of-i-desperados-iii-i-",
+          "https://wnus.usz.edu.pl/rk/en/issue/1206/article/19145"
         ]
       },
       {

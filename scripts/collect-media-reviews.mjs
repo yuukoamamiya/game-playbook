@@ -25,6 +25,10 @@ const SITES = {
   // GameSpot serves a full page to `facebookexternalhit` but 403s browser-like
   // agents; keep its body boundary on the WordPress `entry-content` block.
   gamespot: { start: /<div class="entry-content[^"]*">/, end: /<h2[^>]*>\s*Review Verdict\s*<\/h2>|<div[^>]*class="[^"]*review-verdict/, userAgent: 'facebookexternalhit/1.1', strip: [/Advertisement\s*/g] },
+  gamedeveloper: { start: /<div class="ArticleBase-BodyContent[^"]*"[^>]*>/, end: /<div[^>]*class="[^"]*ArticleBase-ContributorsWrapper/, proxy: true, strip: [/Read more about:[\s\S]*$/] },
+  hardcoregaming101: { start: /<div class="entry-content"[^>]*>/, end: /<div[^>]*class=['"]yarpp/ },
+  playlab: { start: /<div class="article__content wysiwyg"[^>]*>/, end: /<p[^>]*><strong>Publisher:/ },
+  strategyandwargaming: { start: /<div class="entry-content[^"]*"[^>]*>/, end: /<div[^>]*class="[^"]*sharedaddy/, proxy: true, strip: [/### If you enjoyed the article[\s\S]*$/, /### Follow Strategy and Wargaming Socials[\s\S]*$/, /If you enjoy Strategy and Wargaming[\s\S]*$/] },
   eurogamer: { start: /<div class="article_body_content[^>]*>/, end: /<h2>\s*Read this next\s*<\/h2>|<div[^>]*class="[^"]*read-next|<footer/, proxy: true, paginate: { param: 'page', pattern: /of <span class="max">(\d+)<\/span>/ } },
   rockpapershotgun: { start: /<div class="article_body_content[^>]*>/, end: /<div[^>]*class="[^"]*read-next/, proxy: true },
   adventuregamers: { start: /<div class="[^"]*ag-content-area"/, end: /<footer/ },
