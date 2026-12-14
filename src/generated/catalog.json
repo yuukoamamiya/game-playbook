@@ -618,6 +618,20 @@
     "intro": "《杀死公主》是 Black Tabby 的心理恐怖视觉小说，玩家每一轮都要决定是否杀死公主，而故事会记住你的选择。它用循环叙事和大量分支讨论信任、暴力与叙事本身，适合喜欢重文本的人。"
   },
   {
+    "slug": "shadow-gambit-the-cursed-crew",
+    "title": "影子诡局：被诅咒的海盗",
+    "titleEn": "Shadow Gambit: The Cursed Crew",
+    "year": 2023,
+    "score": 87,
+    "platforms": [
+      "Xbox Series X",
+      "PC",
+      "PlayStation 5"
+    ],
+    "description": "《影子诡局：被诅咒的海盗》（Shadow Gambit: The Cursed Crew）是 2023 年 Xbox Series X / PC / PlayStation 5 平台的游戏，Metacritic 87 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+    "intro": "《影子诡局：被诅咒的海盗》是 Mimimi Games 2023 年的收山作，把潜行战术搬进加勒比海盗与亡灵巫术的奇幻设定。八名可招募海盗各有超自然能力，岛屿关卡可反复重访，被视为这家工作室对自身公式的集大成。"
+  },
+  {
     "slug": "warhammer-40000-rogue-trader",
     "title": "战锤40K：行商浪人",
     "titleEn": "Warhammer 40,000: Rogue Trader",
@@ -896,6 +910,20 @@
     "intro": "《集合啦！动物森友会》是 Switch 上的生活模拟游戏，玩家在一座无人岛上建家、收集、布置并和邻居相处。它适合想找一款能每天慢慢玩、不被任务追着跑的游戏的人。"
   },
   {
+    "slug": "desperados-iii",
+    "title": "赏金奇兵3",
+    "titleEn": "Desperados III",
+    "year": 2020,
+    "score": 86,
+    "platforms": [
+      "PC",
+      "Xbox One",
+      "PlayStation 4"
+    ],
+    "description": "《赏金奇兵3》（Desperados III）是 2020 年 PC / Xbox One / PlayStation 4 平台的游戏，Metacritic 86 分。本站收录 IGN、GameSpot、Rock Paper Shotgun 的中文评测与专题译文。",
+    "intro": "《赏金奇兵3》是 Mimimi Games 2020 年重启《赏金奇兵》系列的前传，把西部亡命之徒的小队潜行与实时战术接回《盟军敢死队》传统。它靠「对决模式」与频繁存档支撑精密配合，也是《影子战术》之后最成熟的同类作品。"
+  },
+  {
     "slug": "red-dead-redemption-2",
     "title": "荒野大镖客：救赎 2",
     "titleEn": "Red Dead Redemption 2",
@@ -1148,6 +1176,21 @@
     ],
     "description": "《守望先锋》（Overwatch (2016)）是 2016 年 PC 平台的游戏，Metacritic 91 分。本站收录 IGN、GameSpot、Game Studies 的中文评测与专题译文。",
     "intro": "《守望先锋》是暴雪的英雄射击游戏，用 6v6、职责分工和目标争夺把团队配合变成核心。它适合想找一款节奏快、角色差异大的多人射击的人。"
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "影子战术：将军之刃",
+    "titleEn": "Shadow Tactics: Blades of the Shogun",
+    "year": 2016,
+    "score": 85,
+    "platforms": [
+      "PC",
+      "PlayStation 4",
+      "Xbox One",
+      "Nintendo Switch 2"
+    ],
+    "description": "《影子战术：将军之刃》（Shadow Tactics: Blades of the Shogun）是 2016 年 PC / PlayStation 4 / Xbox One / Nintendo Switch 2 平台的游戏，Metacritic 85 分。本站收录 IGN、GameSpot、Eurogamer 的中文评测与专题译文。",
+    "intro": "《影子战术：将军之刃》是 Mimimi Games 2016 年的潜行战术成名作，把《盟军敢死队》式的实时小队潜入带进江户时代日本。五名各怀绝技的武士与忍者、可预排动作的「影子模式」和极低的容错，奠定了这家工作室此后的路线。"
   },
   {
     "slug": "grand-theft-auto-v",

@@ -155,6 +155,8 @@ docs/agent-history.md            历史决策记录，不作为当前待办清�
 - Unwinnable、Aftermath、Rock Paper Shotgun、Eurogamer、Game Studies、The Atlantic 直连会返回 403 或超时，在脚本里标记 `proxy: true`，需要本地代理（v2rayN）在运行。代理地址统一读 `GAME_PLAYBOOK_HTTP_PROXY` / `HTTP_PROXY`，缺省 `http://127.0.0.1:10809`（见 `scripts/lib/fetch.mjs`）。代理走 `undici`（已列入 devDependencies，`npm install` 会装好）；缺失时会直接报错，不再静默直连。
 - Unwinnable 对并发请求会返回 Cloudflare 403，用 `--concurrency=1` 串行采集（相关脚本已默认限串行，不要调大）。
 - curl 不要加 `--ssl-no-revoke`，该参数会让 Cloudflare 拒绝请求。采集失败会设置非零退出码，CI 会拦。
+- IGN 对 undici 的 TLS 指纹返回 403（即使走代理），`collect-ign-reviews.mjs` 因此改用 curl 取页面；正文仍由 `lib/ign-review-render.mjs` 从 `__NEXT_DATA__` 渲染。
+- GameSpot 对浏览器 UA 返回 403，`collect-media-reviews.mjs` 的 `gamespot` 站点配置用 `facebookexternalhit/1.1` 取完整页面，正文边界是 WordPress 的 `entry-content` 块。
 - curl 加代理仍取不到正文的页面（例如 RPGamer），改用浏览器 MCP（Browser MCP 扩展 + opencode 的 `browsermcp`）读取真实页面后再保存。
 
 同一媒体有多篇文章时，英文源文件名要能区分文章。采集后按「修改中文页面和翻译」把正文翻译进对应 `ReviewTab`。

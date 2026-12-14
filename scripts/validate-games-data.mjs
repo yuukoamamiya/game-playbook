@@ -26,7 +26,8 @@ const allowedSourceFields = new Set([
 // its purpose is to catch typos, not to reject future platforms silently.
 const allowedPlatforms = new Set([
   '3DS', 'Game Boy Advance', 'GameCube', 'Nintendo DS', 'Nintendo Switch',
-  'Nintendo Switch 2', 'PC', 'PlayStation 5', 'Wii', 'Wii U',
+  'Nintendo Switch 2', 'PC', 'PlayStation 4', 'PlayStation 5', 'Wii', 'Wii U',
+  'Xbox One', 'Xbox Series X',
 ]);
 const allowedFrontmatterFields = new Set([
   'title', 'display_title', 'slug', 'translation_status', 'source_file',

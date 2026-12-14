@@ -7298,6 +7298,35 @@
     ]
   },
   {
+    "slug": "shadow-gambit-the-cursed-crew",
+    "title": "影子诡局：被诅咒的海盗",
+    "platform": "Xbox Series X",
+    "score": 87,
+    "releaseYear": 2023,
+    "metacriticUrl": "https://www.metacritic.com/game/shadow-gambit-the-cursed-crew/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 9,
+        "url": "https://www.ign.com/articles/shadow-gambit-the-cursed-crew-review",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      },
+      {
+        "site": "gamespot",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/shadow-gambit-the-cursed-crew-review-spectacul-arrrr/1900-6418103/",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      },
+      {
+        "site": "eurogamer",
+        "score": 4,
+        "url": "https://www.eurogamer.net/shadow-gambit-the-cursed-crew-review-old-school-stealth-gets-a-rip-roaring-pirate-upgrade",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      }
+    ]
+  },
+  {
     "slug": "the-legend-of-zelda-links-awakening",
     "title": "塞尔达传说 织梦岛",
     "platform": "Nintendo Switch",
@@ -7329,6 +7358,35 @@
         "score": null,
         "url": "https://rpgamer.com/review/the-legend-of-zelda-links-awakening-review/",
         "versionTitle": "The Legend of Zelda: Link's Awakening"
+      }
+    ]
+  },
+  {
+    "slug": "desperados-iii",
+    "title": "赏金奇兵3",
+    "platform": "PC",
+    "score": 86,
+    "releaseYear": 2020,
+    "metacriticUrl": "https://www.metacritic.com/game/desperados-iii/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 8,
+        "url": "https://www.ign.com/articles/desperados-3-review",
+        "versionTitle": "Desperados III"
+      },
+      {
+        "site": "gamespot",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/desperados-3-the-quickload-and-the-dead/1900-6417500/",
+        "versionTitle": "Desperados III"
+      },
+      {
+        "site": "rockpapershotgun",
+        "score": null,
+        "url": "https://www.rockpapershotgun.com/desperados-3-review",
+        "versionTitle": "Desperados III"
       }
     ]
   },
@@ -7379,6 +7437,35 @@
     ]
   },
   {
+    "slug": "desperados-iii",
+    "title": "赏金奇兵3",
+    "platform": "Xbox One",
+    "score": 85,
+    "releaseYear": 2020,
+    "metacriticUrl": "https://www.metacritic.com/game/desperados-iii/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 8,
+        "url": "https://www.ign.com/articles/desperados-3-review",
+        "versionTitle": "Desperados III"
+      },
+      {
+        "site": "gamespot",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/desperados-3-the-quickload-and-the-dead/1900-6417500/",
+        "versionTitle": "Desperados III"
+      },
+      {
+        "site": "rockpapershotgun",
+        "score": null,
+        "url": "https://www.rockpapershotgun.com/desperados-3-review",
+        "versionTitle": "Desperados III"
+      }
+    ]
+  },
+  {
     "slug": "mario-plus-rabbids-sparks-of-hope",
     "title": "马力欧+疯狂兔子 星耀之愿",
     "platform": "Nintendo Switch",
@@ -7404,6 +7491,122 @@
         "score": null,
         "url": "https://rpgamer.com/review/mario-rabbids-sparks-of-hope-review/",
         "versionTitle": "Mario + Rabbids Sparks of Hope"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-gambit-the-cursed-crew",
+    "title": "影子诡局：被诅咒的海盗",
+    "platform": "PC",
+    "score": 85,
+    "releaseYear": 2023,
+    "metacriticUrl": "https://www.metacritic.com/game/shadow-gambit-the-cursed-crew/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 9,
+        "url": "https://www.ign.com/articles/shadow-gambit-the-cursed-crew-review",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      },
+      {
+        "site": "gamespot",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/shadow-gambit-the-cursed-crew-review-spectacul-arrrr/1900-6418103/",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      },
+      {
+        "site": "eurogamer",
+        "score": 4,
+        "url": "https://www.eurogamer.net/shadow-gambit-the-cursed-crew-review-old-school-stealth-gets-a-rip-roaring-pirate-upgrade",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "影子战术：将军之刃",
+    "platform": "PC",
+    "score": 85,
+    "releaseYear": 2016,
+    "metacriticUrl": "https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 8.2,
+        "url": "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      },
+      {
+        "site": "gamespot",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      },
+      {
+        "site": "eurogamer",
+        "score": 3,
+        "url": "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "影子战术：将军之刃",
+    "platform": "PlayStation 4",
+    "score": 85,
+    "releaseYear": 2017,
+    "metacriticUrl": "https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 8.2,
+        "url": "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      },
+      {
+        "site": "gamespot",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      },
+      {
+        "site": "eurogamer",
+        "score": 3,
+        "url": "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "影子战术：将军之刃",
+    "platform": "Xbox One",
+    "score": 85,
+    "releaseYear": 2017,
+    "metacriticUrl": "https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 8.2,
+        "url": "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      },
+      {
+        "site": "gamespot",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      },
+      {
+        "site": "eurogamer",
+        "score": 3,
+        "url": "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
       }
     ]
   },
@@ -7524,6 +7727,64 @@
     ]
   },
   {
+    "slug": "shadow-gambit-the-cursed-crew",
+    "title": "影子诡局：被诅咒的海盗",
+    "platform": "PlayStation 5",
+    "score": 84,
+    "releaseYear": 2023,
+    "metacriticUrl": "https://www.metacritic.com/game/shadow-gambit-the-cursed-crew/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 9,
+        "url": "https://www.ign.com/articles/shadow-gambit-the-cursed-crew-review",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      },
+      {
+        "site": "gamespot",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/shadow-gambit-the-cursed-crew-review-spectacul-arrrr/1900-6418103/",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      },
+      {
+        "site": "eurogamer",
+        "score": 4,
+        "url": "https://www.eurogamer.net/shadow-gambit-the-cursed-crew-review-old-school-stealth-gets-a-rip-roaring-pirate-upgrade",
+        "versionTitle": "Shadow Gambit: The Cursed Crew"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "影子战术：将军之刃",
+    "platform": "Nintendo Switch 2",
+    "score": 84,
+    "releaseYear": 2026,
+    "metacriticUrl": "https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 8.2,
+        "url": "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      },
+      {
+        "site": "gamespot",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      },
+      {
+        "site": "eurogamer",
+        "score": 3,
+        "url": "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review",
+        "versionTitle": "Shadow Tactics: Blades of the Shogun"
+      }
+    ]
+  },
+  {
     "slug": "pathfinder-wrath-of-the-righteous",
     "title": "开拓者：正义之怒",
     "platform": "PC",
@@ -7619,6 +7880,35 @@
         "score": null,
         "url": "https://rpgamer.com/review/xenoblade-chronicles-2-review/",
         "versionTitle": "Xenoblade Chronicles 2"
+      }
+    ]
+  },
+  {
+    "slug": "desperados-iii",
+    "title": "赏金奇兵3",
+    "platform": "PlayStation 4",
+    "score": 82,
+    "releaseYear": 2020,
+    "metacriticUrl": "https://www.metacritic.com/game/desperados-iii/",
+    "hasTranslation": true,
+    "sources": [
+      {
+        "site": "ign",
+        "score": 8,
+        "url": "https://www.ign.com/articles/desperados-3-review",
+        "versionTitle": "Desperados III"
+      },
+      {
+        "site": "gamespot",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/desperados-3-the-quickload-and-the-dead/1900-6417500/",
+        "versionTitle": "Desperados III"
+      },
+      {
+        "site": "rockpapershotgun",
+        "score": null,
+        "url": "https://www.rockpapershotgun.com/desperados-3-review",
+        "versionTitle": "Desperados III"
       }
     ]
   },

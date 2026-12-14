@@ -22,6 +22,9 @@ const PROXY = PROXY_URL;
 // TODO(data): move this site table to data/review-sites.json once the data
 // files are consolidated; keep it here for now to avoid a big diff.
 const SITES = {
+  // GameSpot serves a full page to `facebookexternalhit` but 403s browser-like
+  // agents; keep its body boundary on the WordPress `entry-content` block.
+  gamespot: { start: /<div class="entry-content[^"]*">/, end: /<h2[^>]*>\s*Review Verdict\s*<\/h2>|<div[^>]*class="[^"]*review-verdict/, userAgent: 'facebookexternalhit/1.1', strip: [/Advertisement\s*/g] },
   eurogamer: { start: /<div class="article_body_content[^>]*>/, end: /<h2>\s*Read this next\s*<\/h2>|<div[^>]*class="[^"]*read-next|<footer/, proxy: true, paginate: { param: 'page', pattern: /of <span class="max">(\d+)<\/span>/ } },
   rockpapershotgun: { start: /<div class="article_body_content[^>]*>/, end: /<div[^>]*class="[^"]*read-next/, proxy: true },
   adventuregamers: { start: /<div class="[^"]*ag-content-area"/, end: /<footer/ },
@@ -106,13 +109,15 @@ function extractBody(html, config) {
 
 // curl instead of lib/fetch.mjs on purpose: several of these sites reject
 // undici's TLS fingerprint. The timeout/retry shape mirrors the shared helper.
-async function fetchHtml(url, useProxy) {
+async function fetchHtml(url, config = {}) {
+  const useProxy = Boolean(config.proxy);
+  const agent = config.userAgent ?? userAgent;
   let lastError;
   for (let attempt = 0; attempt < 3; attempt += 1) {
     if (attempt > 0) await sleep(1500 * attempt);
     const tmp = resolve(tmpdir(), `mfetch-${process.pid}-${Math.random().toString(36).slice(2)}.html`);
     try {
-      const args = ['-sS', '-L', '-m', '45', '-A', userAgent];
+      const args = ['-sS', '-L', '-m', '45', '-A', agent];
       if (useProxy) args.push('-x', PROXY);
       args.push('-o', tmp, '-w', '%{http_code}', '--', url);
       const {stdout} = await execFileP('curl', args, {maxBuffer: 1024 * 1024});
@@ -137,7 +142,7 @@ async function appendPages(url, config, html, body) {
   const sep = url.includes('?') ? '&' : '?';
   for (let page = 2; page <= Math.min(max, 10); page += 1) {
     const pageUrl = `${url}${sep}${config.paginate.param}=${page}`;
-    const pageBody = extractBody(await fetchHtml(pageUrl, config.proxy), config);
+    const pageBody = extractBody(await fetchHtml(pageUrl, config), config);
     if (pageBody.length < 400) break;
     body = `${body}\n\n${pageBody}`;
     if (config.delay) await sleep(config.delay);
@@ -171,7 +176,7 @@ async function processOne(t) {
   if (skip) { skipped += 1; return; }
   try {
     const config = siteConfig(t.site);
-    const html = await fetchHtml(t.url, config.proxy);
+    const html = await fetchHtml(t.url, config);
     if (config.delay) await sleep(config.delay);
     let body = extractBody(html, config);
     if (config.paginate) body = await appendPages(t.url, config, html, body);
@@ -181,7 +186,7 @@ async function processOne(t) {
       const match = html.match(config.authorPattern);
       if (match) meta.author = decodeHtml(match[1]).trim();
     }
-    const title = meta.headline || t.title;
+    const title = decodeHtml(meta.headline || t.title);
     const rawScore = meta.score ?? t.score ?? null;
     const reviewScoreYaml = rawScore == null
       ? 'null'

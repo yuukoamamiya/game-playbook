@@ -9370,5 +9370,355 @@
         "url": "https://www.rpgfan.com/review/queens-domain/"
       }
     ]
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "Shadow Tactics: Blades of the Shogun",
+    "platform": "PC",
+    "metacritic_score": 85,
+    "must_play": true,
+    "release_year": 2016,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic PC 85（41 篇评测）。PlayStation 4 85（17 篇）、Xbox One 85（6 篇），Nintendo Switch 2 84（15 篇）。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 8.2,
+        "url": "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": 3,
+        "url": "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "Shadow Tactics: Blades of the Shogun",
+    "platform": "PlayStation 4",
+    "metacritic_score": 85,
+    "must_play": true,
+    "release_year": 2017,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic PlayStation 4 85（17 篇评测），共用 PC 页面。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 8.2,
+        "url": "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": 3,
+        "url": "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "Shadow Tactics: Blades of the Shogun",
+    "platform": "Xbox One",
+    "metacritic_score": 85,
+    "must_play": true,
+    "release_year": 2017,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic Xbox One 85（6 篇评测），共用 PC 页面。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 8.2,
+        "url": "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": 3,
+        "url": "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-tactics-blades-of-the-shogun",
+    "title": "Shadow Tactics: Blades of the Shogun",
+    "platform": "Nintendo Switch 2",
+    "metacritic_score": 84,
+    "must_play": true,
+    "release_year": 2026,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/shadow-tactics-blades-of-the-shogun/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic Nintendo Switch 2 84（15 篇评测），2026 年发行，共用 PC 页面。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 8.2,
+        "url": "https://www.ign.com/articles/2016/12/15/shadow-tactics-blades-of-the-shogun-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.gamespot.com/reviews/shadow-tactics-blades-of-the-shogun-review/1900-6416593/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": 3,
+        "url": "https://www.eurogamer.net/shadow-tactics-blades-of-the-shogun-review"
+      }
+    ]
+  },
+  {
+    "slug": "desperados-iii",
+    "title": "Desperados III",
+    "platform": "PC",
+    "metacritic_score": 86,
+    "must_play": true,
+    "release_year": 2020,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/desperados-iii/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic PC 86（62 篇评测）。PlayStation 4 82（24 篇），Xbox One 85（13 篇）。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.ign.com/articles/desperados-3-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/desperados-3-the-quickload-and-the-dead/1900-6417500/"
+      },
+      {
+        "site": "rockpapershotgun",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.rockpapershotgun.com/desperados-3-review"
+      }
+    ]
+  },
+  {
+    "slug": "desperados-iii",
+    "title": "Desperados III",
+    "platform": "PlayStation 4",
+    "metacritic_score": 82,
+    "must_play": true,
+    "release_year": 2020,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/desperados-iii/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic PlayStation 4 82（24 篇评测），共用 PC 页面。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.ign.com/articles/desperados-3-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/desperados-3-the-quickload-and-the-dead/1900-6417500/"
+      },
+      {
+        "site": "rockpapershotgun",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.rockpapershotgun.com/desperados-3-review"
+      }
+    ]
+  },
+  {
+    "slug": "desperados-iii",
+    "title": "Desperados III",
+    "platform": "Xbox One",
+    "metacritic_score": 85,
+    "must_play": true,
+    "release_year": 2020,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/desperados-iii/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic Xbox One 85（13 篇评测），共用 PC 页面。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 8,
+        "url": "https://www.ign.com/articles/desperados-3-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/desperados-3-the-quickload-and-the-dead/1900-6417500/"
+      },
+      {
+        "site": "rockpapershotgun",
+        "kind": "review",
+        "language": "en",
+        "score": null,
+        "url": "https://www.rockpapershotgun.com/desperados-3-review"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-gambit-the-cursed-crew",
+    "title": "Shadow Gambit: The Cursed Crew",
+    "platform": "PC",
+    "metacritic_score": 85,
+    "must_play": true,
+    "release_year": 2023,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/shadow-gambit-the-cursed-crew/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic PC 85（49 篇评测）。Xbox Series X 87（6 篇），PlayStation 5 84（11 篇）。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/shadow-gambit-the-cursed-crew-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/shadow-gambit-the-cursed-crew-review-spectacul-arrrr/1900-6418103/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": 4,
+        "url": "https://www.eurogamer.net/shadow-gambit-the-cursed-crew-review-old-school-stealth-gets-a-rip-roaring-pirate-upgrade"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-gambit-the-cursed-crew",
+    "title": "Shadow Gambit: The Cursed Crew",
+    "platform": "PlayStation 5",
+    "metacritic_score": 84,
+    "must_play": true,
+    "release_year": 2023,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/shadow-gambit-the-cursed-crew/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic PlayStation 5 84（11 篇评测），共用 PC 页面。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/shadow-gambit-the-cursed-crew-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/shadow-gambit-the-cursed-crew-review-spectacul-arrrr/1900-6418103/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": 4,
+        "url": "https://www.eurogamer.net/shadow-gambit-the-cursed-crew-review-old-school-stealth-gets-a-rip-roaring-pirate-upgrade"
+      }
+    ]
+  },
+  {
+    "slug": "shadow-gambit-the-cursed-crew",
+    "title": "Shadow Gambit: The Cursed Crew",
+    "platform": "Xbox Series X",
+    "metacritic_score": 87,
+    "must_play": true,
+    "release_year": 2023,
+    "genre": "Real-Time Tactics",
+    "metacritic_url": "https://www.metacritic.com/game/shadow-gambit-the-cursed-crew/",
+    "content_status": "manually-added",
+    "notes": "用户点名收录；Metacritic Xbox Series X 87（6 篇评测），共用 PC 页面。",
+    "sources": [
+      {
+        "site": "ign",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.ign.com/articles/shadow-gambit-the-cursed-crew-review"
+      },
+      {
+        "site": "gamespot",
+        "kind": "review",
+        "language": "en",
+        "score": 9,
+        "url": "https://www.gamespot.com/reviews/shadow-gambit-the-cursed-crew-review-spectacul-arrrr/1900-6418103/"
+      },
+      {
+        "site": "eurogamer",
+        "kind": "review",
+        "language": "en",
+        "score": 4,
+        "url": "https://www.eurogamer.net/shadow-gambit-the-cursed-crew-review-old-school-stealth-gets-a-rip-roaring-pirate-upgrade"
+      }
+    ]
   }
 ]

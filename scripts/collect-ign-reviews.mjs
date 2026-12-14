@@ -1,8 +1,11 @@
-import {mkdir, writeFile} from 'node:fs/promises';
+import {mkdir, readFile, rm, writeFile} from 'node:fs/promises';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+import {tmpdir} from 'node:os';
 import {dirname, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {readGames} from './data-store.mjs';
-import {fetchWithTimeout} from './lib/fetch.mjs';
+import {PROXY_URL, userAgent} from './lib/fetch.mjs';
 import {exists} from './lib/images.mjs';
 import {getIgnTargets} from './lib/ign-review-targets.mjs';
 import {fetchAndRenderIgnTarget} from './lib/ign-review-render.mjs';
@@ -29,13 +32,30 @@ function pageFromNextData(data) {
 }
 
 const cache = new Map();
+const execFileP = promisify(execFile);
+const PROXY = PROXY_URL;
+
+// IGN returns 403 to undici's TLS fingerprint even through the proxy, while
+// curl gets a normal 200. Keep the curl path so the batch stays reproducible.
+async function fetchHtml(url) {
+  const tmp = resolve(tmpdir(), `ign-${process.pid}-${Math.random().toString(36).slice(2)}.html`);
+  try {
+    const args = ['-sS', '-L', '-m', '45', '-A', userAgent, '-o', tmp, '-w', '%{http_code}'];
+    if (PROXY) args.push('-x', PROXY);
+    args.push('--', url);
+    const {stdout} = await execFileP('curl', args, {maxBuffer: 1024 * 1024});
+    const status = Number(stdout.trim());
+    return {status, html: status === 200 ? await readFile(tmp, 'utf8') : ''};
+  } finally {
+    await rm(tmp, {force: true});
+  }
+}
 
 async function fetchPage(url) {
   if (cache.has(url)) return cache.get(url);
-  const response = await fetchWithTimeout(url, {headers: {'Accept-Language': 'en-US,en;q=0.9'}}, {timeoutMs: 45000});
-  const html = await response.text();
-  const page = response.ok ? pageFromNextData(extractNextData(html)) : null;
-  const result = {status: response.status, page};
+  const {status, html} = await fetchHtml(url);
+  const page = status === 200 ? pageFromNextData(extractNextData(html)) : null;
+  const result = {status, page};
   cache.set(url, result);
   return result;
 }
